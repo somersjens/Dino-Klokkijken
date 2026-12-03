@@ -141,7 +141,9 @@ struct DinoTimeZoneMap: View {
     private func differenceText(_ difference: Int) -> String {
         let later = difference == 0 ? journey.offsetMinutes > 0 : difference > 0
         if !difference.isMultiple(of: 30) {
-            return "\(DinoTimeWords.duration(abs(difference), language: code)) \(L(key: later ? "dino.expanded.later" : "dino.expanded.earlier"))"
+            let duration = DinoTimeWords.duration(abs(difference), language: code)
+            let direction = L(key: later ? "dino.expanded.later" : "dino.expanded.earlier")
+            return AppLanguage.resolved(code).timeVocabulary.withZoneDirection(duration, direction)
         }
         return String(format: L(key: later ? "dino.timeZone.later" : "dino.timeZone.earlier"), DinoTimeWords.zoneHours(difference, language: code))
     }

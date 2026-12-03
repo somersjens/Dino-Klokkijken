@@ -41,6 +41,32 @@ Hebreeuws gebruikt `he` voor de bundel en winkelpagina en `he-IL` voor klok, dat
 
 Urdu gebruikt `ur` voor de bundel en `ur-PK` voor de winkelpagina, klok, datum en stemvoorkeur. De les gebruikt سوا, ساڑھے en پونے op de kwartiergrenzen en vertrekt voor tijdzonevragen uit Islamabad. [Pakistaans Urdu-lesprofiel](PakistaniUrduLocalization.md)
 
+Hindi gebruikt `hi` voor de bundel en winkelpagina en `hi-IN` voor klok, datum en voorkeursstem. De wijzerles gebruikt *सवा*, *साढ़े* en *पौने* voor kwartieren en halve uren, met *डेढ़* en *ढाई* voor 01:30 en 02:30. De tijdzonevragen vertrekken uit New Delhi. [Hindi-lesprofiel](HindiLocalization.md)
+
+Bangla gebruikt `bn` in de bundel en `bn-BD` voor de winkelpagina, klok, datum en voorkeursstem. De wijzerles gebruikt *সোয়া*, *সাড়ে* en *পৌনে*, met *দেড়টা* en *আড়াইটা* voor 01:30 en 02:30. De tijdzoneles vertrekt uit Dhaka. [Bangla-lesprofiel](BanglaLocalization.md)
+
+Gujarati gebruikt `gu` voor de bundel en `gu-IN` voor de winkelpagina en voorkeursstem. De wijzerles gebruikt *સવા*, *સાડા* en *પોણા*, met *દોઢ* en *અઢી* voor 01:30 en 02:30. De tijdzoneles vertrekt uit New Delhi. [Gujarati-lesprofiel](GujaratiLocalization.md)
+
+Kannada gebruikt `kn` voor de bundel en `kn-IN` voor de winkelpagina en voorkeursstem. De wijzerles gebruikt *ಕಾಲು* voor kwart over, *ಏಳೂವರೆ* voor 07:30 en *ಎಂಟು ಗಂಟೆಗೆ ಕಾಲು ಕಡಿಮೆ* voor 07:45. De tijdzoneles vertrekt uit New Delhi. [Kannada-lesprofiel](KannadaLocalization.md)
+
+Marathi gebruikt `mr` voor de bundel en `mr-IN` voor de winkelpagina en voorkeursstem. De wijzerles gebruikt *सव्वा*, *साडे* en *पावणे*, met *दीड* en *अडीच* voor 01:30 en 02:30. De tijdzoneles vertrekt uit New Delhi. [Marathi-lesprofiel](MarathiLocalization.md)
+
+Odia gebruikt `or` voor de bundel en `or-IN` voor de winkelpagina en voorkeursstem. De klok toont Odia-cijfers. De wijzerles gebruikt onder meer *ସାଢ଼େ ସାତଟା* en telt vanaf :45 terug vanaf het volgende uur. De tijdzonevragen vertrekken uit Bhubaneswar. [Odia-lesprofiel](OdiaLocalization.md)
+
+Malayalam gebruikt `ml` voor de bundel en `ml-IN` voor de winkelpagina, klok, datum en stemvoorkeur. De wijzerles gebruikt onder meer *ഏഴേകാൽ* en *ഏഴര*. Vanaf :45 noemt het kind het volgende uur en de tijd die nog over is. De tijdzoneles vertrekt uit Thiruvananthapuram. [Malayalam-lesprofiel](MalayalamLocalization.md)
+
+Punjabi gebruikt `pa` voor de bundel, `pa-Guru-IN` voor klok en datum en `pa-IN` voor de winkelpagina en voorkeursstem. De Gurmukhi-wijzerles gebruikt *ਸਵਾ*, *ਸਾਢੇ* en *ਪੌਣੇ*. De tijdzoneles vertrekt uit New Delhi. [Punjabi-lesprofiel](PunjabiLocalization.md)
+
+Tamil gebruikt `ta` voor de bundel en `ta-IN` voor klok, datum, voorkeursstem en winkelpagina. De wijzerles gebruikt onder meer *ஏழேகால் மணி*, *ஏழரை மணி* en *ஏழே முக்கால் மணி*. Vanaf :46 telt het kind de minuten tot het volgende uur. De tijdzonevragen vertrekken uit Chennai. [Tamil-lesprofiel](TamilLocalization.md)
+
+Telugu gebruikt `te` voor de bundel en `te-IN` voor klok, datum, voorkeursstem en winkelpagina. In de wijzerles gebruikt het kind *ఏడున్నర* voor 07:30. Vanaf :45 telt het de resterende minuten tot het volgende uur. De tijdzonevragen vertrekken uit Hyderabad. [Telugu-lesprofiel](TeluguLocalization.md)
+
+Het Thais gebruikt `th` voor de bundel en winkelpagina en `th-TH` voor opmaak en voorleesstem. De woordkaartjes noemen het huidige uur en het aantal verstreken minuten. De tijdzonevragen vertrekken vanuit Bangkok. [Thais lesprofiel](ThaiLocalization.md)
+
+Indonesisch gebruikt `id` voor de bundel en winkelpagina en `id-ID` voor klok, datum en voorkeursstem. De wijzerles gebruikt *pukul tujuh lewat seperempat* voor 07.15, *pukul setengah delapan* voor 07.30 en *pukul delapan kurang seperempat* voor 07.45. De 24-uursles leest het volledige uur, zoals *pukul tujuh belas lewat lima menit* voor 17.05. De digitale tijd en duur gebruiken een punt. De tijdzonevragen vertrekken uit Jakarta (WIB). Makassar (WITA) en Jayapura (WIT) laten de twee andere Indonesische tijdzones zien. De in-app privacytekst is Indonesisch. De externe privacy- en contactpagina's openen de Engelse sectie. [Indonesische spellingregels](https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-titik/) · [Indonesisch lesmateriaal](https://pkplk.kemendikdasmen.go.id/bukudigital/upload/modules/pdf/Buku_2021_05_AU_SW_Hidup-bersih-dan-sehat-di-sekolah.pdf#page=12) · [BMKG over de drie tijdzones](https://www.bmkg.go.id/tanda-waktu) · [App Store-naam](AppStoreNames.md) · [Ranglijsten](GameCenterLeaderboards.json) · [Achievements](GameCenterAchievements.json)
+
+Maleis gebruikt `ms` voor de bundel en winkelpagina en `ms-MY` voor klok, datum en voorkeursstem. De wijzerles gebruikt *pukul tujuh suku* voor 07:15 en *pukul tujuh setengah* voor 07:30. Alle minuten tellen vanaf het huidige uur. De tijdzonevragen vertrekken uit Kuala Lumpur. [Maleis lesprofiel](MalayLocalization.md)
+
 Frans voor Frankrijk gebruikt `fr` voor de bundel en `fr-FR` voor de winkelpagina, klok, datum en voorkeursstem. In de wijzerles lees je *et quart*, *et demie* en *moins le quart*. De 24-uursles leest het volledige uur en de tijdzonevragen vertrekken uit Parijs. [Frans lesprofiel](FrenchLocalization.md)
 
 Canadees Frans gebruikt `fr-CA` voor de bundel, winkelpagina, klok, datum en voorkeursstem. Het deelt de Franse spreekregels en heeft eigen teksten voor de Canadese woordkeuze en interpunctie. De tijdzoneles vertrekt uit Ottawa. Werk gedeelde Franse wijzigingen bij in beide catalogusvarianten. [Canadees-Frans lesprofiel](CanadianFrenchLocalization.md)
@@ -53,6 +79,38 @@ Portugees voor Portugal gebruikt `pt-PT` voor de bundel, winkelpagina, klok, dat
 
 Portugees voor Brazilië gebruikt `pt-BR` voor de bundel, winkelpagina, klok, datum en voorkeursstem. Na :30 komen de resterende minuten vóór het volgende uur, zoals in *quinze para as oito*. De tijdzonevragen vertrekken uit Brasília. Toets gedeelde tekstwijzigingen in beide Portugese catalogusvarianten. [Braziliaans-Portugees lesprofiel](BrazilianPortugueseLocalization.md)
 
+Catalaans gebruikt `ca` voor de bundel en winkelpagina en `ca-ES` voor klok, datum en voorkeursstem. Vanaf :15 noemt de wijzerles het volgende uur na de kwartieren en eventuele extra minuten. De tijdzonevragen vertrekken uit Barcelona. [Catalaans lesprofiel](CatalanLocalization.md)
+
+Tsjechisch gebruikt `cs` voor de bundel en winkelpagina en `cs-CZ` voor klok, datum en voorkeursstem. De wijzerles noemt bij :15, :30 en :45 het volgende uur, zoals in *půl osmé* voor 07:30. De tijdzonevragen vertrekken uit Praag. [Tsjechisch lesprofiel](CzechLocalization.md)
+
+Slowaaks gebruikt `sk` voor de bundel en winkelpagina en `sk-SK` voor klok, datum en voorkeursstem. Bij :15, :30 en :45 noemt de wijzerles het volgende uur, zoals in *pol ôsmej* voor 07:30. De tijdzonevragen vertrekken uit Bratislava. [Slowaaks lesprofiel](SlovakLocalization.md)
+
+Deens gebruikt `da` voor de bundel en winkelpagina en `da-DK` voor klok, datum en voorkeursstem. Rond het halve uur kiest het kind *i halv* of *over halv* en het volgende uur, zoals in *fem minutter i halv otte* voor 07.25. De tijdzonevragen vertrekken uit København. [Deens lesprofiel](DanishLocalization.md)
+
+Noors Bokmål gebruikt `nb` voor de bundel, `no` voor de winkelpagina en `nb-NO` voor klok, datum en voorkeursstem. De wijzerles gebruikt *på halv* en *over halv* rond :30. Tijdzonevragen vertrekken uit Oslo. [Noors Bokmål-lesprofiel](NorwegianBokmalLocalization.md)
+
+Zweeds gebruikt `sv` voor de bundel en winkelpagina en `sv-SE` voor klok, datum en voorkeursstem. De wijzerles gebruikt van :21 tot en met :39 het halve uur als referentie, bijvoorbeeld *fem minuter i halv åtta* voor 07:25. Tijdzonevragen vertrekken uit Stockholm. [Zweeds lesprofiel](SwedishLocalization.md)
+
+Fins gebruikt `fi` voor de bundel en winkelpagina en `fi-FI` voor klok, datum en voorkeursstem. De wijzerles gebruikt *yli*, *vaille* en *puoli*. De digitale klok toont tijden zoals `17.05` en de tijdzonevragen vertrekken uit Helsinki. [Fins lesprofiel](FinnishLocalization.md)
+
+Sloveens gebruikt `sl` voor de bundel en `sl-SI` voor de winkelpagina, klok, datum en voorkeursstem. De wijzerles gebruikt *čez*, *pol* en *do*, bijvoorbeeld *pol osmih* voor 07:30. Tijdzonevragen vertrekken uit Ljubljana. [Sloveens lesprofiel](SlovenianLocalization.md)
+
+Kroatisch gebruikt `hr` voor de bundel en winkelpagina en `hr-HR` voor klok, datum en voorkeursstem. De wijzerles gebruikt *pola osam* voor 07:30 en *petnaest minuta do osam* voor 07:45. De tijdzonevragen vertrekken uit Zagreb. [Kroatisch lesprofiel](CroatianLocalization.md)
+
+Hongaars gebruikt `hu` voor de bundel en winkelpagina en `hu-HU` voor klok, datum en voorkeursstem. Bij 07:15, 07:30 en 07:45 noemt de wijzerles het volgende uur met *negyed nyolc*, *fél nyolc* en *háromnegyed nyolc*. Tijdzonevragen vertrekken uit Boedapest. [Hongaars lesprofiel](HungarianLocalization.md)
+
+Grieks gebruikt `el` voor de bundel en winkelpagina en `el-GR` voor klok, datum en voorkeursstem. De wijzerles gebruikt *επτά και μισή* voor 07:30 en *οκτώ παρά τέταρτο* voor 07:45. De tijdzonevragen vertrekken uit Athene. [Grieks lesprofiel](GreekLocalization.md)
+
+Italiaans gebruikt `it` voor de bundel en winkelpagina en `it-IT` voor klok, datum en voorkeursstem. De wijzerles gebruikt *le sette e mezza* voor 07:30 en *le otto meno un quarto* voor 07:45. De tijdzonevragen vertrekken uit Rome. [Italiaans lesprofiel](ItalianLocalization.md)
+
+Roemeens gebruikt `ro` voor de bundel en winkelpagina en `ro-RO` voor klok, datum en voorkeursstem. De wijzerles gebruikt *șapte și jumătate* voor 07:30 en *opt fără un sfert* voor 07:45. De tijdzonevragen vertrekken uit Boekarest. [Roemeens lesprofiel](RomanianLocalization.md)
+
+Russisch gebruikt `ru` voor de bundel en winkelpagina en `ru-RU` voor klok, datum en voorkeursstem. De wijzerles gebruikt *половина восьмого* voor 07:30 en *без четверти восемь* voor 07:45. De tijdzonevragen vertrekken uit Moskou. [Russisch lesprofiel](RussianLocalization.md)
+
+Oekraïens gebruikt `uk` voor de bundel en winkelpagina en `uk-UA` voor klok, datum en voorkeursstem. De wijzerles gebruikt *пів на восьму* voor 07:30 en *за чверть восьма* voor 07:45. De tijdzonevragen vertrekken uit Kyiv. [Oekraïens lesprofiel](UkrainianLocalization.md)
+
+Turks gebruikt `tr` voor de bundel en winkelpagina en `tr-TR` voor klok, datum en voorkeursstem. De wijzerles gebruikt *yediyi çeyrek geçiyor*, *yedi buçuk* en *sekize çeyrek var*. De tijdzonevragen vertrekken uit Ankara. [Turks lesprofiel](TurkishLocalization.md)
+
 | Locales | Advies |
 | --- | --- |
 | `en-GB`, `en-US`, `en-AU`, `en-CA` | **Eén Engelse basis voor veel schermtekst en de kernles.** Deel bijvoorbeeld *half past seven* voor 07:30 in een analoge les. Bekijk per regio welke kwartier- en digitale formuleringen gangbaar zijn, wanneer een antwoordvariant meetelt en welke tijden kinderen met AM/PM oefenen. De huidige tekst gebruikt onder meer *analog* en *colors*. Controleer o.a. *analog/analogue*, *color/colour*, *practice/practise* in context en de titelvorm *tell time/tell the time*. Gebruik een stem die bij de geselecteerde variant past. Maak vier productpagina’s aan en hergebruik tekst die een regionale review doorstaat. Engeland noemt kwart over/voor en beide kloknotaties in zijn rekenprogramma. De Amerikaanse Common Core-standaard voor Grade 2 noemt expliciet a.m. en p.m. [Engels rekenprogramma](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) · [Common Core 2.MD.C.7](https://www.thecorestandards.org/Math/Content/2/MD/C/7/) · [Apple over regionale stemmen](https://developer.apple.com/documentation/avfaudio/avspeechsynthesisvoice/language) |
@@ -63,6 +121,12 @@ Portugees voor Brazilië gebruikt `pt-BR` voor de bundel, winkelpagina, klok, da
 | `zh-Hans` en `zh-Hant` | Maak twee volwaardige lokalisaties met onafhankelijke review van schrift, terminologie, getallen, tijdsformuleringen en stem. Leg vast welke regio je als redactionele basis gebruikt voor Traditioneel Chinees. Controleer gebruik in Taiwan en Hongkong als je beide bedient. Kies de uitspraak op basis van de beoogde gesproken variant. |
 
 Een gedeelde schrijfwijze is soms een inhoudelijke keuze. Om 07:30 noemt de huidige Nederlandse les het volgende uur met *half acht*, terwijl de Engelse les *half past seven* gebruikt. Ook binnen één Apple-locale kunnen twee systemen bestaan. Voor het Catalaans beschrijft Optimot zowel een kwartierensysteem dat naar het volgende uur verwijst als een ander systeem dat in andere gebieden vaker voorkomt. Kies één formulering voor de les en toets welk alternatief bij dezelfde tijd ook geldig is. [Optimot over beide Catalaanse systemen](https://aplicacions.llengua.gencat.cat/llc/AppJava/index.html?action=Principal&clickLink=detall&database=FITXES_PUB&databaseFilter=Fitxes+de+l%27Optimot&idFont=15472&idHit=15473)
+
+Koreaans gebruikt `ko` voor de bundel en winkelpagina en `ko-KR` voor klok, datum en voorkeursstem. De wijzerles gebruikt inheemse telwoorden voor het uur en Sino-Koreaanse voor minuten. Bij :30 oefent het kind *반*. Tijdzonevragen vertrekken uit Seoul. [Koreaans lesprofiel](KoreanLocalization.md)
+
+Vietnamees gebruikt `vi` voor de bundel en winkelpagina en `vi-VN` voor klok, datum en voorkeursstem. De wijzerles gebruikt *rưỡi* op het halve uur en *kém* met het volgende uur vanaf :31. De tijdzonevragen vertrekken uit Hà Nội. [Vietnamees lesprofiel](VietnameseLocalization.md)
+
+Voor Pools (`pl`) staan de spelcatalogi, systeemteksten en winkelteksten klaar. De koppeling van de Poolse les met de taalkiezer staat open. [Pools vertaalprofiel](PolishLocalization.md)
 
 ### Kaartjes voor vraagtype 6
 

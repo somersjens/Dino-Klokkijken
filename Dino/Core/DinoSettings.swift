@@ -16,7 +16,9 @@ final class DinoSettings: ObservableObject {
     @Published var icloudSyncEnabled: Bool { didSet { save(icloudSyncEnabled, key: "icloudSync") } }
     @Published var practiceTime: DinoPracticeTime { didSet { defaults.set(practiceTime.rawValue, forKey: "dino.settings.practiceTime") } }
     @Published var practiceOrder: DinoPracticeOrder { didSet { defaults.set(practiceOrder.storageKey, forKey: "dino.settings.practiceOrder") } }
-    @Published var dayPartSchedule: DinoDayPartSchedule { didSet { defaults.set(dayPartSchedule.storageKey, forKey: "dino.settings.dayParts") } }
+    @Published private var customDayPartSchedule: DinoDayPartSchedule? {
+        didSet { defaults.set(customDayPartSchedule?.storageKey, forKey: "dino.settings.dayParts") }
+    }
     @Published private(set) var cloudDeviceID: String
     private let defaults: KeyValueStore
 
@@ -44,11 +46,19 @@ final class DinoSettings: ObservableObject {
         icloudSyncEnabled = resolved.object(forKey: "dino.settings.icloudSync") as? Bool ?? false
         practiceTime = DinoPracticeTime(storageKey: resolved.string(forKey: "dino.settings.practiceTime") ?? "") ?? .whole
         practiceOrder = DinoPracticeOrder(storageKey: resolved.string(forKey: "dino.settings.practiceOrder") ?? "") ?? .ascending
-        dayPartSchedule = resolved.string(forKey: "dino.settings.dayParts").flatMap(DinoDayPartSchedule.init(storageKey:)) ?? .standard
+        customDayPartSchedule = resolved.string(forKey: "dino.settings.dayParts").flatMap(DinoDayPartSchedule.init(storageKey:))
         DinoAnswerFeedback.shared.setSoundEnabled(soundEffectsEnabled)
     }
 
     private func save(_ value: Bool, key: String) { defaults.set(value, forKey: "dino.settings." + key) }
+
+    func dayPartSchedule(for language: AppLanguage) -> DinoDayPartSchedule {
+        customDayPartSchedule ?? language.defaultDayPartSchedule
+    }
+
+    func setDayPartSchedule(_ schedule: DinoDayPartSchedule, for language: AppLanguage) {
+        customDayPartSchedule = schedule == language.defaultDayPartSchedule ? nil : schedule
+    }
 
     func resetPreferences() {
         soundEffectsEnabled = true
@@ -58,7 +68,7 @@ final class DinoSettings: ObservableObject {
         icloudSyncEnabled = false
         practiceTime = .whole
         practiceOrder = .ascending
-        dayPartSchedule = .standard
+        customDayPartSchedule = nil
         cloudDeviceID = UUID().uuidString
         defaults.set(cloudDeviceID, forKey: "dino.settings.cloudDeviceID")
         (defaults as? UserDefaults)?.synchronize()

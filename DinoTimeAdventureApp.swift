@@ -15,6 +15,9 @@ final class DinoOrientationDelegate: NSObject, UIApplicationDelegate {
 
     func application(_ application: UIApplication, supportedInterfaceOrientationsFor window: UIWindow?) -> UIInterfaceOrientationMask {
         window?.overrideUserInterfaceStyle = .light
+        #if DEBUG && targetEnvironment(simulator)
+        if DinoAppPreview.launchScript != nil && DinoAppPreview.isSearchResults { return .landscapeRight }
+        #endif
         return .all
     }
 }
@@ -54,21 +57,33 @@ struct DinoTimeAdventureApp: App {
 
     var body: some Scene {
         WindowGroup {
-            DinoRootView().id(player.resetGeneration).environmentObject(player).environmentObject(friends)
-                .environmentObject(settings).environmentObject(cloudSync)
-                .environment(\.locale, language.locale)
-                .environment(\.layoutDirection, language.layoutDirection)
-                .modifier(DinoContrastEnvironment(enabled: settings.highContrastEnabled))
-                .background(GameCenterPresentationAnchor(manager: friends).frame(width: 0, height: 0))
-                .lightPalette()
-                .task { friends.connect(player); cloudSync.connect(player: player, settings: settings) }
-                .onValueChange(of: scenePhase) { phase in
-                    if phase == .active {
-                        DinoInterface.lockLight()
-                        friends.foreground(); cloudSync.synchronize()
-                    }
-                    else if phase == .background { friends.background(); cloudSync.synchronize() }
-                }
+            #if DEBUG && targetEnvironment(simulator)
+            if let script = DinoAppPreview.launchScript {
+                DinoAppPreview(script: script)
+            } else {
+                game
+            }
+            #else
+            game
+            #endif
         }
+    }
+
+    private var game: some View {
+        DinoRootView().id(player.resetGeneration).environmentObject(player).environmentObject(friends)
+            .environmentObject(settings).environmentObject(cloudSync)
+            .environment(\.locale, language.locale)
+            .environment(\.layoutDirection, language.layoutDirection)
+            .modifier(DinoContrastEnvironment(enabled: settings.highContrastEnabled))
+            .background(GameCenterPresentationAnchor(manager: friends).frame(width: 0, height: 0))
+            .lightPalette()
+            .task { friends.connect(player); cloudSync.connect(player: player, settings: settings) }
+            .onValueChange(of: scenePhase) { phase in
+                if phase == .active {
+                    DinoInterface.lockLight()
+                    friends.foreground(); cloudSync.synchronize()
+                }
+                else if phase == .background { friends.background(); cloudSync.synchronize() }
+            }
     }
 }

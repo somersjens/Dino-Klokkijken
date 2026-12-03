@@ -246,6 +246,6 @@ struct DinoQuestionPrompt: Equatable, Sendable {
     }
 
     private static func duration(_ minutes: Int, language: String) -> Argument {
-        plain(DinoTimeWords.spokenDuration(minutes, language: language))
+        plain(DinoTimeWords.spokenDuration(minutes, language: language, forQuestion: true))
     }
 }

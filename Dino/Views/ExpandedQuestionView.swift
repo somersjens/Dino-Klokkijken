@@ -75,6 +75,7 @@ private struct SequenceClockAnchors: PreferenceKey {
 
 struct DinoExpandedQuestionView: View {
     @Environment(\.dinoDemonstrationLayout) private var demonstrationLayout
+    @Environment(\.dinoSearchResultsPreview) private var searchResultsPreview
     @Environment(\.dinoHighContrast) private var highContrast
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @ObservedObject var session: DinoSession
@@ -394,9 +395,10 @@ struct DinoExpandedQuestionView: View {
         let cellWidth = (responseWidth - CGFloat(columns - 1) * spacing) / CGFloat(columns)
         let sequence = q.kind == .timeSequence
         let readsTimeInWords = [.readDigital, .read24Hour].contains(q.kind)
-        let fontSize: CGFloat = gameLayout.spacious ? (readsTimeInWords ? 27 : 32) : 17
+        let fontSize: CGFloat = gameLayout.spacious ? (readsTimeInWords && !searchResultsPreview ? 27 : 32) : 17
         let layout = DinoAnswerTextLayout(titles: q.responses.map(responseTitle), width: cellWidth - 24,
                                          fontSize: fontSize)
+        let titleLines = layout.titles.map { $0.components(separatedBy: "\n").count }.max() ?? 1
         let minimumHeight: CGFloat = gameLayout.spacious ? 106
             : sequence ? 80 : [.minutesBetween, .timeZone].contains(q.kind) && compactLayout ? 62 : 74
         return LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: spacing), count: columns), spacing: spacing) {
@@ -425,7 +427,7 @@ struct DinoExpandedQuestionView: View {
                                 .accessibilityLabel(Text(verbatim: wrong ? DinoTimeWords.time(time, language: code) : shownDigital(time)))
                         } else if [.readDigital, .read24Hour].contains(q.kind), case .time(let time) = response {
                             timeReadingResponse(time, wrong: wrong, title: layout.titles[index], fontSize: layout.fontSize,
-                                                titleLines: layout.titles.map { $0.components(separatedBy: "\n").count }.max() ?? 1)
+                                                titleLines: titleLines)
                         } else {
                             Text(verbatim: layout.titles[index])
                                 .font(.system(size: layout.fontSize, weight: .bold, design: .rounded)).multilineTextAlignment(.center)
@@ -439,6 +441,7 @@ struct DinoExpandedQuestionView: View {
                         .modifier(AnswerCornerVerdict(correct: q.kind != .readDigital && (correct || wrong) ? correct : nil,
                                                       cardWidth: cellWidth))
                 }.buttonStyle(DinoAnswerButtonStyle(playsSelectSound: false)).disabled(isDemonstration || !session.responseIsEnabled(response))
+                    .appPreviewAnswerTarget(index)
                     .accessibilityIdentifier("\(isDemonstration ? "demo" : "question").option.\(index)")
                     .accessibilityValue(Text(verbatim: [verdict, reading].filter { !$0.isEmpty }.joined(separator: ", ")))
             }
@@ -460,8 +463,9 @@ struct DinoExpandedQuestionView: View {
             Text(verbatim: title)
                 .font(.system(size: fontSize, weight: .bold, design: .rounded))
                 .multilineTextAlignment(.center)
-                .lineLimit(2)
-                .frame(height: fontSize * 1.25 * CGFloat(titleLines), alignment: .bottom)
+                .lineLimit(nil)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(minHeight: fontSize * 1.25 * CGFloat(titleLines), alignment: .bottom)
             if q.kind == .read24Hour && !readsFullHour { dayPartDescription(time).frame(height: 38) }
         }
         if q.kind == .readDigital {
@@ -1831,6 +1835,7 @@ private struct DinoFlightTicketShape: Shape {
 /// A 24-hour ruler for the day-part example. Each stretch keeps its name, and the clock time marks the answer.
 struct DinoDayPartLine: View {
     @Environment(\.dinoDemonstrationLayout) private var demonstrationLayout
+    @Environment(\.dinoSearchResultsPreview) private var searchResultsPreview
     @Environment(\.dinoHighContrast) private var highContrast
     @ObservedObject private var language = LanguageManager.shared
     let time: ClockTime
@@ -1844,7 +1849,8 @@ struct DinoDayPartLine: View {
     private var active: DinoDayPart { schedule.part(at: time.hour) }
     private var segments: [DinoDayPartSchedule.Segment] { schedule.timeline() }
     private var fraction: CGFloat { CGFloat(time.minutesOfDay) / (24 * 60) }
-    private var barHeight: CGFloat { demonstrationLayout.spacious ? 52 : 36 }
+    private var roomy: Bool { demonstrationLayout.spacious || searchResultsPreview }
+    private var barHeight: CGFloat { roomy ? 52 : 36 }
     private var markerHeadroom: CGFloat { 12 }
     private var markerFootroom: CGFloat { 2 }
     private var edgeInset: CGFloat { barHeight / 2 }
@@ -1885,7 +1891,7 @@ struct DinoDayPartLine: View {
                     nameLabel(part, chosen: chosen, showsName: false)
                 }
                 .frame(width: nameWidth(segment))
-                .padding(.vertical, 4)
+                .padding(.vertical, searchResultsPreview ? 6 : 4)
                 .background {
                     if chosen {
                         RoundedRectangle(cornerRadius: 12, style: .continuous)
@@ -1905,7 +1911,7 @@ struct DinoDayPartLine: View {
                 .accessibilityHidden(!exposes(segment))
             }
         }
-        .frame(height: demonstrationLayout.spacious ? 62 : 44)
+        .frame(height: searchResultsPreview ? 66 : roomy ? 62 : 44)
     }
 
     private var bar: some View {
@@ -1930,12 +1936,12 @@ struct DinoDayPartLine: View {
     private func nameLabel(_ part: DinoDayPart, chosen: Bool, showsName: Bool) -> some View {
         VStack(spacing: 1) {
             Image(systemName: part.symbol)
-                .font(.system(size: demonstrationLayout.spacious ? 20 : 13, weight: .bold))
+                .font(.system(size: roomy ? 20 : 13, weight: .bold))
                 .foregroundStyle(part.symbolInk)
-                .frame(height: demonstrationLayout.spacious ? 24 : 16)
+                .frame(height: roomy ? 24 : 16)
             if showsName {
                 Text(verbatim: L(key: part.titleKey))
-                    .font(.system(size: demonstrationLayout.spacious ? 21 : width < 280 ? 12 : 14, weight: .heavy, design: .rounded))
+                    .font(.system(size: roomy ? 21 : width < 280 ? 12 : 14, weight: .heavy, design: .rounded))
                     .foregroundStyle(chosen ? DinoStyle.deepGreen : DinoStyle.ink)
                     .lineLimit(1)
                     .fixedSize(horizontal: true, vertical: false)
@@ -1947,13 +1953,13 @@ struct DinoDayPartLine: View {
         ZStack {
             ForEach(hourPositions, id: \.hour) { mark in
                 Text(verbatim: hourText(mark.hour))
-                    .font(.system(size: demonstrationLayout.spacious ? 18 : 12, weight: .heavy, design: .rounded))
+                    .font(.system(size: roomy ? 18 : 12, weight: .heavy, design: .rounded))
                     .monospacedDigit()
                     .foregroundStyle(hourInk(mark.hour))
-                    .position(x: mark.x, y: demonstrationLayout.spacious ? 12 : 8)
+                    .position(x: mark.x, y: roomy ? 12 : 8)
             }
         }
-        .frame(width: width, height: demonstrationLayout.spacious ? 24 : 16)
+        .frame(width: width, height: roomy ? 24 : 16)
         .accessibilityHidden(true)
     }
 
@@ -2164,33 +2170,38 @@ struct DinoExpandedDemonstration: View {
 
     private func loadExample() {
         let configuration = DinoPracticeConfiguration(time: time, order: .specific(DinoPracticeQuestion(rawValue: kind.rawValue)!))
-        let schedule = settings.dayPartSchedule
+        let language = LanguageManager.shared.effective
+        let schedule = settings.dayPartSchedule(for: language)
         let question = DinoDemonstrationExamples.question(kind: kind, minutes: worldMinutes ?? time.minutes,
                                                         minuteStep: worldMinutes == nil ? time.minuteStep : minuteStep,
                                                         index: exampleIndex, previousTarget: sample?.question.target,
-                                                        language: LanguageManager.shared.effective.code,
+                                                        language: language.code,
                                                         dayPartSchedule: schedule)
         let next = DinoSession(level: configuration.level, player: player, practice: configuration,
                                example: question, exampleMinuteStep: worldMinutes == nil ? nil : minuteStep,
-                               dayPartSchedule: schedule)
+                               language: language.code, dayPartSchedule: schedule)
         if case .ordering(let times) = question.expectedAnswer { next.selectedOrder = times }
         sample = next
     }
 
     private func clockText(_ time: ClockTime, kind: ClockQuestionKind) -> String {
         let _ = deviceHourFormat.notation
-        return theme.digitalReading(time, languageCode: LanguageManager.shared.effective.code)
+        let language = LanguageManager.shared.effective
+        let uses24Hours = kind == .read24Hour && (language.timeVocabulary.formalClockTime != nil || language.teaches24HourConversion)
+        return theme.digitalReading(time, languageCode: language.code, notation: uses24Hours ? .twentyFour : nil)
     }
 
     private func answer(_ q: ClockQuestion) -> String {
-        let code = LanguageManager.shared.effective.code
+        let language = LanguageManager.shared.effective
+        let code = language.code
+        let schedule = settings.dayPartSchedule(for: language)
         let duration = DinoTimeWords.duration(q.durationMinutes, language: code)
         let answer: String
         switch q.expectedAnswer {
         case .time(let time):
             switch q.kind {
             case .read24Hour:
-                answer = "\(clockText(time, kind: q.kind)) = \(DinoTimeWords.digitalTimeInWords(time, language: code, dayPart: true, schedule: settings.dayPartSchedule))"
+                answer = "\(clockText(time, kind: q.kind)) = \(DinoTimeWords.digitalTimeInWords(time, language: code, dayPart: true, schedule: schedule))"
             case .readDigital, .spokenTime:
                 answer = "\(clockText(time, kind: q.kind)) = \(DinoTimeWords.time(time, language: code))"
             case .addTime, .advanceAnalog: answer = "\(clockText(q.relatedTimes[0], kind: q.kind)) + \(duration) = \(clockText(time, kind: q.kind))"
@@ -2209,7 +2220,7 @@ struct DinoExpandedDemonstration: View {
         case .duration(let minutes): answer = "\(clockText(q.relatedTimes[0], kind: q.kind)) → \(clockText(q.relatedTimes[1], kind: q.kind)) = \(DinoTimeWords.duration(minutes, language: code))"
         case .dayPart(let part): answer = "\(clockText(q.target, kind: q.kind)) → \(L(key: part.titleKey))"
         case .ordering(let times): answer = times.map { clockText($0, kind: q.kind) }.joined(separator: " → ")
-        case .pairs(let times): answer = times.map { "\(DinoTimeWords.time($0, language: code, dayPart: true, schedule: settings.dayPartSchedule)) = \(clockText($0, kind: q.kind))" }.joined(separator: "\n")
+        case .pairs(let times): answer = times.map { "\(DinoTimeWords.time($0, language: code, dayPart: true, schedule: schedule)) = \(clockText($0, kind: q.kind))" }.joined(separator: "\n")
         case .spoken(let spoken): answer = q.spokenPrompt?.phrase(for: spoken) ?? ""
         }
         return answer

@@ -194,10 +194,12 @@ struct DinoMinutesBetweenTimeline: View {
     }
 
     private var totalLabel: some View {
-        HStack(spacing: 7) {
+        let label = showsAnswer ? DinoTimeWords.minutes(total, language: language)
+            : AppLanguage.resolved(language).timeVocabulary.shortMinutes("?")
+        return HStack(spacing: 7) {
             Image(systemName: "stopwatch")
                 .font(.system(size: 17, weight: .semibold)).accessibilityHidden(true)
-            Text(verbatim: showsAnswer ? DinoTimeWords.minutes(total, language: language) : "? min")
+            Text(verbatim: label)
                 .font(.system(size: demonstrationLayout.spacious ? 28 : compact ? 18 : 20, weight: .heavy, design: .rounded))
                 .monospacedDigit().lineLimit(1).minimumScaleFactor(0.75)
         }
@@ -214,7 +216,7 @@ struct DinoMinutesBetweenTimeline: View {
                                                           dash: showsAnswer ? [] : [5, 4])))
         .padding(.horizontal, 24)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(Text(verbatim: showsAnswer ? DinoTimeWords.minutes(total, language: language) : "? min"))
+        .accessibilityLabel(Text(verbatim: label))
         .accessibilityIdentifier(prefix == "demo" ? "demo.answer" : "question.minutesBetween.\(showsAnswer ? "answer" : "unknown")")
     }
 }

@@ -2,6 +2,7 @@ import SwiftUI
 
 struct DinoResultView: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.locale) private var locale
     @EnvironmentObject private var player: DinoPlayer
     let result: DinoLevelResult
     let retry: () -> Void
@@ -87,9 +88,11 @@ struct DinoResultView: View {
     }
 
     private func resultCaption(spacious: Bool) -> some View {
-        VStack(spacing: 5) {
+        let correct = DinoTimeWords.number(result.correct, locale: locale, minimumDigits: 1)
+        let total = DinoTimeWords.number(result.level.questionCount, locale: locale, minimumDigits: 1)
+        return VStack(spacing: 5) {
             HStack(spacing: 7) {
-                Text(verbatim: "\(result.correct)/\(result.level.questionCount)")
+                Text(verbatim: "\(correct)/\(total)")
                     .fontWeight(.heavy)
                 Text("dino.correctAnswers")
             }
@@ -1047,17 +1050,20 @@ private struct ResultCelebrationMotes: View {
 
 private struct ResultStarReward: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.locale) private var locale
     let count: Int
     let revealed: Int
     var size: CGFloat
     var body: some View {
+        let earned = DinoTimeWords.number(min(count, 3), locale: locale, minimumDigits: 1)
+        let maximum = DinoTimeWords.number(3, locale: locale, minimumDigits: 1)
         HStack(alignment: .center, spacing: -size * 0.02) {
             ForEach(0..<3, id: \.self) { index in
                 star(index)
             }
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(Text(verbatim: "\(min(count, 3))/3"))
+        .accessibilityLabel(Text(verbatim: "\(earned)/\(maximum)"))
         .accessibilityIdentifier("result.stars")
     }
 

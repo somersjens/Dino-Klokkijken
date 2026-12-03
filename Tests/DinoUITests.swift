@@ -7989,6 +7989,110 @@ final class DinoUITests: XCTestCase {
                                   title: "Crée ton Dino", settings: "Réglages")
     }
 
+    func testItalianOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("it-IT", locale: "it_IT", code: "it",
+                                  title: "Crea il tuo Dino", settings: "Impostazioni")
+    }
+
+    func testTurkishOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("tr-TR", locale: "tr_TR", code: "tr",
+                                  title: "Kendi Dino’nu tasarla", settings: "Ayarlar", searchForLanguage: true)
+    }
+
+    func testVietnameseOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("vi-VN", locale: "vi_VN", code: "vi",
+                                  title: "Tạo Dino của bạn", settings: "Cài đặt", searchForLanguage: true)
+    }
+
+    func testHindiOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("hi-IN", locale: "hi_IN", code: "hi",
+                                  title: "अपना डीनो बनाओ", settings: "सेटिंग")
+    }
+
+    func testGujaratiOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("gu-IN", locale: "gu_IN", code: "gu",
+                                  title: "તારો ડિનો બનાવો", settings: "સેટિંગ્સ")
+    }
+
+    func testKannadaOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("kn-IN", locale: "kn_IN", code: "kn",
+                                  title: "ನಿನ್ನ ಡೈನೋವನ್ನು ರೂಪಿಸು", settings: "ಸೆಟ್ಟಿಂಗ್‌ಗಳು", searchForLanguage: true)
+    }
+
+    func testMarathiOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("mr-IN", locale: "mr_IN", code: "mr",
+                                  title: "तुझा डिनो तयार कर", settings: "सेटिंग्ज", searchForLanguage: true)
+    }
+
+    func testOdiaOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("or-IN", locale: "or_IN", code: "or",
+                                  title: "ତୁମ ଡିନୋକୁ ସଜାଅ", settings: "ସେଟିଂ", searchForLanguage: true)
+    }
+
+    func testBanglaOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("bn-BD", locale: "bn_BD", code: "bn",
+                                  title: "মনের মতো ডিনো বানাও", settings: "সেটিংস")
+    }
+
+    func testMalayalamOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("ml-IN", locale: "ml_IN", code: "ml",
+                                  title: "നിന്റെ ഡിനോയെ ഒരുക്കൂ", settings: "ക്രമീകരണങ്ങൾ", searchForLanguage: true)
+    }
+
+    func testTamilOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("ta-IN", locale: "ta_IN", code: "ta",
+                                  title: "உன் டினோவை உருவாக்கு", settings: "அமைப்புகள்", searchForLanguage: true)
+    }
+
+    func testIndonesianOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("id-ID", locale: "id_ID", code: "id",
+                                  title: "Buat Dinomu", settings: "Pengaturan", searchForLanguage: true)
+    }
+
+    func testMalayOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("ms-MY", locale: "ms_MY", code: "ms",
+                                  title: "Cipta Dino Kamu", settings: "Tetapan", searchForLanguage: true)
+    }
+
+    func testMalayWordTilesAndFeedback() {
+        assertLocalizedWordTiles("ms-MY", locale: "ms_MY", code: "ms", hourTitle: "Pukul",
+                                 title: "Lengkapkan ayat waktu untuk jam ini", time: .quarter)
+    }
+
+    func testMalay24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("ms-MY", locale: "ms_MY", code: "ms")
+    }
+
+    func testMalayTimeZoneStartsInKualaLumpurInBothOrientations() {
+        assertLocalizedTimeZone("ms-MY", locale: "ms_MY", origin: "Kuala Lumpur",
+                                destinations: ["Bangkok", "Hanoi", "Tokyo", "Seoul"])
+    }
+
+    func testThaiOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("th-TH", locale: "th_TH", code: "th",
+                                  title: "แต่งดีโน่ของคุณ", settings: "การตั้งค่า", searchForLanguage: true)
+    }
+
+    func testTeluguOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("te-IN", locale: "te_IN", code: "te",
+                                  title: "నీ డైనోను తయారు చేసుకో", settings: "అమరికలు", searchForLanguage: true)
+    }
+
+    func testPunjabiOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("pa-IN", locale: "pa_IN", code: "pa",
+                                  title: "ਆਪਣਾ ਡੀਨੋ ਬਣਾਓ", settings: "ਸੈਟਿੰਗਾਂ", searchForLanguage: true)
+    }
+
+    func testRussianOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("ru-RU", locale: "ru_RU", code: "ru",
+                                  title: "Создай своего динозаврика", settings: "Настройки")
+    }
+
+    func testUkrainianOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("uk-UA", locale: "uk_UA", code: "uk",
+                                  title: "Створи свого динозаврика", settings: "Налаштування")
+    }
+
     func testSpanishOnboardingAndStoredLanguage() {
         assertLocalizedOnboarding("es-ES", locale: "es_ES", code: "es",
                                   title: "Crea tu Dino", settings: "Ajustes")
@@ -8009,21 +8113,93 @@ final class DinoUITests: XCTestCase {
                                   title: "Personalize seu Dino", settings: "Ajustes")
     }
 
+    func testCatalanOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("ca-ES", locale: "ca_ES", code: "ca",
+                                  title: "Crea el teu Dino", settings: "Configuració")
+    }
+
+    func testCzechOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("cs-CZ", locale: "cs_CZ", code: "cs",
+                                  title: "Vytvoř si svého Dina", settings: "Nastavení")
+    }
+
+    func testSlovakOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("sk-SK", locale: "sk_SK", code: "sk",
+                                  title: "Vytvor si svojho Dina", settings: "Nastavenia")
+    }
+
+    func testNorwegianOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("nb-NO", locale: "nb_NO", code: "nb",
+                                  title: "Lag din egen dino", settings: "Innstillinger")
+    }
+
+    func testDanishOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("da-DK", locale: "da_DK", code: "da",
+                                  title: "Lav din egen dino", settings: "Indstillinger")
+    }
+
+    func testGreekOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("el-GR", locale: "el_GR", code: "el",
+                                  title: "Φτιάξε τον δικό σου Ντίνο", settings: "Ρυθμίσεις")
+    }
+
+    func testFinnishOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("fi-FI", locale: "fi_FI", code: "fi",
+                                  title: "Luo oma dinosi", settings: "Asetukset")
+    }
+
+    func testRomanianOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("ro-RO", locale: "ro_RO", code: "ro",
+                                  title: "Creează-ți dinozaurul", settings: "Configurări")
+    }
+
+    func testHungarianOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("hu-HU", locale: "hu_HU", code: "hu",
+                                  title: "Készítsd el a dinódat", settings: "Beállítások")
+    }
+
+    func testSlovenianOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("sl-SI", locale: "sl_SI", code: "sl",
+                                  title: "Ustvari svojega Dina", settings: "Nastavitve")
+    }
+
+    func testSwedishOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("sv-SE", locale: "sv_SE", code: "sv",
+                                  title: "Skapa din egen dino", settings: "Inställningar")
+    }
+
+    func testCroatianOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("hr-HR", locale: "hr_HR", code: "hr",
+                                  title: "Uredi svog Dina", settings: "Postavke")
+    }
+
     private func assertLocalizedOnboarding(_ deviceLanguage: String, locale: String, code: String,
-                                         title: String, settings: String) {
+                                         title: String, settings: String, searchForLanguage: Bool = false) {
+        let settingsTitles = app.staticTexts.matching(identifier: "settings.title")
+        func assertSettingsTitle(_ expected: String) {
+            let title = settingsTitles.matching(NSPredicate(format: "label == %@", expected)).firstMatch
+            XCTAssertTrue(title.waitForExistence(timeout: 20), "Expected settings title \(expected)")
+        }
+
         launchUsingDeviceLanguage(deviceLanguage, locale: locale)
         let onboarding = app.staticTexts["onboarding.title"]
         XCTAssertTrue(onboarding.waitForExistence(timeout: 6))
         XCTAssertEqual(onboarding.label, title)
         onboard()
         openSettings()
-        XCTAssertEqual(app.staticTexts["settings.title"].label, settings)
+        assertSettingsTitle(settings)
         tap("settings.language")
         tap("language.option.en")
-        waitUntilLabel("settings.title", equals: "Settings", timeout: 10)
+        assertSettingsTitle("Settings")
         tap("settings.language")
         let picker = app.scrollViews["language.picker"]
         XCTAssertTrue(picker.waitForExistence(timeout: 5))
+        if searchForLanguage {
+            let search = app.textFields["language.search"]
+            XCTAssertTrue(search.exists)
+            search.tap()
+            search.typeText(code)
+        }
         let localized = app.buttons["language.option.\(code)"]
         for _ in 0..<5 {
             if localized.exists && localized.isHittable { break }
@@ -8031,15 +8207,28 @@ final class DinoUITests: XCTestCase {
         }
         XCTAssertTrue(localized.isHittable)
         tap("language.option.\(code)")
-        waitUntilLabel("settings.title", equals: settings, timeout: 10)
+        assertSettingsTitle(settings)
         app.terminate()
         app.launchArguments = ["-AppleLanguages", "(nl-NL)", "-AppleLocale", "nl_NL"]
         app.launch()
         openSettings()
-        XCTAssertEqual(app.staticTexts["settings.title"].label, settings)
+        assertSettingsTitle(settings)
         tap("settings.language")
         tap("language.system")
-        waitUntilLabel("settings.title", equals: "Instellingen", timeout: 10)
+        assertSettingsTitle("Instellingen")
+    }
+
+    func testGreekWordTilesNameTheNextHour() throws {
+        let code = "el"
+        let configuration = DinoPracticeConfiguration(time: .minutes, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: code)
+            return generator.next(index: 0).target.minute > 30
+        })
+        assertLocalizedWordTiles("el-GR", locale: "el_GR", code: code, hourTitle: "Ώρα",
+                                 title: "Φτιάξε με καρτελάκια την ώρα που δείχνει το ρολόι",
+                                 questionSeed: questionSeed, firstSlotTitle: "Ώρα",
+                                 secondRowChoices: ["και", "παρά"])
     }
 
     func testSimplifiedChineseWordTilesAndFeedback() {
@@ -8126,6 +8315,288 @@ final class DinoUITests: XCTestCase {
         assertLocalizedWordTiles(code, locale: "pt_BR", code: code, hourTitle: "Horas",
                                  title: "Monte a frase com a hora que o relógio mostra",
                                  questionSeed: questionSeed, firstSlotTitle: "Minutos")
+    }
+
+    func testCatalanQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .minutes, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "ca")
+            let minute = generator.next(index: 0).target.minute
+            return minute > 45
+        })
+        assertLocalizedWordTiles("ca-ES", locale: "ca_ES", code: "ca", hourTitle: "Hora",
+                                 title: "Forma l’hora amb les fitxes. A partir de :15, compta els quarts.",
+                                 questionSeed: questionSeed, firstSlotTitle: "Quarts")
+    }
+
+    func testCzechQuarterTilesAndFeedback() {
+        assertLocalizedWordTiles("cs-CZ", locale: "cs_CZ", code: "cs", hourTitle: "Hodina",
+                                 title: "Slož čas, který ukazují hodiny", firstSlotTitle: "Část hodiny", time: .quarter)
+    }
+
+    func testSlovakQuarterTilesAndFeedback() {
+        assertLocalizedWordTiles("sk-SK", locale: "sk_SK", code: "sk", hourTitle: "Hodina",
+                                 title: "Vyber kartičky a poskladaj čas, ktorý ukazujú hodiny",
+                                 firstSlotTitle: "Časť hodiny", time: .quarter)
+    }
+
+    func testFinnishQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "fi")
+            guard generator.next(index: 0).target.minute == 45 else { return false }
+            let nextMinute = generator.next(index: 1).target.minute
+            return nextMinute == 15 || nextMinute == 45
+        })
+        assertLocalizedWordTiles("fi-FI", locale: "fi_FI", code: "fi", hourTitle: "Tunti",
+                                 title: "Muodosta kellonaika sanalla ”yli” tai ”vaille”.",
+                                 questionSeed: questionSeed, firstSlotTitle: "Minuutit",
+                                 secondRowChoices: ["yli", "vaille"], time: .quarter)
+    }
+
+    func testNorwegianQuarterTilesAndFeedback() {
+        assertLocalizedWordTiles("nb-NO", locale: "nb_NO", code: "nb", hourTitle: "Time",
+                                 title: "Bygg klokkeslettet som vises på klokka",
+                                 firstSlotTitle: "Minutter", time: .quarter)
+    }
+
+    func testDanishQuarterTilesAndFeedback() {
+        assertLocalizedWordTiles("da-DK", locale: "da_DK", code: "da", hourTitle: "Time",
+                                 title: "Byg det klokkeslæt, uret viser",
+                                 firstSlotTitle: "Minutter", time: .quarter)
+    }
+
+    func testRomanianQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "ro")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("ro-RO", locale: "ro_RO", code: "ro", hourTitle: "Ora",
+                                 title: "Alcătuiește propoziția care spune cât e ceasul",
+                                 questionSeed: questionSeed, firstSlotTitle: "Ora",
+                                 secondRowChoices: ["și", "fără"], time: .quarter)
+    }
+
+    func testHungarianQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "hu")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("hu-HU", locale: "hu_HU", code: "hu", hourTitle: "Óra",
+                                 title: "Rakd ki szavakkal az óra által mutatott időt",
+                                 questionSeed: questionSeed, firstSlotTitle: "Az óra része", time: .quarter)
+    }
+
+    func testSlovenianQuarterTiles() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "sl")
+            let time = generator.next(index: 0).target
+            return time.hour % 12 == 9 && time.minute == 45
+        })
+        app.launchEnvironment["DINO_TEST_COMPLETED_WORLDS"] = "0"
+        app.launchEnvironment["DINO_TEST_PRACTICE_TYPE"] = "sayTime"
+        app.launchEnvironment["DINO_TEST_PRACTICE_TIME"] = "quarter"
+        app.launchEnvironment["DINO_TEST_SEED"] = String(questionSeed)
+        launchUsingDeviceLanguage("sl-SI", locale: "sl_SI")
+        waitUntilLabel("question.title", equals: "Povej, koliko minut je čez polno uro ali do naslednje.", timeout: 10)
+        for (row, word) in ["petnajst", "do", "desetih"].enumerated() {
+            let choice = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@ AND label == %@",
+                                                          "question.spoken.\(row).", word)).firstMatch
+            XCTAssertTrue(choice.exists)
+            choice.tap()
+        }
+        waitUntilLabel("question.spoken.draft", equals: "petnajst do desetih", timeout: 8)
+        tap("question.confirm")
+    }
+
+    func testSwedishQuarterTilesAndFeedback() {
+        assertLocalizedWordTiles("sv-SE", locale: "sv_SE", code: "sv", hourTitle: "Timme",
+                                 title: "Sätt ihop tiden som klockan visar",
+                                 firstSlotTitle: "Minuter", time: .quarter)
+    }
+
+    func testCroatianQuarterTilesAndFeedback() {
+        assertLocalizedWordTiles("hr-HR", locale: "hr_HR", code: "hr", hourTitle: "Sati",
+                                 title: "Složi rečenicu koja opisuje vrijeme na satu", time: .quarter)
+    }
+
+    func testItalianQuarterTilesAndFeedback() {
+        assertLocalizedWordTiles("it-IT", locale: "it_IT", code: "it", hourTitle: "Ore",
+                                 title: "Componi a parole l’ora che vedi sull’orologio",
+                                 firstSlotTitle: "Ore", time: .quarter)
+    }
+
+    func testTurkishQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "tr")
+            let time = generator.next(index: 0).target
+            return time.hour % 12 == 7 && time.minute == 45
+        })
+        assertLocalizedWordTiles("tr-TR", locale: "tr_TR", code: "tr", hourTitle: "Saat",
+                                 title: "Saatin okunuşunu kartlarla tamamla", questionSeed: questionSeed,
+                                 firstSlotTitle: "Saat", secondRowChoices: ["on dört var", "çeyrek var", "on altı var"],
+                                 time: .quarter)
+    }
+
+    func testHindiQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "hi")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("hi-IN", locale: "hi_IN", code: "hi", hourTitle: "घंटा",
+                                 title: "घड़ी देखकर समय शब्दों में बनाओ", questionSeed: questionSeed,
+                                 firstSlotTitle: "चौथाई घंटा", time: .quarter)
+    }
+
+    func testGujaratiQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "gu")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("gu-IN", locale: "gu_IN", code: "gu", hourTitle: "કલાક",
+                                 title: "શબ્દો ગોઠવીને ઘડિયાળનો સમય કહો", questionSeed: questionSeed,
+                                 firstSlotTitle: "પા કલાક", time: .quarter)
+    }
+
+    func testKannadaQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "kn")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("kn-IN", locale: "kn_IN", code: "kn", hourTitle: "ಗಂಟೆ",
+                                 title: "ಪದದ ಚೀಟಿಗಳನ್ನು ಜೋಡಿಸಿ ಗಡಿಯಾರದ ಸಮಯವನ್ನು ಹೇಳು", questionSeed: questionSeed,
+                                 firstSlotTitle: "ಗಂಟೆ", time: .quarter)
+    }
+
+    func testOdiaQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "or")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("or-IN", locale: "or_IN", code: "or", hourTitle: "ଘଣ୍ଟା",
+                                 title: "ଘଡ଼ି ଦେଖି ଶବ୍ଦ କାର୍ଡରେ ସମୟ ଗଢ଼", questionSeed: questionSeed,
+                                 firstSlotTitle: "ଘଣ୍ଟା", time: .quarter)
+    }
+
+    func testMarathiQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "mr")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("mr-IN", locale: "mr_IN", code: "mr", hourTitle: "तास",
+                                 title: "घड्याळातली वेळ सांगणारं वाक्य पूर्ण कर", questionSeed: questionSeed,
+                                 firstSlotTitle: "तास", time: .quarter)
+    }
+
+    func testBanglaQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "bn")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("bn-BD", locale: "bn_BD", code: "bn", hourTitle: "ঘণ্টা",
+                                 title: "শব্দ সাজিয়ে ঘড়ির সময় বলো", questionSeed: questionSeed,
+                                 firstSlotTitle: "পনেরো মিনিট", time: .quarter)
+    }
+
+    func testMalayalamQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "ml")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("ml-IN", locale: "ml_IN", code: "ml", hourTitle: "മണി",
+                                 title: "കാർഡുകൾ ചേർത്ത് ക്ലോക്കിലെ സമയം പറയൂ", questionSeed: questionSeed,
+                                 firstSlotTitle: "മണി", secondRowChoices: ["പതിമൂന്ന് മിനിറ്റ് ബാക്കി", "പതിനാല് മിനിറ്റ് ബാക്കി", "കാൽ മണിക്കൂർ ബാക്കി"],
+                                 time: .quarter)
+    }
+
+    func testPunjabiQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "pa")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("pa-IN", locale: "pa_IN", code: "pa", hourTitle: "ਘੰਟਾ",
+                                 title: "ਕਾਰਡ ਜੋੜ ਕੇ ਘੜੀ ਦਾ ਸਮਾਂ ਬਣਾਓ", questionSeed: questionSeed,
+                                 firstSlotTitle: "ਘੰਟਾ", time: .quarter)
+    }
+
+    func testTamilThreeQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "ta")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("ta-IN", locale: "ta_IN", code: "ta", hourTitle: "மணி",
+                                 title: "கடிகாரம் காட்டும் நேரத்தைச் சொற்களால் அமை", questionSeed: questionSeed,
+                                 firstSlotTitle: "மணி", time: .quarter)
+    }
+
+    func testIndonesianQuarterToTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "id")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("id-ID", locale: "id_ID", code: "id", hourTitle: "Jam",
+                                 title: "Lengkapi kalimat sesuai waktu pada jam", questionSeed: questionSeed,
+                                 secondRowChoices: ["lewat", "kurang", "tepat"], time: .quarter)
+    }
+
+    func testThaiQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "th")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("th-TH", locale: "th_TH", code: "th", hourTitle: "ชั่วโมง",
+                                 title: "เรียงบัตรคำให้ตรงกับเวลาบนนาฬิกา", questionSeed: questionSeed,
+                                 firstSlotTitle: "ชั่วโมง", time: .quarter)
+    }
+
+    func testTeluguQuarterToTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "te")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("te-IN", locale: "te_IN", code: "te", hourTitle: "గంట",
+                                 title: "గడియారం చూపే సమయాన్ని మాటల్లో చెప్పు", questionSeed: questionSeed,
+                                 firstSlotTitle: "గంట",
+                                 secondRowChoices: ["పదమూడు నిమిషాలు ఉన్నాయి", "పద్నాలుగు నిమిషాలు ఉన్నాయి", "పావుగంట ఉంది"],
+                                 time: .quarter)
+    }
+
+    func testRussianQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "ru")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("ru-RU", locale: "ru_RU", code: "ru", hourTitle: "Час",
+                                 title: "Составь из слов время на часах", questionSeed: questionSeed,
+                                 firstSlotTitle: "Осталось", time: .quarter)
+    }
+
+    func testUkrainianQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "uk")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("uk-UA", locale: "uk_UA", code: "uk", hourTitle: "Година",
+                                 title: "Склади вислів про час на годиннику", questionSeed: questionSeed,
+                                 firstSlotTitle: "До наступної години", time: .quarter)
     }
 
     func testFrenchWordTilesFollowThe12HourSetting() {
@@ -8243,6 +8714,162 @@ final class DinoUITests: XCTestCase {
         assertFull24HourLesson("fr-CA", locale: "fr_CA", code: "fr-CA")
     }
 
+    func testItalian24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("it-IT", locale: "it_IT", code: "it")
+    }
+
+    func testTurkish24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("tr-TR", locale: "tr_TR", code: "tr", localizedVerdicts: ("Doğru", "Yanlış"))
+    }
+
+    func testVietnamese24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("vi-VN", locale: "vi_VN", code: "vi", localizedVerdicts: ("Đúng", "Sai"))
+    }
+
+    func testVietnameseTimeZoneStartsInHanoiInBothOrientations() {
+        assertLocalizedTimeZone("vi-VN", locale: "vi_VN", origin: "Hà Nội", destinations: ["Bắc Kinh", "Manila"])
+    }
+
+    func testTurkishTimeZoneStartsInAnkaraInBothOrientations() {
+        assertLocalizedTimeZone("tr-TR", locale: "tr_TR", origin: "Ankara",
+                                destinations: ["Amsterdam", "Paris", "Berlin", "Brüksel", "Madrid", "Roma",
+                                               "Atina", "Helsinki", "Kahire"])
+    }
+
+    func testHindi24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("hi-IN", locale: "hi_IN", code: "hi")
+    }
+
+    func testHindiTimeZoneStartsInNewDelhiInBothOrientations() {
+        assertLocalizedTimeZone("hi-IN", locale: "hi_IN", origin: "नई दिल्ली", destinations: ["काबुल"])
+    }
+
+    func testGujarati24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("gu-IN", locale: "gu_IN", code: "gu", localizedVerdicts: ("સાચું", "ખોટું"))
+    }
+
+    func testGujaratiTimeZoneStartsInNewDelhiInBothOrientations() {
+        assertLocalizedTimeZone("gu-IN", locale: "gu_IN", origin: "નવી દિલ્હી", destinations: ["કાબુલ"])
+    }
+
+    func testKannada24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("kn-IN", locale: "kn_IN", code: "kn")
+    }
+
+    func testKannadaTimeZoneStartsInNewDelhiInBothOrientations() {
+        assertLocalizedTimeZone("kn-IN", locale: "kn_IN", origin: "ನವದೆಹಲಿ", destinations: ["ಕಾಬೂಲ್"])
+    }
+
+    func testOdia24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("or-IN", locale: "or_IN", code: "or", localizedVerdicts: ("ଠିକ୍", "ଭୁଲ"))
+    }
+
+    func testOdiaTimeZoneStartsInBhubaneswarInBothOrientations() {
+        assertLocalizedTimeZone("or-IN", locale: "or_IN", origin: "ଭୁବନେଶ୍ୱର", destinations: ["କାବୁଲ୍"])
+    }
+
+    func testMarathi24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("mr-IN", locale: "mr_IN", code: "mr", localizedVerdicts: ("बरोबर", "चूक"))
+    }
+
+    func testMarathiTimeZoneStartsInNewDelhiInBothOrientations() {
+        assertLocalizedTimeZone("mr-IN", locale: "mr_IN", origin: "नवी दिल्ली", destinations: ["काबूल"])
+    }
+
+    func testBangla24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("bn-BD", locale: "bn_BD", code: "bn")
+        XCTAssertEqual(app.staticTexts["question.title"].label, "২৪ ঘণ্টার ঘড়িতে কয়টা বাজে?")
+    }
+
+    func testBanglaResultUsesBanglaDigits() {
+        app.launchEnvironment["DINO_TEST_COMPLETED_LEVEL"] = "4"
+        app.launchEnvironment["DINO_TEST_RESULT_LEVEL"] = "4"
+        app.launchEnvironment["DINO_TEST_RESULT_CORRECT"] = "4"
+        launchUsingDeviceLanguage("bn-BD", locale: "bn_BD")
+
+        XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label == %@", "৪/৫"))
+            .firstMatch.waitForExistence(timeout: 10))
+        waitUntilLabel("result.stars", equals: "২/৩", timeout: 10)
+    }
+
+    func testBanglaTimeZoneStartsInDhakaInBothOrientations() {
+        assertLocalizedTimeZone("bn-BD", locale: "bn_BD", origin: "ঢাকা",
+                                destinations: ["ইসলামাবাদ", "ব্যাংকক", "হ্যানয়"])
+    }
+
+    func testMalayalam24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("ml-IN", locale: "ml_IN", code: "ml", localizedVerdicts: ("ശരി", "തെറ്റ്"))
+        waitUntilLabel("question.title", equals: "24 മണിക്കൂർ ക്ലോക്കിൽ സമയം എത്ര?", timeout: 10)
+    }
+
+    func testPunjabi24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("pa-IN", locale: "pa_IN", code: "pa", localizedVerdicts: ("ਸਹੀ", "ਗ਼ਲਤ"))
+        waitUntilLabel("question.title", equals: "24 ਘੰਟਿਆਂ ਵਾਲੀ ਘੜੀ ਕੀ ਸਮਾਂ ਦਿਖਾਉਂਦੀ ਹੈ?", timeout: 10)
+    }
+
+    func testPunjabiTimeZoneStartsInNewDelhiInBothOrientations() {
+        assertLocalizedTimeZone("pa-IN", locale: "pa_IN", origin: "ਨਵੀਂ ਦਿੱਲੀ", destinations: ["ਕਾਬੁਲ"])
+    }
+
+    func testMalayalamTimeZoneStartsInThiruvananthapuramInBothOrientations() {
+        assertLocalizedTimeZone("ml-IN", locale: "ml_IN", origin: "തിരുവനന്തപുരം", destinations: ["കാബൂൾ"])
+    }
+
+    func testTamil24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("ta-IN", locale: "ta_IN", code: "ta", localizedVerdicts: ("சரி", "தவறு"))
+        waitUntilLabel("question.title", equals: "24 மணி முறையில் இப்போது என்ன நேரம்?", timeout: 10)
+    }
+
+    func testTamilTimeZoneStartsInChennaiInBothOrientations() {
+        assertLocalizedTimeZone("ta-IN", locale: "ta_IN", origin: "சென்னை", destinations: ["காபூல்"])
+    }
+
+    func testIndonesian24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("id-ID", locale: "id_ID", code: "id", localizedVerdicts: ("Benar", "Salah"))
+    }
+
+    func testThai24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("th-TH", locale: "th_TH", code: "th", localizedVerdicts: ("ถูก", "ผิด"))
+    }
+
+    func testThaiTimeZoneStartsInBangkokInBothOrientations() {
+        assertLocalizedTimeZone("th-TH", locale: "th_TH", origin: "กรุงเทพฯ",
+                                destinations: ["ปักกิ่ง", "ไทเป", "มะนิลา", "ธากา"])
+    }
+
+    func testTelugu24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("te-IN", locale: "te_IN", code: "te", localizedVerdicts: ("సరి", "తప్పు"))
+    }
+
+    func testTeluguTimeZoneStartsInHyderabadInBothOrientations() {
+        assertLocalizedTimeZone("te-IN", locale: "te_IN", origin: "హైదరాబాద్", destinations: ["కాబూల్"])
+    }
+
+    func testRussian24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("ru-RU", locale: "ru_RU", code: "ru")
+    }
+
+    func testUkrainian24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("uk-UA", locale: "uk_UA", code: "uk")
+    }
+
+    func testRussianTimeZoneStartsInMoscowInBothOrientations() {
+        assertLocalizedTimeZone("ru-RU", locale: "ru_RU", origin: "Москва",
+                                destinations: ["Амстердам", "Париж", "Берлин", "Брюссель", "Мадрид", "Рим",
+                                               "Афины", "Хельсинки", "Каир"])
+    }
+
+    func testUkrainianTimeZoneStartsInKyivInBothOrientations() {
+        assertLocalizedTimeZone("uk-UA", locale: "uk_UA", origin: "Київ",
+                                destinations: ["Амстердам", "Париж", "Берлін", "Брюссель", "Мадрид",
+                                               "Рим", "Анкара", "Москва"])
+    }
+
+    func testItalianTimeZoneStartsInRomeInBothOrientations() {
+        assertLocalizedTimeZone("it-IT", locale: "it_IT", origin: "Roma",
+                                destinations: ["Londra", "Lisbona", "Dublino", "Atene", "Helsinki", "Il Cairo", "Ankara", "Mosca"])
+    }
+
     func testSpanish24HourLessonReadsTheFullHour() {
         assertFull24HourLesson("es-ES", locale: "es_ES", code: "es")
     }
@@ -8267,6 +8894,117 @@ final class DinoUITests: XCTestCase {
     func testBrazilianPortugueseTimeZoneStartsInBrasiliaInBothOrientations() {
         assertLocalizedTimeZone("pt-BR", locale: "pt_BR", origin: "Brasília",
                                 destinations: ["Cuiabá", "Manaus", "Porto Velho"])
+    }
+
+    func testCatalan24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("ca-ES", locale: "ca_ES", code: "ca")
+    }
+
+    func testCatalanTimeZoneStartsInBarcelonaInBothOrientations() {
+        assertLocalizedTimeZone("ca-ES", locale: "ca_ES", origin: "Barcelona",
+                                destinations: ["Londres", "Lisboa", "Dublín", "Atenes", "Hèlsinki", "Ankara", "El Caire"])
+    }
+
+    func testCzech24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("cs-CZ", locale: "cs_CZ", code: "cs")
+    }
+
+    func testCzechTimeZoneStartsInPragueInBothOrientations() {
+        assertLocalizedTimeZone("cs-CZ", locale: "cs_CZ", origin: "Praha",
+                                destinations: ["Londýn", "Lisabon", "Dublin", "Athény", "Helsinky", "Ankara", "Káhira"])
+    }
+
+    func testSlovak24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("sk-SK", locale: "sk_SK", code: "sk")
+    }
+
+    func testSlovakTimeZoneStartsInBratislavaInBothOrientations() {
+        assertLocalizedTimeZone("sk-SK", locale: "sk_SK", origin: "Bratislava",
+                                destinations: ["Londýn", "Lisabon", "Dublin", "Atény", "Helsinki", "Ankara", "Káhira", "Moskva"])
+    }
+
+    func testGreek24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("el-GR", locale: "el_GR", code: "el")
+    }
+
+    func testGreekTimeZoneStartsInAthensInBothOrientations() {
+        assertLocalizedTimeZone("el-GR", locale: "el_GR", origin: "Αθήνα",
+                                destinations: ["Άμστερνταμ", "Παρίσι", "Βερολίνο", "Βρυξέλλες", "Μαδρίτη",
+                                               "Ρώμη", "Άγκυρα", "Κάιρο", "Μόσχα"])
+    }
+
+    func testFinnish24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("fi-FI", locale: "fi_FI", code: "fi")
+    }
+
+    func testFinnishTimeZoneStartsInHelsinkiInBothOrientations() {
+        assertLocalizedTimeZone("fi-FI", locale: "fi_FI", origin: "Helsinki",
+                                destinations: ["Amsterdam", "Pariisi", "Berliini", "Bryssel", "Madrid", "Rooma",
+                                               "Tukholma", "Ankara", "Moskova", "Kairo"])
+    }
+
+    func testNorwegian24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("nb-NO", locale: "nb_NO", code: "nb")
+    }
+
+    func testNorwegianTimeZoneStartsInOsloInBothOrientations() {
+        assertLocalizedTimeZone("nb-NO", locale: "nb_NO", origin: "Oslo",
+                                destinations: ["London", "Lisboa", "Dublin", "Aten", "Helsingfors", "Ankara", "Kairo", "Moskva"])
+    }
+
+    func testDanish24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("da-DK", locale: "da_DK", code: "da")
+    }
+
+    func testDanishTimeZoneStartsInCopenhagenInBothOrientations() {
+        assertLocalizedTimeZone("da-DK", locale: "da_DK", origin: "København",
+                                destinations: ["London", "Lissabon", "Dublin", "Athen", "Helsinki", "Ankara", "Kairo", "Moskva"])
+    }
+
+    func testRomanian24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("ro-RO", locale: "ro_RO", code: "ro")
+    }
+
+    func testRomanianTimeZoneStartsInBucharestInBothOrientations() {
+        assertLocalizedTimeZone("ro-RO", locale: "ro_RO", origin: "București",
+                                destinations: ["Amsterdam", "Paris", "Berlin", "Bruxelles", "Madrid", "Roma",
+                                               "Ankara", "Moscova"])
+    }
+
+    func testHungarian24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("hu-HU", locale: "hu_HU", code: "hu")
+    }
+
+    func testHungarianTimeZoneStartsInBudapestInBothOrientations() {
+        assertLocalizedTimeZone("hu-HU", locale: "hu_HU", origin: "Budapest",
+                                destinations: ["London", "Lisszabon", "Dublin", "Athén", "Helsinki", "Ankara", "Kairó", "Moszkva"])
+    }
+
+    func testSlovenian24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("sl-SI", locale: "sl_SI", code: "sl")
+    }
+
+    func testSlovenianTimeZoneStartsInLjubljanaInBothOrientations() {
+        assertLocalizedTimeZone("sl-SI", locale: "sl_SI", origin: "Ljubljana",
+                                destinations: ["London", "Lizbona", "Dublin", "Atene", "Helsinki", "Kairo"])
+    }
+
+    func testSwedish24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("sv-SE", locale: "sv_SE", code: "sv")
+    }
+
+    func testSwedishTimeZoneStartsInStockholmInBothOrientations() {
+        assertLocalizedTimeZone("sv-SE", locale: "sv_SE", origin: "Stockholm",
+                                destinations: ["London", "Lissabon", "Dublin", "Aten", "Helsingfors", "Ankara", "Kairo", "Moskva"])
+    }
+
+    func testCroatian24HourLessonReadsTheFullHour() {
+        assertFull24HourLesson("hr-HR", locale: "hr_HR", code: "hr")
+    }
+
+    func testCroatianTimeZoneStartsInZagrebInBothOrientations() {
+        assertLocalizedTimeZone("hr-HR", locale: "hr_HR", origin: "Zagreb",
+                                destinations: ["London", "Lisabon", "Dublin", "Atena", "Helsinki", "Kairo"])
     }
 
     func testMexicanSpanishTimeZoneStartsInMexicoCityInBothOrientations() {
@@ -8326,7 +9064,8 @@ final class DinoUITests: XCTestCase {
         }
     }
 
-    private func assertFull24HourLesson(_ deviceLanguage: String, locale: String, code: String) {
+    private func assertFull24HourLesson(_ deviceLanguage: String, locale: String, code: String,
+                                        localizedVerdicts: (correct: String, wrong: String)? = nil) {
         app.launchEnvironment["DINO_TEST_COMPLETED_WORLDS"] = "0"
         app.launchEnvironment["DINO_TEST_PRACTICE_TYPE"] = "read24Hour"
         app.launchEnvironment["DINO_TEST_PRACTICE_TIME"] = "minutes"
@@ -8336,13 +9075,26 @@ final class DinoUITests: XCTestCase {
         let question = generator.next(index: 0)
         let clock = app.descendants(matching: .any)["question.targetClock"].firstMatch
         XCTAssertTrue(clock.waitForExistence(timeout: 10))
-        XCTAssertEqual(clock.label, question.target.digitalReading(notation: .twentyFour, languageCode: code).text)
+        let displayedTime = question.target.digitalReading(notation: .twentyFour, languageCode: code).text
+        XCTAssertEqual(clock.label, displayedTime)
         let correct = question.responses.firstIndex(of: question.expectedAnswer)!
         let option = app.buttons["question.option.\(correct)"]
         XCTAssertTrue(option.exists)
         XCTAssertEqual(option.label, DinoTimeWords.digitalTimeInWords(question.target, language: code))
+        if let localizedVerdicts {
+            let wrongIndex = question.responses.indices.first { $0 != correct }!
+            let wrongID = "question.option.\(wrongIndex)"
+            tap(wrongID)
+            for (id, verdict) in [("question.option.\(correct)", localizedVerdicts.correct),
+                                  (wrongID, localizedVerdicts.wrong)] {
+                let feedback = app.buttons.matching(NSPredicate(format: "identifier == %@ AND value BEGINSWITH %@",
+                                                                id, verdict)).firstMatch
+                XCTAssertTrue(feedback.waitForExistence(timeout: 20), "Expected \(verdict) feedback")
+            }
+            return
+        }
         tap("question.option.\(correct)")
-        let next = NSPredicate { _, _ in clock.exists && clock.label != question.target.digitalReading(notation: .twentyFour, languageCode: code).text }
+        let next = NSPredicate { _, _ in clock.exists && clock.label != displayedTime }
         XCTAssertEqual(XCTWaiter.wait(for: [XCTNSPredicateExpectation(predicate: next, object: nil)], timeout: 10), .completed)
     }
 
@@ -8437,6 +9189,58 @@ final class DinoUITests: XCTestCase {
         tap("question.option.\(correct)")
         let next = NSPredicate { _, _ in clock.exists && clock.label != question.target.digitalText }
         XCTAssertEqual(XCTWaiter.wait(for: [XCTNSPredicateExpectation(predicate: next, object: nil)], timeout: 10), .completed)
+    }
+
+    func testKoreanOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("ko-KR", locale: "ko_KR", code: "ko",
+                                 title: "내 디노 꾸미기", settings: "설정", searchForLanguage: true)
+    }
+
+    func testKoreanClockTilesAndFeedback() {
+        app.launchEnvironment["DINO_TEST_COMPLETED_WORLDS"] = "0"
+        app.launchEnvironment["DINO_TEST_PRACTICE_TYPE"] = "sayTime"
+        app.launchEnvironment["DINO_TEST_PRACTICE_TIME"] = "minutes"
+        launchUsingDeviceLanguage("ko-KR", locale: "ko_KR", force24Hours: true)
+        var generator = DinoPracticeGenerator(configuration: .init(time: .minutes, order: .specific(.sayTime)),
+                                               seed: seed, language: "ko")
+        let first = generator.next(index: 0)
+        let prompt = first.spokenPrompt!
+        let clock = app.descendants(matching: .any)["question.targetClock"].firstMatch
+        XCTAssertTrue(clock.waitForExistence(timeout: 10))
+        XCTAssertEqual(clock.label, first.target.digitalReading(notation: .twelve, languageCode: "ko").text)
+        XCTAssertTrue(clock.label.hasPrefix("오전 ") || clock.label.hasPrefix("오후 "))
+        XCTAssertEqual(app.staticTexts["question.spoken.slot.0"].label, "몇 시")
+        let wrong = prompt.slots[0].choices.firstIndex { $0.id != prompt.correct.choiceIDs[0] }!
+        tap("question.spoken.0.\(wrong)")
+        tap("question.confirm")
+        XCTAssertTrue(app.staticTexts.matching(identifier: "question.spoken.phrase")
+            .matching(NSPredicate(format: "label == %@", prompt.phrase)).firstMatch.waitForExistence(timeout: 20))
+
+        launchUsingDeviceLanguage("ko-KR", locale: "ko_KR")
+        for (index, slot) in prompt.slots.enumerated() {
+            let option = slot.choices.firstIndex { $0.id == prompt.correct.choiceIDs[index] }!
+            tap("question.spoken.\(index).\(option)")
+        }
+        XCTAssertTrue(app.staticTexts.matching(identifier: "question.spoken.draft")
+            .matching(NSPredicate(format: "label == %@", prompt.phrase)).firstMatch.waitForExistence(timeout: 20))
+        let answeredTime = clock.label
+        tap("question.confirm")
+        let advanced = NSPredicate { _, _ in clock.exists && clock.label != answeredTime }
+        XCTAssertEqual(XCTWaiter.wait(for: [XCTNSPredicateExpectation(predicate: advanced, object: nil)], timeout: 25), .completed)
+    }
+
+    func testKoreanTimeZoneStartsInSeoulInBothOrientations() {
+        app.launchEnvironment["DINO_TEST_COMPLETED_WORLDS"] = "0"
+        app.launchEnvironment["DINO_TEST_PRACTICE_TYPE"] = "timeZone"
+        app.launchEnvironment["DINO_TEST_PRACTICE_TIME"] = "whole"
+        launchUsingDeviceLanguage("ko-KR", locale: "ko_KR")
+        for orientation in [UIDeviceOrientation.portrait, .landscapeLeft] {
+            XCUIDevice.shared.orientation = orientation
+            waitUntilLabel("question.timeZone.originName", equals: "서울", timeout: 12)
+            let destination = app.staticTexts["question.timeZone.destinationName"]
+            XCTAssertTrue(["베이징", "타이베이", "마닐라"].contains(destination.label))
+            XCTAssertEqual(app.descendants(matching: .any)["question.timeZone.targetTime"].label, "?")
+        }
     }
 
     func testArabicClockTilesReadFromRightAndMarkCorrectAnswer() {

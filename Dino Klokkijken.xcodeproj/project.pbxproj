@@ -49,6 +49,7 @@
 		DA011126AD01000000000002 /* Dino/Core/DinoGameLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA011126AD01000000000001 /* Dino/Core/DinoGameLayout.swift */; };
 		DA1A20261011000000000002 /* Dino/Views/JungleLandscape.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1A20261011000000000001 /* Dino/Views/JungleLandscape.swift */; };
 		DA1A20261011000000000004 /* Dino/Views/AdventureHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1A20261011000000000003 /* Dino/Views/AdventureHeader.swift */; };
+		DA0220261202000000000002 /* Dino/Views/AppStorePreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0220261202000000000001 /* Dino/Views/AppStorePreview.swift */; };
 		DA202026BD02000000000002 /* Dino/Views/ResultWorldScenery.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA202026BD02000000000001 /* Dino/Views/ResultWorldScenery.swift */; };
 		DA202026BD03000000000002 /* Dino/Views/ResultWorldPodium.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA202026BD03000000000001 /* Dino/Views/ResultWorldPodium.swift */; };
 		DB121026AB12000000000001 /* Dino/Core/DinoAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA121026AB12000000000001 /* Dino/Core/DinoAppearance.swift */; };
@@ -171,6 +172,7 @@
 		DA192026BD01000000000003 /* Dino/Resources/TimeZoneMap.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Dino/Resources/TimeZoneMap.json; sourceTree = SOURCE_ROOT; };
 		DA1A20261011000000000001 /* Dino/Views/JungleLandscape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/JungleLandscape.swift; sourceTree = SOURCE_ROOT; };
 		DA1A20261011000000000003 /* Dino/Views/AdventureHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/AdventureHeader.swift; sourceTree = SOURCE_ROOT; };
+		DA0220261202000000000001 /* Dino/Views/AppStorePreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/AppStorePreview.swift; sourceTree = SOURCE_ROOT; };
 		DA202026BD01000000000001 /* Dino/Views/DinoDesert.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/DinoDesert.swift; sourceTree = SOURCE_ROOT; };
 		DA202026BD02000000000001 /* Dino/Views/ResultWorldScenery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/ResultWorldScenery.swift; sourceTree = SOURCE_ROOT; };
 		DA202026BD03000000000001 /* Dino/Views/ResultWorldPodium.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/ResultWorldPodium.swift; sourceTree = SOURCE_ROOT; };
@@ -305,6 +307,7 @@
 				DA132026BD01000000000001 /* Dino/Views/WorldBossArt.swift */,
 				DA202026BD01000000000001 /* Dino/Views/DinoDesert.swift */,
 				DA1A20261011000000000003 /* Dino/Views/AdventureHeader.swift */,
+				DA0220261202000000000001 /* Dino/Views/AppStorePreview.swift */,
 				EA69CB435385B9A4C726D862 /* Dino/Views/Friends.swift */,
 				0B80587E32D18C0831D8ACC9 /* Dino/Views/OnboardingFlow.swift */,
 				DA232026BD01000000000001 /* Dino/Views/MapOpeningView.swift */,
@@ -423,16 +426,47 @@
 				"en-AU",
 				ar,
 				ja,
+				id,
+				ko,
+				th,
 				"zh-Hans",
 				"zh-Hant",
 				he,
 				ur,
+				hi,
+				bn,
+				gu,
+				ml,
+				kn,
+				or,
+				mr,
+				pa,
+				ta,
+				te,
 				fr,
 				"fr-CA",
 				es,
 				"es-MX",
 				"pt-PT",
 				"pt-BR",
+				ca,
+				cs,
+				sk,
+				da,
+				nb,
+				sv,
+				sl,
+				hr,
+				fi,
+				it,
+				el,
+				hu,
+				ru,
+				uk,
+				ro,
+				tr,
+				vi,
+				ms,
 			);
 			mainGroup = F951E627307BE01100FF04C4;
 			minimizedProjectReferenceProxies = 1;
@@ -534,6 +568,7 @@
 				DB132026BD01000000000001 /* Dino/Views/WorldBossArt.swift in Sources */,
 				DB202026BD01000000000001 /* Dino/Views/DinoDesert.swift in Sources */,
 				DA1A20261011000000000004 /* Dino/Views/AdventureHeader.swift in Sources */,
+				DA0220261202000000000002 /* Dino/Views/AppStorePreview.swift in Sources */,
 				F951E835307BE03500FF04C4 /* Dino/Core/SeededGenerator.swift in Sources */,
 				F951E834307BE03500FF04C4 /* DinoTimeAdventureApp.swift in Sources */,
 				F951E836307BE03500FF04C4 /* Localization.swift in Sources */,

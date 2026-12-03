@@ -702,10 +702,70 @@ struct DinoTimeVocabulary: Sendable {
     var decimalZoneHours = false
     var unitSpacing = " "
     var singularZoneUnit: String? = nil
+    var questionMinutes: (@Sendable (Int, String) -> String)?
+    var questionHours: (@Sendable (Int, String) -> String)?
+    var withZoneDirection: @Sendable (String, String) -> String = { "\($0) \($1)" }
+    var digitalDurationSeparator = ":"
+    var midnightSuffix: String? = nil
+    var noonSuffix: String? = nil
 
     func hourUnit(for minutes: Int) -> String {
         minutes == 60 ? singularZoneUnit ?? zoneUnit : zoneUnit
     }
+
+    static let thai = Self(
+        dayPartSuffixes: [.night: "กลางคืน", .morning: "เช้า", .afternoon: "บ่าย", .evening: "เย็น"],
+        spokenHours: { "\($1) ชั่วโมง" }, spokenMinutes: { "\($1) นาที" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0) ชม." }, shortMinutes: { "\($0) นาที" },
+        zoneUnit: "ชม.", atlasZoneUnit: "ชม.", shortHoursColumnWidth: 42,
+        withDayPart: { "\($0) (ช่วง\($1))" },
+        formalClockTime: { SpokenTimeLanguage.thaiDigitalTime($0) },
+        decimalZoneHours: true,
+        withZoneDirection: { "\($1) \($0)" }
+    )
+
+    static let vietnamese = Self(
+        dayPartSuffixes: [.night: "đêm", .morning: "sáng", .afternoon: "chiều", .evening: "tối"],
+        spokenHours: { "\($1) giờ" }, spokenMinutes: { "\($1) phút" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0)\u{00A0}giờ" }, shortMinutes: { "\($0)\u{00A0}ph" },
+        zoneUnit: "giờ", atlasZoneUnit: "giờ", shortHoursColumnWidth: 42,
+        formalClockTime: { SpokenTimeLanguage.vietnameseDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}", noonSuffix: "trưa"
+    )
+
+    static let indonesian = Self(
+        dayPartSuffixes: [.night: "dini hari", .morning: "pagi", .afternoon: "siang dan sore", .evening: "malam"],
+        spokenHours: { "\($1) jam" }, spokenMinutes: { "\($1) menit" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0) jam" }, shortMinutes: { "\($0) mnt" },
+        zoneUnit: "jam", atlasZoneUnit: "jam", shortHoursColumnWidth: 42,
+        formalClockTime: { SpokenTimeLanguage.indonesianDigitalTime($0) },
+        decimalZoneHours: true, digitalDurationSeparator: "."
+    )
+
+    static let malay = Self(
+        dayPartSuffixes: [.night: "malam", .morning: "pagi", .afternoon: "tengah hari", .evening: "petang"],
+        spokenHours: { "\($1) jam" }, spokenMinutes: { "\($1) minit" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0) j" }, shortMinutes: { "\($0) min" },
+        zoneUnit: "jam", atlasZoneUnit: "j", shortHoursColumnWidth: 29,
+        formalClockTime: { SpokenTimeLanguage.malayDigitalTime($0) },
+        decimalZoneHours: true, midnightSuffix: "tengah malam"
+    )
+
+    static let turkish = Self(
+        dayPartSuffixes: [.night: "gece", .morning: "sabah",
+                          .afternoon: "öğleden sonra", .evening: "akşam"],
+        spokenHours: { "\($1) saat" }, spokenMinutes: { "\($1) dakika" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0)\u{00A0}sa" }, shortMinutes: { "\($0)\u{00A0}dk" },
+        zoneUnit: "sa", atlasZoneUnit: "sa", shortHoursColumnWidth: 32,
+        withDayPart: { "\($1) \($0)" },
+        formalClockTime: { SpokenTimeLanguage.turkishDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
 
     static let english = Self(
         dayPartSuffixes: [.night: "at night", .morning: "in the morning",
@@ -733,6 +793,32 @@ struct DinoTimeVocabulary: Sendable {
             let hour = time.hour == 1 ? "ein" : SpokenTimeLanguage.germanNumber(time.hour)
             return time.minute == 0 ? "\(hour) Uhr" : "\(hour) Uhr \(SpokenTimeLanguage.germanNumber(time.minute))"
         }
+    )
+    static let romanian = Self(
+        dayPartSuffixes: [.night: "noaptea", .morning: "dimineața",
+                          .afternoon: "după-amiaza", .evening: "seara"],
+        spokenHours: { count, number in
+            SpokenTimeLanguage.romanianQuantity(count, number: number, singular: "o oră", plural: "ore")
+        },
+        spokenMinutes: { count, number in
+            SpokenTimeLanguage.romanianQuantity(count, number: number, singular: "un minut", plural: "minute")
+        },
+        joinSpokenUnits: { "\($0) și \($1)" },
+        shortHours: { "\($0)\u{00A0}h" }, shortMinutes: { "\($0)\u{00A0}min" },
+        zoneUnit: "h", atlasZoneUnit: "h", shortHoursColumnWidth: 32,
+        formalClockTime: { SpokenTimeLanguage.romanianDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+    static let italian = Self(
+        dayPartSuffixes: [.night: "di notte", .morning: "del mattino",
+                          .afternoon: "del pomeriggio", .evening: "di sera"],
+        spokenHours: { count, number in count == 1 ? "un’ora" : "\(number) ore" },
+        spokenMinutes: { count, number in count == 1 ? "un minuto" : "\(number) minuti" },
+        joinSpokenUnits: { "\($0) e \($1)" },
+        shortHours: { "\($0)\u{00A0}h" }, shortMinutes: { "\($0)\u{00A0}min" },
+        zoneUnit: "h", atlasZoneUnit: "h", shortHoursColumnWidth: 32,
+        formalClockTime: { SpokenTimeLanguage.italianDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
     )
     static let spanish = Self(
         dayPartSuffixes: [.night: "de la madrugada", .morning: "de la mañana",
@@ -769,6 +855,270 @@ struct DinoTimeVocabulary: Sendable {
         vocabulary.formalClockTime = { SpokenTimeLanguage.portugueseDigitalTime($0, brazilian: true) }
         return vocabulary
     }()
+    static let ukrainian = Self(
+        dayPartSuffixes: [.night: "ніч", .morning: "ранок", .afternoon: "день", .evening: "вечір"],
+        spokenHours: { SpokenTimeLanguage.ukrainianHours($0, number: $1) },
+        spokenMinutes: { SpokenTimeLanguage.ukrainianMinutes($0, number: $1) },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0)\u{00A0}год" }, shortMinutes: { "\($0)\u{00A0}хв" },
+        zoneUnit: "год", atlasZoneUnit: "год", shortHoursColumnWidth: 42,
+        withDayPart: { "\($0) (\($1))" },
+        formalClockTime: { SpokenTimeLanguage.ukrainianDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}",
+        questionMinutes: { SpokenTimeLanguage.ukrainianMinutes($0, number: $1, accusative: true) },
+        questionHours: { SpokenTimeLanguage.ukrainianHours($0, number: $1, accusative: true) }
+    )
+    static let kannada = Self(
+        dayPartSuffixes: [.night: "ರಾತ್ರಿ", .morning: "ಬೆಳಗ್ಗೆ", .afternoon: "ಮಧ್ಯಾಹ್ನ", .evening: "ಸಂಜೆ"],
+        spokenHours: { "\($1) ಗಂಟೆ" }, spokenMinutes: { "\($1) ನಿಮಿಷ" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0)\u{00A0}ಗಂ." }, shortMinutes: { "\($0)\u{00A0}ನಿ." },
+        zoneUnit: "ಗಂ.", atlasZoneUnit: "ಗಂ.", shortHoursColumnWidth: 42,
+        withDayPart: { "\($1) \($0)" },
+        formalClockTime: { SpokenTimeLanguage.kannadaDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+    static let bangla = Self(
+        dayPartSuffixes: [.night: "রাত ও ভোর", .morning: "সকাল", .afternoon: "দুপুর ও বিকেল", .evening: "সন্ধ্যা ও রাত"],
+        spokenHours: { "\($1) ঘণ্টা" }, spokenMinutes: { "\($1) মিনিট" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0) ঘ." }, shortMinutes: { "\($0) মি." },
+        zoneUnit: "ঘণ্টা", atlasZoneUnit: "ঘ.", shortHoursColumnWidth: 42,
+        withDayPart: { "\($0) (\($1))" },
+        formalClockTime: { SpokenTimeLanguage.banglaDigitalTime($0) },
+        decimalZoneHours: true
+    )
+    static let odia = Self(
+        dayPartSuffixes: [.night: "ରାତି", .morning: "ସକାଳ", .afternoon: "ଅପରାହ୍ଣ", .evening: "ସନ୍ଧ୍ୟା"],
+        spokenHours: { "\($1) ଘଣ୍ଟା" }, spokenMinutes: { "\($1) ମିନିଟ୍" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0) ଘ." }, shortMinutes: { "\($0) ମି." },
+        zoneUnit: "ଘଣ୍ଟା", atlasZoneUnit: "ଘ.", shortHoursColumnWidth: 42,
+        withDayPart: { "\($1) \($0)" },
+        formalClockTime: { SpokenTimeLanguage.odiaDigitalTime($0) },
+        decimalZoneHours: true
+    )
+    static let tamil = Self(
+        dayPartSuffixes: [.night: "இரவு", .morning: "காலை", .afternoon: "பிற்பகல்", .evening: "மாலை"],
+        spokenHours: { count, number in "\(count == 1 ? "ஒரு" : number) மணி நேரம்" },
+        spokenMinutes: { count, number in "\(count == 1 ? "ஒரு" : number) நிமிடம்" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0) ம." }, shortMinutes: { "\($0) நி." },
+        zoneUnit: "மணி", atlasZoneUnit: "ம.", shortHoursColumnWidth: 42,
+        withDayPart: { "\($1) \($0)" },
+        formalClockTime: { SpokenTimeLanguage.tamilDigitalTime($0) },
+        decimalZoneHours: true
+    )
+    static let telugu = Self(
+        dayPartSuffixes: [.night: "రాత్రి", .morning: "ఉదయం",
+                          .afternoon: "మధ్యాహ్నం", .evening: "సాయంత్రం"],
+        spokenHours: { count, number in count == 1 ? "ఒక గంట" : "\(number) గంటలు" },
+        spokenMinutes: { count, number in count == 1 ? "ఒక నిమిషం" : "\(number) నిమిషాలు" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0) గం." }, shortMinutes: { "\($0) ని." },
+        zoneUnit: "గంటలు", atlasZoneUnit: "గం.", shortHoursColumnWidth: 42,
+        withDayPart: { "\($1) \($0)" },
+        formalClockTime: { SpokenTimeLanguage.teluguDigitalTime($0) },
+        decimalZoneHours: true, singularZoneUnit: "గంట"
+    )
+    static let malayalam = Self(
+        dayPartSuffixes: [.night: "രാത്രി", .morning: "രാവിലെ", .afternoon: "ഉച്ചയ്ക്കുശേഷം", .evening: "വൈകുന്നേരം"],
+        spokenHours: { "\($0 == 1 ? "ഒരു" : $1) മണിക്കൂർ" },
+        spokenMinutes: { "\($0 == 1 ? "ഒരു" : $1) മിനിറ്റ്" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0) മ." }, shortMinutes: { "\($0) മി." },
+        zoneUnit: "മണിക്കൂർ", atlasZoneUnit: "മ.", shortHoursColumnWidth: 42,
+        withDayPart: { "\($1) \($0)" },
+        formalClockTime: { SpokenTimeLanguage.malayalamDigitalTime($0) },
+        decimalZoneHours: true
+    )
+    static let gujarati = Self(
+        dayPartSuffixes: [.night: "રાતે", .morning: "સવારે", .afternoon: "બપોરે", .evening: "સાંજે"],
+        spokenHours: { "\($1) કલાક" }, spokenMinutes: { "\($1) મિનિટ" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0)\u{00A0}ક." }, shortMinutes: { "\($0)\u{00A0}મિ." },
+        zoneUnit: "કલાક", atlasZoneUnit: "ક.", shortHoursColumnWidth: 42,
+        withDayPart: { "\($1) \($0)" },
+        formalClockTime: { SpokenTimeLanguage.gujaratiDigitalTime($0) },
+        decimalZoneHours: true
+    )
+    static let marathi = Self(
+        dayPartSuffixes: [.night: "रात्री", .morning: "सकाळी", .afternoon: "दुपारी", .evening: "संध्याकाळी"],
+        spokenHours: { "\($1) तास" },
+        spokenMinutes: { count, number in "\(number) \(count == 1 ? "मिनिट" : "मिनिटे")" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0)\u{00A0}ता." }, shortMinutes: { "\($0)\u{00A0}मि." },
+        zoneUnit: "ता.", atlasZoneUnit: "ता.", shortHoursColumnWidth: 42,
+        withDayPart: { "\($1) \($0)" },
+        formalClockTime: { SpokenTimeLanguage.marathiDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+    static let punjabi = Self(
+        dayPartSuffixes: [.night: "ਰਾਤ ਦੇ", .morning: "ਸਵੇਰ ਦੇ", .afternoon: "ਦੁਪਹਿਰ ਦੇ", .evening: "ਸ਼ਾਮ ਦੇ"],
+        spokenHours: { count, number in "\(number) \(count == 1 ? "ਘੰਟਾ" : "ਘੰਟੇ")" },
+        spokenMinutes: { _, number in "\(number) ਮਿੰਟ" },
+        joinSpokenUnits: { "\($0) ਤੇ \($1)" },
+        shortHours: { "\($0)\u{00A0}ਘੰ." }, shortMinutes: { "\($0)\u{00A0}ਮਿੰ." },
+        zoneUnit: "ਘੰ.", atlasZoneUnit: "ਘੰ.", shortHoursColumnWidth: 42,
+        withDayPart: { "\($1) \($0)" },
+        formalClockTime: { SpokenTimeLanguage.punjabiDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+    static let hindi = Self(
+        dayPartSuffixes: [.night: "रात", .morning: "सुबह", .afternoon: "दोपहर", .evening: "शाम"],
+        spokenHours: { count, number in "\(number) \(count == 1 ? "घंटा" : "घंटे")" },
+        spokenMinutes: { _, number in "\(number) मिनट" },
+        joinSpokenUnits: { "\($0) और \($1)" },
+        shortHours: { "\($0)\u{00A0}घं." }, shortMinutes: { "\($0)\u{00A0}मि." },
+        zoneUnit: "घं.", atlasZoneUnit: "घं.", shortHoursColumnWidth: 42,
+        withDayPart: { "\($1) \($0)" },
+        formalClockTime: { SpokenTimeLanguage.hindiDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+    static let russian = Self(
+        dayPartSuffixes: [.night: "ночи", .morning: "утра", .afternoon: "дня", .evening: "вечера"],
+        spokenHours: { SpokenTimeLanguage.russianHours($0, number: $1) },
+        spokenMinutes: { SpokenTimeLanguage.russianMinutes($0, number: $1) },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0)\u{00A0}ч" }, shortMinutes: { "\($0)\u{00A0}мин" },
+        zoneUnit: "ч", atlasZoneUnit: "ч", shortHoursColumnWidth: 32,
+        formalClockTime: { SpokenTimeLanguage.russianDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}",
+        questionMinutes: { SpokenTimeLanguage.russianMinutes($0, number: $1, accusative: true) }
+    )
+    static let greek = Self(
+        dayPartSuffixes: [.night: "τη νύχτα", .morning: "το πρωί",
+                          .afternoon: "το απόγευμα", .evening: "το βράδυ"],
+        spokenHours: { count, number in count == 1 ? "μία ώρα" : "\(number) ώρες" },
+        spokenMinutes: { count, number in count == 1 ? "ένα λεπτό" : "\(number) λεπτά" },
+        joinSpokenUnits: { "\($0) και \($1)" },
+        shortHours: { "\($0)\u{00A0}ώ." }, shortMinutes: { "\($0)\u{00A0}λεπ." },
+        zoneUnit: "ώ.", atlasZoneUnit: "ώ.", shortHoursColumnWidth: 40,
+        formalClockTime: { SpokenTimeLanguage.greekDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+    static let hungarian = Self(
+        dayPartSuffixes: [.night: "éjjel", .morning: "reggel", .afternoon: "délután", .evening: "este"],
+        spokenHours: { count, _ in "\(SpokenTimeLanguage.hungarianNumber(count, beforeUnit: true)) óra" },
+        spokenMinutes: { count, _ in "\(SpokenTimeLanguage.hungarianNumber(count, beforeUnit: true)) perc" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0)\u{00A0}óra" }, shortMinutes: { "\($0)\u{00A0}perc" },
+        zoneUnit: "óra", atlasZoneUnit: "ó", shortHoursColumnWidth: 44,
+        withDayPart: { "\($1) \($0)" },
+        formalClockTime: { SpokenTimeLanguage.hungarianDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+
+    static let croatian = Self(
+        dayPartSuffixes: [.night: "noću", .morning: "ujutro",
+                          .afternoon: "poslijepodne", .evening: "navečer"],
+        spokenHours: { SpokenTimeLanguage.croatianHours($0, number: $1) },
+        spokenMinutes: { SpokenTimeLanguage.croatianMinutes($0, number: $1) },
+        joinSpokenUnits: { "\($0) i \($1)" },
+        shortHours: { "\($0)\u{00A0}h" }, shortMinutes: { "\($0)\u{00A0}min" },
+        zoneUnit: "h", atlasZoneUnit: "h", shortHoursColumnWidth: 32,
+        formalClockTime: { SpokenTimeLanguage.croatianDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+    static let finnish = Self(
+        dayPartSuffixes: [.night: "yöllä", .morning: "aamulla", .afternoon: "iltapäivällä", .evening: "illalla"],
+        spokenHours: { count, number in count == 1 ? "yksi tunti" : "\(number) tuntia" },
+        spokenMinutes: { count, number in count == 1 ? "yksi minuutti" : "\(number) minuuttia" },
+        joinSpokenUnits: { "\($0) ja \($1)" },
+        shortHours: { "\($0)\u{00A0}h" }, shortMinutes: { "\($0)\u{00A0}min" },
+        zoneUnit: "h", atlasZoneUnit: "h", shortHoursColumnWidth: 32,
+        formalClockTime: { SpokenTimeLanguage.finnishDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+    static let slovenian = Self(
+        dayPartSuffixes: [.night: "ponoči", .morning: "zjutraj", .afternoon: "popoldne", .evening: "zvečer"],
+        spokenHours: { count, number in
+            switch count % 100 {
+            case 1: count == 1 ? "ena ura" : "\(number) ura"
+            case 2: count == 2 ? "dve uri" : "\(number) uri"
+            case 3...4: "\(number) ure"
+            default: "\(number) ur"
+            }
+        },
+        spokenMinutes: { count, number in
+            switch count % 100 {
+            case 1: count == 1 ? "ena minuta" : "\(number) minuta"
+            case 2: count == 2 ? "dve minuti" : "\(number) minuti"
+            case 3...4: "\(number) minute"
+            default: "\(number) minut"
+            }
+        },
+        joinSpokenUnits: { "\($0) in \($1)" },
+        shortHours: { "\($0)\u{00A0}h" }, shortMinutes: { "\($0)\u{00A0}min" },
+        zoneUnit: "h", atlasZoneUnit: "h", shortHoursColumnWidth: 32,
+        formalClockTime: { SpokenTimeLanguage.slovenianDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+
+    static let norwegianBokmal = Self(
+        dayPartSuffixes: [.night: "om natta", .morning: "om morgenen",
+                          .afternoon: "om ettermiddagen", .evening: "om kvelden"],
+        spokenHours: { count, number in count == 1 ? "én time" : "\(number) timer" },
+        spokenMinutes: { count, number in count == 1 ? "ett minutt" : "\(number) minutter" },
+        joinSpokenUnits: { "\($0) og \($1)" },
+        shortHours: { "\($0)\u{00A0}t" }, shortMinutes: { "\($0)\u{00A0}min" },
+        zoneUnit: "t", atlasZoneUnit: "t", shortHoursColumnWidth: 32,
+        formalClockTime: { SpokenTimeLanguage.norwegianDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+    static let danish = Self(
+        dayPartSuffixes: [.night: "om natten", .morning: "om morgenen",
+                          .afternoon: "om eftermiddagen", .evening: "om aftenen"],
+        spokenHours: { count, number in count == 1 ? "en time" : "\(number) timer" },
+        spokenMinutes: { count, number in count == 1 ? "et minut" : "\(number) minutter" },
+        joinSpokenUnits: { "\($0) og \($1)" },
+        shortHours: { "\($0)\u{00A0}t" }, shortMinutes: { "\($0)\u{00A0}min" },
+        zoneUnit: "t", atlasZoneUnit: "t", shortHoursColumnWidth: 32,
+        formalClockTime: { SpokenTimeLanguage.danishDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+    static let swedish = Self(
+        dayPartSuffixes: [.night: "på natten", .morning: "på morgonen",
+                          .afternoon: "på eftermiddagen", .evening: "på kvällen"],
+        spokenHours: { count, number in count == 1 ? "en timme" : "\(number) timmar" },
+        spokenMinutes: { count, number in count == 1 ? "en minut" : "\(number) minuter" },
+        joinSpokenUnits: { "\($0) och \($1)" },
+        shortHours: { "\($0)\u{00A0}h" }, shortMinutes: { "\($0)\u{00A0}min" },
+        zoneUnit: "h", atlasZoneUnit: "h", shortHoursColumnWidth: 32,
+        formalClockTime: { SpokenTimeLanguage.swedishDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+    static let slovak = Self(
+        dayPartSuffixes: [.night: "v noci", .morning: "ráno", .afternoon: "popoludní", .evening: "večer"],
+        spokenHours: { SpokenTimeLanguage.slovakHours($0, number: $1) },
+        spokenMinutes: { SpokenTimeLanguage.slovakMinutes($0, number: $1) },
+        joinSpokenUnits: { "\($0) a \($1)" },
+        shortHours: { "\($0)\u{00A0}h" }, shortMinutes: { "\($0)\u{00A0}min" },
+        zoneUnit: "h", atlasZoneUnit: "h", shortHoursColumnWidth: 32,
+        formalClockTime: { SpokenTimeLanguage.slovakDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+    static let czech = Self(
+        dayPartSuffixes: [.night: "v noci", .morning: "ráno", .afternoon: "odpoledne", .evening: "večer"],
+        spokenHours: { SpokenTimeLanguage.czechHours($0, number: $1) },
+        spokenMinutes: { SpokenTimeLanguage.czechMinutes($0, number: $1) },
+        joinSpokenUnits: { "\($0) a \($1)" },
+        shortHours: { "\($0)\u{00A0}h" }, shortMinutes: { "\($0)\u{00A0}min" },
+        zoneUnit: "h", atlasZoneUnit: "h", shortHoursColumnWidth: 32,
+        formalClockTime: { SpokenTimeLanguage.czechDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+    static let catalan = Self(
+        dayPartSuffixes: [.night: "de la matinada", .morning: "del matí",
+                          .afternoon: "de la tarda", .evening: "del vespre"],
+        spokenHours: { count, number in count == 1 ? "una hora" : "\(number) hores" },
+        spokenMinutes: { count, number in count == 1 ? "un minut" : "\(number) minuts" },
+        joinSpokenUnits: { "\($0) i \($1)" },
+        shortHours: { "\($0)\u{00A0}h" }, shortMinutes: { "\($0)\u{00A0}min" },
+        zoneUnit: "h", atlasZoneUnit: "h", shortHoursColumnWidth: 32,
+        formalClockTime: { SpokenTimeLanguage.catalanDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
     static let french = Self(
         dayPartSuffixes: [.night: "de la nuit", .morning: "du matin",
                           .afternoon: "de l’après-midi", .evening: "du soir"],
@@ -857,6 +1207,21 @@ struct DinoTimeVocabulary: Sendable {
         },
         unitSpacing: ""
     )
+
+    static let korean = Self(
+        dayPartSuffixes: [.night: "밤", .morning: "아침", .afternoon: "오후", .evening: "저녁"],
+        spokenHours: { count, _ in "\(SpokenTimeLanguage.koreanHourCount(count)) 시간" },
+        spokenMinutes: { count, _ in "\(SpokenTimeLanguage.koreanNumber(count)) 분" },
+        joinSpokenUnits: { "\($0) \($1)" },
+        shortHours: { "\($0)시간" }, shortMinutes: { "\($0)분" },
+        zoneUnit: "시간", atlasZoneUnit: "시간", shortHoursColumnWidth: 48,
+        withDayPart: { time, part in "\(part) \(time)" },
+        formalClockTime: { time in
+            let hour = SpokenTimeLanguage.koreanHour(time.hour)
+            return time.minute == 0 ? hour : "\(hour) \(SpokenTimeLanguage.koreanNumber(time.minute)) 분"
+        },
+        decimalZoneHours: true
+    )
 }
 
 enum DinoTimeWords {
@@ -883,7 +1248,7 @@ enum DinoTimeWords {
     }
 
     static func time(_ time: ClockTime, language: String, dayPart: Bool = false,
-                     schedule: DinoDayPartSchedule = .standard) -> String {
+                     schedule: DinoDayPartSchedule? = nil) -> String {
         let profile = AppLanguage.resolved(language)
         let text = profile.spokenTime.description(for: time) { number($0, language: language) }
         guard dayPart else { return text }
@@ -891,14 +1256,17 @@ enum DinoTimeWords {
     }
 
     static func digitalTimeInWords(_ time: ClockTime, language: String, dayPart: Bool = false,
-                                   schedule: DinoDayPartSchedule = .standard) -> String {
+                                   schedule: DinoDayPartSchedule? = nil) -> String {
         let vocabulary = AppLanguage.resolved(language).timeVocabulary
         return vocabulary.formalClockTime?(time) ?? Self.time(time, language: language, dayPart: dayPart, schedule: schedule)
     }
 
-    static func dayPartSuffix(_ time: ClockTime, language: String, schedule: DinoDayPartSchedule = .standard) -> String {
-        let part = DinoDayPart(hour: time.hour, schedule: schedule)
-        let words = AppLanguage.resolved(language).timeVocabulary
+    static func dayPartSuffix(_ time: ClockTime, language: String, schedule: DinoDayPartSchedule? = nil) -> String {
+        let profile = AppLanguage.resolved(language)
+        let part = DinoDayPart(hour: time.hour, schedule: schedule ?? profile.defaultDayPartSchedule)
+        let words = profile.timeVocabulary
+        if time.hour == 0, part == .night, let midnight = words.midnightSuffix { return midnight }
+        if time.hour == 12, part == .afternoon, let noon = words.noonSuffix { return noon }
         return words.dayPartSuffixes[part] ?? DinoTimeVocabulary.english.dayPartSuffixes[part]!
     }
 
@@ -918,7 +1286,8 @@ enum DinoTimeWords {
     static func digitalDuration(_ minutes: Int, language: String = "en") -> String {
         let hours = number(minutes / 60, language: language, minimumDigits: 2)
         let remainder = number(minutes % 60, language: language, minimumDigits: 2)
-        return "\(hours):\(remainder)"
+        let separator = AppLanguage.resolved(language).timeVocabulary.digitalDurationSeparator
+        return "\(hours)\(separator)\(remainder)"
     }
 
     static func compactHours(_ value: Int, language: String) -> String {
@@ -944,13 +1313,15 @@ enum DinoTimeWords {
         Self.time(time, language: language, dayPart: time.hour == 0 || time.hour > 12)
     }
 
-    static func spokenDuration(_ minutes: Int, language: String) -> String {
+    static func spokenDuration(_ minutes: Int, language: String, forQuestion: Bool = false) -> String {
         let hours = abs(minutes) / 60
         let mins = abs(minutes) % 60
         let words = AppLanguage.resolved(language).timeVocabulary
-        if hours == 0 { return Self.minutes(mins, language: language) }
-        let hourText = words.spokenHours(hours, number(hours, language: language))
-        return mins == 0 ? hourText : words.joinSpokenUnits(hourText, Self.minutes(mins, language: language))
+        let minuteText = forQuestion ? words.questionMinutes ?? words.spokenMinutes : words.spokenMinutes
+        if hours == 0 { return minuteText(mins, number(mins, language: language)) }
+        let hoursText = forQuestion ? words.questionHours ?? words.spokenHours : words.spokenHours
+        let hourText = hoursText(hours, number(hours, language: language))
+        return mins == 0 ? hourText : words.joinSpokenUnits(hourText, minuteText(mins, number(mins, language: language)))
     }
 
     static func hourDifference(_ hours: Int, language: String) -> String {

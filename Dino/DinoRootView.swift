@@ -75,14 +75,15 @@ struct DinoRootView: View {
                     let time = environment["DINO_TEST_PRACTICE_TIME"].flatMap(DinoPracticeTime.init(rawValue:)) ?? .minutes
                     let configuration = DinoPracticeConfiguration(time: time, order: .specific(type))
                     let seed = environment["DINO_TEST_SEED"].flatMap(UInt64.init) ?? 42
+                    let language = LanguageManager.shared.effective
+                    let schedule = settings.dayPartSchedule(for: language)
                     var generator = DinoPracticeGenerator(configuration: configuration, seed: seed,
-                                                           language: LanguageManager.shared.effective.code)
+                                                           language: language.code, dayPartSchedule: schedule)
                     let question = environment["DINO_TEST_PRACTICE_CHALLENGE"] == "1"
                         ? generator.next(index: 3, difficultyForKind: { _ in .challenge }) : nil
                     session = DinoSession(level: configuration.level, player: player, practice: configuration,
                                           example: question,
-                                          language: LanguageManager.shared.effective.code,
-                                          dayPartSchedule: settings.dayPartSchedule)
+                                          language: language.code, dayPartSchedule: schedule)
                 }
                 if environment["DINO_TEST_SUITE"] != nil,
                    let raw = environment["DINO_TEST_RESULT_LEVEL"], let id = Int(raw),
@@ -138,7 +139,8 @@ struct DinoRootView: View {
     private func start(_ level: LevelConfiguration) {
         guard player.profile.isUnlocked(level.id) else { return }
         let nextSession = DinoSession(level: level, player: player, language: LanguageManager.shared.effective.code,
-                                      dayPartSchedule: settings.dayPartSchedule, answerFeedback: { [settings] correct in
+                                      dayPartSchedule: settings.dayPartSchedule(for: LanguageManager.shared.effective),
+                                      answerFeedback: { [settings] correct in
             DinoAnswerFeedback.shared.play(correct: correct, sound: settings.soundEffectsEnabled,
                                            vibration: settings.hapticsEnabled)
         })

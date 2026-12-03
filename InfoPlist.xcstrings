@@ -5,6 +5,192 @@
       "comment" : "Short app name shown below the app icon on the Home Screen.",
       "extractionState" : "manual",
       "localizations" : {
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jam Dino"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นาฬิกาดีโน่"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Jam"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "디노 시계"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Đồng Hồ"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "డైనో సమయం"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "டினோ நேரம்"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ਡੀਨੋ ਘੜੀ"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "डिनो घड्याळ"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ಡೈನೋ ಗಡಿಯಾರ"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ഡിനോ ക്ലോക്ക്"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ડિનો ઘડિયાળ"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ডিনো ঘড়ি"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "डीनो घड़ी"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Saat"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Діно Час"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дино Часы"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Ceas"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dinóóra"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ντίνο Ρολόι"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Orologio"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Ura"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Kello"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Sat"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Zegar"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Klocka"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Klokke"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Ur"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Hodiny"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Hodiny"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Rellotge"
+          }
+        },
         "en-CA" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20,13 +206,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "دينو والوقت"
+            "value" : "ساعة دينو"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dino-Zeit"
+            "value" : "Dino-Uhr"
           }
         },
         "en" : {
@@ -38,7 +224,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tijd Dino"
+            "value" : "Dino Klok"
           }
         },
         "ja" : {
@@ -62,49 +248,55 @@
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "השעון של דינו"
+            "value" : "שעון דינו"
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ڈائنو کی گھڑی"
+            "value" : "ڈائنو گھڑی"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dino donne l’heure"
+            "value" : "Dino Horloge"
           }
         },
         "fr-CA" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dino donne l’heure"
+            "value" : "Dino Horloge"
           }
         },
         "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dino y el reloj"
+            "value" : "Dino Reloj"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Relógio do Dino"
+            "value" : "Dino Relógio"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Relógio do Dino"
+            "value" : "Dino Relógio"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dino y el reloj"
+            "value" : "Dino Reloj"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ଡିନୋ ଘଡ଼ି"
           }
         }
       }
@@ -113,6 +305,192 @@
       "comment" : "Localized short bundle name.",
       "extractionState" : "manual",
       "localizations" : {
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jam Dino"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นาฬิกาดีโน่"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Jam"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "디노 시계"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Đồng Hồ"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "డైనో సమయం"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "டினோ நேரம்"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ਡੀਨੋ ਘੜੀ"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "डिनो घड्याळ"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ಡೈನೋ ಗಡಿಯಾರ"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ഡിനോ ക്ലോക്ക്"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ડિનો ઘડિયાળ"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ডিনো ঘড়ি"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "डीनो घड़ी"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Saat"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Діно Час"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дино Часы"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Ceas"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dinóóra"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ντίνο Ρολόι"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Orologio"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Ura"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Kello"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Sat"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Zegar"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Klocka"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Klokke"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Ur"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Hodiny"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Hodiny"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Rellotge"
+          }
+        },
         "en-CA" : {
           "stringUnit" : {
             "state" : "translated",
@@ -128,13 +506,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "دينو والوقت"
+            "value" : "ساعة دينو"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dino-Zeit"
+            "value" : "Dino-Uhr"
           }
         },
         "en" : {
@@ -146,7 +524,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tijd Dino"
+            "value" : "Dino Klok"
           }
         },
         "ja" : {
@@ -170,49 +548,55 @@
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "השעון של דינו"
+            "value" : "שעון דינו"
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ڈائنو کی گھڑی"
+            "value" : "ڈائنو گھڑی"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dino donne l’heure"
+            "value" : "Dino Horloge"
           }
         },
         "fr-CA" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dino donne l’heure"
+            "value" : "Dino Horloge"
           }
         },
         "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dino y el reloj"
+            "value" : "Dino Reloj"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Relógio do Dino"
+            "value" : "Dino Relógio"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Relógio do Dino"
+            "value" : "Dino Relógio"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dino y el reloj"
+            "value" : "Dino Reloj"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ଡିନୋ ଘଡ଼ି"
           }
         }
       }
@@ -220,6 +604,192 @@
     "NSGKFriendListUsageDescription" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paparkan kemajuan dan bintang rakan yang membenarkan akses melalui Game Center."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงความคืบหน้าและดาวของเพื่อนที่อนุญาตให้เกมเข้าถึงรายชื่อเพื่อนใน Game Center"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tampilkan progres dan bintang teman yang mengizinkan akses Game Center."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Center 접근을 허용한 친구의 진행 상황과 별을 보여 줍니다."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiển thị tiến trình và số sao của những người bạn đã cho phép truy cập qua Game Center."
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Centerకు అనుమతి ఇచ్చిన స్నేహితుల పురోగతిని, నక్షత్రాలను చూపిస్తుంది."
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Center அணுகலை அனுமதித்த நண்பர்களின் முன்னேற்றத்தையும் நட்சத்திரங்களையும் காட்டுகிறது."
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Center ਦੀ ਇਜਾਜ਼ਤ ਦੇਣ ਵਾਲੇ ਦੋਸਤਾਂ ਦੀ ਤਰੱਕੀ ਤੇ ਤਾਰੇ ਵੇਖੋ।"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Center ची परवानगी दिलेल्या मित्रांची प्रगती आणि तारे दाखवा."
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Center ಪ್ರವೇಶಕ್ಕೆ ಅನುಮತಿ ಕೊಟ್ಟ ಗೆಳೆಯರ ಪ್ರಗತಿ ಮತ್ತು ನಕ್ಷತ್ರಗಳನ್ನು ತೋರಿಸಲು."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ഈ കളിക്ക് Game Center-ലെ കൂട്ടുകാരുടെ പട്ടിക കാണാൻ അനുമതി നൽകിയവരുടെ പുരോഗതിയും നക്ഷത്രങ്ങളും കാണാൻ."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Centerની પરવાનગી આપનારા મિત્રોની પ્રગતિ અને તારા જુઓ."
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ডিনোর ঘড়ি তোমার সেই বন্ধুদের অগ্রগতি আর তারা দেখায়, যারা Game Center-এ এই গেমকে অনুমতি দিয়েছে।"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Center का ऐक्सेस देने वाले दोस्तों की प्रगति और तारे देखें।"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Center erişimine izin veren arkadaşlarının ilerlemesini ve yıldızlarını gösterir."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показувати поступ і зірки друзів, які дозволили грі доступ до списку друзів у Game Center."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показывать прогресс и звёзды друзей, которые разрешили игре доступ к списку друзей в Game Center."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afișează progresul și stelele prietenilor care permit accesul prin Game Center."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Megjeleníti azoknak a barátoknak az előrehaladását és csillagait, akik engedélyezik a Game Center-hozzáférést."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δες την πρόοδο και τα αστέρια των φίλων που επιτρέπουν την πρόσβαση στη λίστα φίλων τους στο Game Center."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra i progressi e le stelle degli amici che consentono al gioco di accedere alla lista degli amici di Game Center."
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prikaži napredek in zvezde prijateljev, ki so igri dovolili dostop do seznama prijateljev v storitvi Game Center."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näytä niiden kavereiden edistyminen ja tähdet, jotka sallivat Game Center -kaverilistan käytön."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prikaži napredak i zvjezdice prijatelja koji dopuste pristup Game Centeru."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gra pokazuje postępy i gwiazdki znajomych z Game Center, którzy też pozwolili jej uzyskać dostęp do listy znajomych."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visa framsteg och stjärnor för vänner som har gett spelet åtkomst via Game Center."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vis framdrift og stjerner for venner som gir tilgang via Game Center."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vis fremskridt og stjerner for venner, der giver adgang via Game Center."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hodiny s Dinom zobrazujú priateľov z Game Center, ktorí tejto hre tiež povolili prístup k zoznamu priateľov."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zobrazí postup a hvězdy přátel, kteří povolili přístup v Game Center."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra el progrés i les estrelles dels amics que donen permís al Game Center."
+          }
+        },
         "en-CA" : {
           "stringUnit" : {
             "state" : "translated",
@@ -320,6 +890,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Muestra el progreso y las estrellas de los amigos que dan permiso en Game Center."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Center ପାଇଁ ଅନୁମତି ଦେଇଥିବା ସାଙ୍ଗମାନଙ୍କ ପ୍ରଗତି ଓ ତାରା ଦେଖାନ୍ତୁ।"
           }
         }
       }

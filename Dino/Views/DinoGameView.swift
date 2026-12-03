@@ -10,6 +10,9 @@ struct DinoGameView: View {
     let onExit: () -> Void
     let onResult: (DinoLevelResult) -> Void
     var onCompanionReaction: (DinoAnimation.Clip) -> Void = { _ in }
+    var previewTitle: String? = nil
+    var previewWidthFraction: CGFloat = 1
+    var previewHeightFraction: CGFloat = 1
     @State private var confirmExit = false
     @State private var personalizing = false
     @State private var showsDayPartSettings = false
@@ -23,40 +26,55 @@ struct DinoGameView: View {
         GeometryReader { g in
             // GeometryReader already excludes the container's safe areas.
             let landscape = g.size.width > g.size.height
-            let sideHUD = DinoGameLayout.usesSideHUD(in: g.size)
+            let sideHUD = previewTitle == nil && DinoGameLayout.usesSideHUD(in: g.size)
             let railScale = DinoGameLayout.sideHUDScale(in: g.size)
             let railSpacing: CGFloat = sideHUD ? 8 * railScale : 0
             let gameLayout = sideHUD
                 ? AnyLayout(HStackLayout(spacing: railSpacing))
                 : AnyLayout(VStackLayout(spacing: 0))
             let railWidth: CGFloat = sideHUD ? AdventureHeader.railWidth(showsPracticeSubtitle: session.practice != nil, scale: railScale) : 0
-            let availableWidth = max(1, g.size.width - railWidth - railSpacing - 32)
+            let availableWidth = max(1, min(g.size.width * previewWidthFraction, g.size.width - railWidth - railSpacing - 32))
             let spacious = g.size.width >= 700 && g.size.height >= 550
             let compact = g.size.height < 500
             let stackedDayPart = session.question.kind == .dayPart && !compact && !(spacious && landscape)
-            let footerHeight: CGFloat = spacious ? (stackedDayPart ? 208 : 104) : stackedDayPart ? 146 : compact ? 64 : 74
+            let gameFooterHeight: CGFloat = spacious ? (stackedDayPart ? 208 : 104) : stackedDayPart ? 146 : compact ? 64 : 74
+            let footerHeight = previewTitle == nil ? gameFooterHeight : 0
             ZStack {
                 JungleBackground(quiet: true)
                 // Keep both children alive while the HUD moves between the top and left.
                 // In-progress clock edits and matching gestures belong to this question.
                 gameLayout {
-                    gameChrome(size: g.size, compact: sideHUD || compact, vertical: sideHUD)
-                        .frame(width: sideHUD ? railWidth : g.size.width)
+                    if previewTitle == nil {
+                        gameChrome(size: g.size, compact: sideHUD || compact, vertical: sideHUD)
+                            .frame(width: sideHUD ? railWidth : g.size.width)
+                    }
                     VStack(spacing: 0) {
                         GeometryReader { geometry in
-                            let playHeight = max(1, geometry.size.height - footerHeight)
-                            let width = DinoGameLayout.contentWidth(availableWidth: availableWidth, playHeight: playHeight, spacious: spacious)
-                            let headingSpace = lessonHeadingHeight + (spacious ? 20 : 12)
+                            let previewHeadingHeight: CGFloat = previewTitle == nil ? 0 : spacious ? 54 : 36
+                            let panelHeight = geometry.size.height * previewHeightFraction
+                            let playHeight = max(1, panelHeight - footerHeight - previewHeadingHeight)
+                            let widthBudget = previewTitle == nil ? playHeight : geometry.size.height
+                            let width = DinoGameLayout.contentWidth(availableWidth: availableWidth, playHeight: widthBudget, spacious: spacious)
+                            let headingSpace = previewTitle == nil ? lessonHeadingHeight + (spacious ? 20 : 12) : 0
                             let layout = DinoGameLayout(width: width, height: max(sideHUD ? 360 : 1, playHeight - headingSpace - 16),
                                                         kind: session.question.kind,
                                                         optionCount: max(session.question.options.count, session.question.responses.count))
                             VStack(spacing: 0) {
+                                if let previewTitle {
+                                    Text(verbatim: previewTitle)
+                                        .font(.system(size: spacious ? 38 : 23, weight: .heavy, design: .rounded))
+                                        .lineLimit(1)
+                                        .minimumScaleFactor(0.65)
+                                        .frame(width: width, height: previewHeadingHeight)
+                                }
                                 ScrollViewReader { proxy in
                                     ScrollView {
                                         DinoQuestionContext(maxHeight: landscape && !spacious ? max(1, playHeight - 12) : nil) {
                                             VStack(spacing: spacious ? 20 : sideHUD ? 8 : 12) {
-                                                lessonHeading(compact: compact, spacious: spacious)
-                                                    .readGeometry(for: CGFloat.self) { ceil($0.size.height) } action: { lessonHeadingHeight = $0 }
+                                                if previewTitle == nil {
+                                                    lessonHeading(compact: compact, spacious: spacious)
+                                                        .readGeometry(for: CGFloat.self) { ceil($0.size.height) } action: { lessonHeadingHeight = $0 }
+                                                }
                                                 QuestionRenderer(session: session, theme: player.profile.clockTheme,
                                                                  width: layout.width, clockSize: layout.clockSize,
                                                                  wideLayout: layout.horizontal, compactLayout: layout.compact,
@@ -105,7 +123,7 @@ struct DinoGameView: View {
                                         }
                                     }
                                     .onValueChange(of: session.hasFeedback) { showing in
-                                        if showing { DinoQuestionSpeech.shared.interrupt() }
+                                        if showing && previewTitle == nil { DinoQuestionSpeech.shared.interrupt() }
                                     }
                                     .onValueChange(of: layout.horizontal) { _ in
                                         if session.question.kind == .timeZone { proxy.scrollTo("question.top", anchor: .top) }
@@ -115,17 +133,20 @@ struct DinoGameView: View {
                                 // Keep the question lifecycle while resizing the viewport and its footer together.
                                 .id(session.question.id)
                                 .transition(.identity)
-                                answerFooter(height: footerHeight, width: availableWidth,
-                                             answerWidth: layout.answerActionWidth, compact: compact,
-                                             spacious: spacious, stackedDayPart: stackedDayPart)
-                                    .fixedSize(horizontal: false, vertical: true)
+                                if previewTitle == nil {
+                                    answerFooter(height: footerHeight, width: availableWidth,
+                                                 answerWidth: layout.answerActionWidth, compact: compact,
+                                                 spacious: spacious, stackedDayPart: stackedDayPart)
+                                        .fixedSize(horizontal: false, vertical: true)
+                                }
                             }
+                            .frame(maxWidth: .infinity, maxHeight: .infinity)
                         }
                     }
                 }.frame(maxWidth: .infinity, maxHeight: .infinity)
                     .animation(reduceMotion ? nil : .smooth(duration: 0.35), value: sideHUD)
                     .background(alignment: .bottom) {
-                        if session.answerCheck != nil || (session.hasFeedback && !session.shouldAutoAdvance) {
+                        if previewTitle == nil, session.answerCheck != nil || (session.hasFeedback && !session.shouldAutoAdvance) {
                             DinoLightMaterial()
                                 .frame(height: footerHeight + g.safeAreaInsets.bottom)
                                 .offset(y: g.safeAreaInsets.bottom)
@@ -165,7 +186,9 @@ struct DinoGameView: View {
 
         }.foregroundStyle(DinoStyle.ink)
             .task {
-                DinoAnswerFeedback.shared.prepare(sound: settings.soundEffectsEnabled, vibration: settings.hapticsEnabled)
+                if previewTitle == nil {
+                    DinoAnswerFeedback.shared.prepare(sound: settings.soundEffectsEnabled, vibration: settings.hapticsEnabled)
+                }
             }
             .transformPreference(DinoCompanionPreference.self) { anchors in
                 if session.demonstration != nil { anchors = [:] }
@@ -199,7 +222,8 @@ struct DinoGameView: View {
             }
             .animation(.easeOut(duration: 0.18), value: confirmExit)
             .sheet(isPresented: $showsDayPartSettings) {
-                DinoDayPartScheduleEditor(schedule: settings.dayPartSchedule, returnsToGame: true) { schedule in
+                DinoDayPartScheduleEditor(schedule: settings.dayPartSchedule(for: LanguageManager.shared.effective),
+                                          returnsToGame: true) { schedule in
                     session.rejudgeDayPart(using: schedule)
                 }
                 .pagePresentation()

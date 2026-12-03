@@ -90,7 +90,7 @@ struct DinoSettingsView: View {
             .sheet(isPresented: $showsGameCenter) { DinoFriendsView().gameEnvironment().pagePresentation() }
             .sheet(isPresented: $showsLanguages) { LanguagePicker().languagePresentation() }
             .sheet(isPresented: $showsDayParts) {
-                DinoDayPartScheduleEditor(schedule: settings.dayPartSchedule)
+                DinoDayPartScheduleEditor(schedule: settings.dayPartSchedule(for: LanguageManager.shared.effective))
                     .pagePresentation()
                     .presentationDetents([.large])
                     .presentationDragIndicator(.visible)
@@ -594,9 +594,9 @@ struct DinoDayPartScheduleEditor: View {
             ForEach(DinoDayPart.allCases, id: \.self) { part in
                 partRow(part, timeWidth: timeWidth, spacious: spacious)
             }
-            if schedule != .standard {
+            if schedule != language.effective.defaultDayPartSchedule {
                 Button {
-                    schedule = .standard
+                    schedule = language.effective.defaultDayPartSchedule
                 } label: {
                     Label("dino.settings.dayParts.standard", systemImage: "arrow.counterclockwise")
                 }
@@ -622,8 +622,8 @@ struct DinoDayPartScheduleEditor: View {
 
     /// Writes once, when the sheet closes. A second call from the swipe sees the same value and skips the map redraw.
     private func commit() {
-        guard settings.dayPartSchedule != schedule else { return }
-        settings.dayPartSchedule = schedule
+        guard settings.dayPartSchedule(for: language.effective) != schedule else { return }
+        settings.setDayPartSchedule(schedule, for: language.effective)
         onCommit(schedule)
     }
 

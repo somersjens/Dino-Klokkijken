@@ -11,6 +11,121 @@
       "stars": 50,
       "image": "GameCenterAchievementImages/stars-50.png",
       "localizations": {
+        "ms": {
+          "name": "50 bintang",
+          "before": "Kumpulkan 50 bintang sepanjang pengembaraan.",
+          "after": "Kamu sudah mengumpulkan 50 bintang!"
+        },
+        "vi": {
+          "name": "50 sao",
+          "before": "Thu thập 50 sao trong cuộc phiêu lưu.",
+          "after": "Bạn đã thu thập 50 sao!"
+        },
+        "id": {
+          "name": "50 bintang",
+          "before": "Kumpulkan 50 bintang selama petualanganmu.",
+          "after": "Kamu berhasil mengumpulkan 50 bintang!"
+        },
+        "th": {
+          "name": "ดาว 50 ดวง",
+          "before": "สะสมดาวให้ครบ 50 ดวงตลอดการผจญภัย",
+          "after": "คุณสะสมดาวได้ 50 ดวงแล้ว!"
+        },
+        "ko": {
+          "name": "별 50개",
+          "before": "모험에서 별을 50개 모아요.",
+          "after": "별을 50개 모았어요!"
+        },
+        "te-IN": {
+          "name": "50 నక్షత్రాలు",
+          "before": "నీ సాహసయాత్రలో 50 నక్షత్రాలు సంపాదించు.",
+          "after": "నువ్వు 50 నక్షత్రాలు సంపాదించావు!"
+        },
+        "ta-IN": {
+          "name": "50 நட்சத்திரங்கள்",
+          "before": "உன் சாகசப் பயணத்தில் 50 நட்சத்திரங்களைச் சேகரி.",
+          "after": "நீ 50 நட்சத்திரங்களைச் சேகரித்துவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "50 ਤਾਰੇ",
+          "before": "ਆਪਣੇ ਸਾਹਸ ਦੌਰਾਨ 50 ਤਾਰੇ ਇਕੱਠੇ ਕਰੋ।",
+          "after": "ਤੂੰ 50 ਤਾਰੇ ਇਕੱਠੇ ਕਰ ਲਏ!"
+        },
+        "mr-IN": {
+          "name": "५० तारे",
+          "before": "सफरीत ५० तारे गोळा कर.",
+          "after": "तू ५० तारे मिळवलेस!"
+        },
+        "ml-IN": {
+          "name": "50 നക്ഷത്രങ്ങൾ",
+          "before": "സാഹസയാത്രയിൽ 50 നക്ഷത്രങ്ങൾ ശേഖരിക്കൂ.",
+          "after": "നീ 50 നക്ഷത്രങ്ങൾ നേടി!"
+        },
+        "gu-IN": {
+          "name": "૫૦ તારા",
+          "before": "સાહસમાં ૫૦ તારા ભેગા કરો.",
+          "after": "તમે ૫૦ તારા મેળવ્યા!"
+        },
+        "kn-IN": {
+          "name": "೫೦ ನಕ್ಷತ್ರಗಳು",
+          "before": "ಸಾಹಸದಲ್ಲಿ ೫೦ ನಕ್ಷತ್ರಗಳನ್ನು ಸಂಗ್ರಹಿಸು.",
+          "after": "ನೀನು ೫೦ ನಕ್ಷತ್ರಗಳನ್ನು ಸಂಗ್ರಹಿಸಿದೆ!"
+        },
+        "bn-BD": {
+          "name": "৫০টি তারা",
+          "before": "অভিযানে ৫০টি তারা জোগাড় করো।",
+          "after": "তুমি ৫০টি তারা পেয়েছ!"
+        },
+        "uk": {
+          "name": "50 зірок",
+          "before": "Збери 50 зірок за час пригоди.",
+          "after": "У тебе вже 50 зірок!"
+        },
+        "hi": {
+          "name": "50 तारे",
+          "before": "अपनी साहसिक यात्रा में 50 तारे इकट्ठा करो।",
+          "after": "तुमने 50 तारे इकट्ठा कर लिए!"
+        },
+        "ro": {
+          "name": "50 de stele",
+          "before": "Adună 50 de stele în timpul aventurii.",
+          "after": "Ai adunat 50 de stele!"
+        },
+        "ru": {
+          "name": "50 звёзд",
+          "before": "Собери 50 звёзд за время приключения.",
+          "after": "Теперь у тебя 50 звёзд!"
+        },
+        "hu": {
+          "name": "50 csillag",
+          "before": "Gyűjts 50 csillagot a kaland során.",
+          "after": "Összegyűjtöttél 50 csillagot!"
+        },
+        "it": {
+          "name": "50 stelle",
+          "before": "Raccogli 50 stelle durante l’avventura.",
+          "after": "Hai raccolto 50 stelle!"
+        },
+        "el": {
+          "name": "50 αστέρια",
+          "before": "Μάζεψε 50 αστέρια στην περιπέτειά σου.",
+          "after": "Μάζεψες 50 αστέρια!"
+        },
+        "hr": {
+          "name": "50 zvjezdica",
+          "before": "Sakupi 50 zvjezdica tijekom pustolovine.",
+          "after": "Bravo, imaš 50 zvjezdica!"
+        },
+        "pl": {
+          "name": "50 gwiazdek",
+          "before": "Zbierz 50 gwiazdek podczas przygody.",
+          "after": "Masz już 50 gwiazdek!"
+        },
+        "tr": {
+          "name": "50 yıldız",
+          "before": "Macera boyunca 50 yıldız topla.",
+          "after": "50 yıldız topladın!"
+        },
         "en-GB": {
           "name": "50 stars",
           "before": "Collect 50 stars across the adventure.",
@@ -85,6 +200,51 @@
           "name": "50 estrelas",
           "before": "Junte 50 estrelas durante a aventura.",
           "after": "Você juntou 50 estrelas!"
+        },
+        "ca": {
+          "name": "50 estrelles",
+          "before": "Aconsegueix 50 estrelles durant l’aventura.",
+          "after": "Has aconseguit 50 estrelles!"
+        },
+        "cs": {
+          "name": "50 hvězd",
+          "before": "Posbírej v dobrodružství 50 hvězd.",
+          "after": "Máš 50 hvězd!"
+        },
+        "sk": {
+          "name": "50 hviezd",
+          "before": "Nazbieraj 50 hviezd počas dobrodružstva.",
+          "after": "Máš 50 hviezd!"
+        },
+        "no": {
+          "name": "50 stjerner",
+          "before": "Samle 50 stjerner på eventyret ditt.",
+          "after": "Du har samlet 50 stjerner!"
+        },
+        "sv": {
+          "name": "50 stjärnor",
+          "before": "Samla 50 stjärnor under äventyret.",
+          "after": "Du har samlat 50 stjärnor!"
+        },
+        "da": {
+          "name": "50 stjerner",
+          "before": "Saml 50 stjerner på dit eventyr.",
+          "after": "Du har samlet 50 stjerner!"
+        },
+        "sl-SI": {
+          "name": "50 zvezd",
+          "before": "Med pustolovščino zberi 50 zvezd.",
+          "after": "Zbranih je 50 zvezd!"
+        },
+        "fi": {
+          "name": "50 tähteä",
+          "before": "Kerää seikkailussa 50 tähteä.",
+          "after": "Keräsit 50 tähteä!"
+        },
+        "or-IN": {
+          "name": "୫୦ଟି ତାରା",
+          "before": "ଅଭିଯାନରେ ୫୦ଟି ତାରା ସଂଗ୍ରହ କର।",
+          "after": "ତୁମେ ୫୦ଟି ତାରା ପାଇଲ!"
         }
       }
     },
@@ -97,6 +257,121 @@
       "stars": 100,
       "image": "GameCenterAchievementImages/stars-100.png",
       "localizations": {
+        "ms": {
+          "name": "100 bintang",
+          "before": "Kumpulkan 100 bintang sepanjang pengembaraan.",
+          "after": "Kamu sudah mengumpulkan 100 bintang!"
+        },
+        "vi": {
+          "name": "100 sao",
+          "before": "Thu thập 100 sao trong cuộc phiêu lưu.",
+          "after": "Bạn đã thu thập 100 sao!"
+        },
+        "id": {
+          "name": "100 bintang",
+          "before": "Kumpulkan 100 bintang selama petualanganmu.",
+          "after": "Kamu berhasil mengumpulkan 100 bintang!"
+        },
+        "th": {
+          "name": "ดาว 100 ดวง",
+          "before": "สะสมดาวให้ครบ 100 ดวงตลอดการผจญภัย",
+          "after": "คุณสะสมดาวได้ 100 ดวงแล้ว!"
+        },
+        "ko": {
+          "name": "별 100개",
+          "before": "모험에서 별을 100개 모아요.",
+          "after": "별을 100개 모았어요!"
+        },
+        "te-IN": {
+          "name": "100 నక్షత్రాలు",
+          "before": "నీ సాహసయాత్రలో 100 నక్షత్రాలు సంపాదించు.",
+          "after": "నువ్వు 100 నక్షత్రాలు సంపాదించావు!"
+        },
+        "ta-IN": {
+          "name": "100 நட்சத்திரங்கள்",
+          "before": "உன் சாகசப் பயணத்தில் 100 நட்சத்திரங்களைச் சேகரி.",
+          "after": "நீ 100 நட்சத்திரங்களைச் சேகரித்துவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "100 ਤਾਰੇ",
+          "before": "ਆਪਣੇ ਸਾਹਸ ਦੌਰਾਨ 100 ਤਾਰੇ ਇਕੱਠੇ ਕਰੋ।",
+          "after": "ਤੂੰ 100 ਤਾਰੇ ਇਕੱਠੇ ਕਰ ਲਏ!"
+        },
+        "mr-IN": {
+          "name": "१०० तारे",
+          "before": "सफरीत १०० तारे गोळा कर.",
+          "after": "तू १०० तारे मिळवलेस!"
+        },
+        "ml-IN": {
+          "name": "100 നക്ഷത്രങ്ങൾ",
+          "before": "സാഹസയാത്രയിൽ 100 നക്ഷത്രങ്ങൾ ശേഖരിക്കൂ.",
+          "after": "നീ 100 നക്ഷത്രങ്ങൾ നേടി!"
+        },
+        "gu-IN": {
+          "name": "૧૦૦ તારા",
+          "before": "સાહસમાં ૧૦૦ તારા ભેગા કરો.",
+          "after": "તમે ૧૦૦ તારા મેળવ્યા!"
+        },
+        "kn-IN": {
+          "name": "೧೦೦ ನಕ್ಷತ್ರಗಳು",
+          "before": "ಸಾಹಸದಲ್ಲಿ ೧೦೦ ನಕ್ಷತ್ರಗಳನ್ನು ಸಂಗ್ರಹಿಸು.",
+          "after": "ನೀನು ೧೦೦ ನಕ್ಷತ್ರಗಳನ್ನು ಸಂಗ್ರಹಿಸಿದೆ!"
+        },
+        "bn-BD": {
+          "name": "১০০টি তারা",
+          "before": "অভিযানে ১০০টি তারা জোগাড় করো।",
+          "after": "তুমি ১০০টি তারা পেয়েছ!"
+        },
+        "uk": {
+          "name": "100 зірок",
+          "before": "Збери 100 зірок за час пригоди.",
+          "after": "У тебе вже 100 зірок!"
+        },
+        "hi": {
+          "name": "100 तारे",
+          "before": "अपनी साहसिक यात्रा में 100 तारे इकट्ठा करो।",
+          "after": "तुमने 100 तारे इकट्ठा कर लिए!"
+        },
+        "ro": {
+          "name": "100 de stele",
+          "before": "Adună 100 de stele în timpul aventurii.",
+          "after": "Ai adunat 100 de stele!"
+        },
+        "ru": {
+          "name": "100 звёзд",
+          "before": "Собери 100 звёзд за время приключения.",
+          "after": "Теперь у тебя 100 звёзд!"
+        },
+        "hu": {
+          "name": "100 csillag",
+          "before": "Gyűjts 100 csillagot a kaland során.",
+          "after": "Összegyűjtöttél 100 csillagot!"
+        },
+        "it": {
+          "name": "100 stelle",
+          "before": "Raccogli 100 stelle durante l’avventura.",
+          "after": "Hai raccolto 100 stelle!"
+        },
+        "el": {
+          "name": "100 αστέρια",
+          "before": "Μάζεψε 100 αστέρια στην περιπέτειά σου.",
+          "after": "Μάζεψες 100 αστέρια!"
+        },
+        "hr": {
+          "name": "100 zvjezdica",
+          "before": "Sakupi 100 zvjezdica tijekom pustolovine.",
+          "after": "Bravo, imaš 100 zvjezdica!"
+        },
+        "pl": {
+          "name": "100 gwiazdek",
+          "before": "Zbierz 100 gwiazdek podczas przygody.",
+          "after": "Masz już 100 gwiazdek!"
+        },
+        "tr": {
+          "name": "100 yıldız",
+          "before": "Macera boyunca 100 yıldız topla.",
+          "after": "100 yıldız topladın!"
+        },
         "en-GB": {
           "name": "100 stars",
           "before": "Collect 100 stars across the adventure.",
@@ -171,6 +446,51 @@
           "name": "100 estrelas",
           "before": "Junte 100 estrelas durante a aventura.",
           "after": "Você juntou 100 estrelas!"
+        },
+        "ca": {
+          "name": "100 estrelles",
+          "before": "Aconsegueix 100 estrelles durant l’aventura.",
+          "after": "Has aconseguit 100 estrelles!"
+        },
+        "cs": {
+          "name": "100 hvězd",
+          "before": "Posbírej v dobrodružství 100 hvězd.",
+          "after": "Máš 100 hvězd!"
+        },
+        "sk": {
+          "name": "100 hviezd",
+          "before": "Nazbieraj 100 hviezd počas dobrodružstva.",
+          "after": "Máš 100 hviezd!"
+        },
+        "no": {
+          "name": "100 stjerner",
+          "before": "Samle 100 stjerner på eventyret ditt.",
+          "after": "Du har samlet 100 stjerner!"
+        },
+        "sv": {
+          "name": "100 stjärnor",
+          "before": "Samla 100 stjärnor under äventyret.",
+          "after": "Du har samlat 100 stjärnor!"
+        },
+        "da": {
+          "name": "100 stjerner",
+          "before": "Saml 100 stjerner på dit eventyr.",
+          "after": "Du har samlet 100 stjerner!"
+        },
+        "sl-SI": {
+          "name": "100 zvezd",
+          "before": "Med pustolovščino zberi 100 zvezd.",
+          "after": "Zbranih je 100 zvezd!"
+        },
+        "fi": {
+          "name": "100 tähteä",
+          "before": "Kerää seikkailussa 100 tähteä.",
+          "after": "Keräsit 100 tähteä!"
+        },
+        "or-IN": {
+          "name": "୧୦୦ଟି ତାରା",
+          "before": "ଅଭିଯାନରେ ୧୦୦ଟି ତାରା ସଂଗ୍ରହ କର।",
+          "after": "ତୁମେ ୧୦୦ଟି ତାରା ପାଇଲ!"
         }
       }
     },
@@ -183,6 +503,121 @@
       "stars": 150,
       "image": "GameCenterAchievementImages/stars-150.png",
       "localizations": {
+        "ms": {
+          "name": "150 bintang",
+          "before": "Kumpulkan 150 bintang sepanjang pengembaraan.",
+          "after": "Kamu sudah mengumpulkan 150 bintang!"
+        },
+        "vi": {
+          "name": "150 sao",
+          "before": "Thu thập 150 sao trong cuộc phiêu lưu.",
+          "after": "Bạn đã thu thập 150 sao!"
+        },
+        "id": {
+          "name": "150 bintang",
+          "before": "Kumpulkan 150 bintang selama petualanganmu.",
+          "after": "Kamu berhasil mengumpulkan 150 bintang!"
+        },
+        "th": {
+          "name": "ดาว 150 ดวง",
+          "before": "สะสมดาวให้ครบ 150 ดวงตลอดการผจญภัย",
+          "after": "คุณสะสมดาวได้ 150 ดวงแล้ว!"
+        },
+        "ko": {
+          "name": "별 150개",
+          "before": "모험에서 별을 150개 모아요.",
+          "after": "별을 150개 모았어요!"
+        },
+        "te-IN": {
+          "name": "150 నక్షత్రాలు",
+          "before": "నీ సాహసయాత్రలో 150 నక్షత్రాలు సంపాదించు.",
+          "after": "నువ్వు 150 నక్షత్రాలు సంపాదించావు!"
+        },
+        "ta-IN": {
+          "name": "150 நட்சத்திரங்கள்",
+          "before": "உன் சாகசப் பயணத்தில் 150 நட்சத்திரங்களைச் சேகரி.",
+          "after": "நீ 150 நட்சத்திரங்களைச் சேகரித்துவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "150 ਤਾਰੇ",
+          "before": "ਆਪਣੇ ਸਾਹਸ ਦੌਰਾਨ 150 ਤਾਰੇ ਇਕੱਠੇ ਕਰੋ।",
+          "after": "ਤੂੰ 150 ਤਾਰੇ ਇਕੱਠੇ ਕਰ ਲਏ!"
+        },
+        "mr-IN": {
+          "name": "१५० तारे",
+          "before": "सफरीत १५० तारे गोळा कर.",
+          "after": "तू १५० तारे मिळवलेस!"
+        },
+        "ml-IN": {
+          "name": "150 നക്ഷത്രങ്ങൾ",
+          "before": "സാഹസയാത്രയിൽ 150 നക്ഷത്രങ്ങൾ ശേഖരിക്കൂ.",
+          "after": "നീ 150 നക്ഷത്രങ്ങൾ നേടി!"
+        },
+        "gu-IN": {
+          "name": "૧૫૦ તારા",
+          "before": "સાહસમાં ૧૫૦ તારા ભેગા કરો.",
+          "after": "તમે ૧૫૦ તારા મેળવ્યા!"
+        },
+        "kn-IN": {
+          "name": "೧೫೦ ನಕ್ಷತ್ರಗಳು",
+          "before": "ಸಾಹಸದಲ್ಲಿ ೧೫೦ ನಕ್ಷತ್ರಗಳನ್ನು ಸಂಗ್ರಹಿಸು.",
+          "after": "ನೀನು ೧೫೦ ನಕ್ಷತ್ರಗಳನ್ನು ಸಂಗ್ರಹಿಸಿದೆ!"
+        },
+        "bn-BD": {
+          "name": "১৫০টি তারা",
+          "before": "অভিযানে ১৫০টি তারা জোগাড় করো।",
+          "after": "তুমি ১৫০টি তারা পেয়েছ!"
+        },
+        "uk": {
+          "name": "150 зірок",
+          "before": "Збери 150 зірок за час пригоди.",
+          "after": "У тебе вже 150 зірок!"
+        },
+        "hi": {
+          "name": "150 तारे",
+          "before": "अपनी साहसिक यात्रा में 150 तारे इकट्ठा करो।",
+          "after": "तुमने 150 तारे इकट्ठा कर लिए!"
+        },
+        "ro": {
+          "name": "150 de stele",
+          "before": "Adună 150 de stele în timpul aventurii.",
+          "after": "Ai adunat 150 de stele!"
+        },
+        "ru": {
+          "name": "150 звёзд",
+          "before": "Собери 150 звёзд за время приключения.",
+          "after": "Теперь у тебя 150 звёзд!"
+        },
+        "hu": {
+          "name": "150 csillag",
+          "before": "Gyűjts 150 csillagot a kaland során.",
+          "after": "Összegyűjtöttél 150 csillagot!"
+        },
+        "it": {
+          "name": "150 stelle",
+          "before": "Raccogli 150 stelle durante l’avventura.",
+          "after": "Hai raccolto 150 stelle!"
+        },
+        "el": {
+          "name": "150 αστέρια",
+          "before": "Μάζεψε 150 αστέρια στην περιπέτειά σου.",
+          "after": "Μάζεψες 150 αστέρια!"
+        },
+        "hr": {
+          "name": "150 zvjezdica",
+          "before": "Sakupi 150 zvjezdica tijekom pustolovine.",
+          "after": "Bravo, imaš 150 zvjezdica!"
+        },
+        "pl": {
+          "name": "150 gwiazdek",
+          "before": "Zbierz 150 gwiazdek podczas przygody.",
+          "after": "Masz już 150 gwiazdek!"
+        },
+        "tr": {
+          "name": "150 yıldız",
+          "before": "Macera boyunca 150 yıldız topla.",
+          "after": "150 yıldız topladın!"
+        },
         "en-GB": {
           "name": "150 stars",
           "before": "Collect 150 stars across the adventure.",
@@ -257,6 +692,51 @@
           "name": "150 estrelas",
           "before": "Junte 150 estrelas durante a aventura.",
           "after": "Você juntou 150 estrelas!"
+        },
+        "ca": {
+          "name": "150 estrelles",
+          "before": "Aconsegueix 150 estrelles durant l’aventura.",
+          "after": "Has aconseguit 150 estrelles!"
+        },
+        "cs": {
+          "name": "150 hvězd",
+          "before": "Posbírej v dobrodružství 150 hvězd.",
+          "after": "Máš 150 hvězd!"
+        },
+        "sk": {
+          "name": "150 hviezd",
+          "before": "Nazbieraj 150 hviezd počas dobrodružstva.",
+          "after": "Máš 150 hviezd!"
+        },
+        "no": {
+          "name": "150 stjerner",
+          "before": "Samle 150 stjerner på eventyret ditt.",
+          "after": "Du har samlet 150 stjerner!"
+        },
+        "sv": {
+          "name": "150 stjärnor",
+          "before": "Samla 150 stjärnor under äventyret.",
+          "after": "Du har samlat 150 stjärnor!"
+        },
+        "da": {
+          "name": "150 stjerner",
+          "before": "Saml 150 stjerner på dit eventyr.",
+          "after": "Du har samlet 150 stjerner!"
+        },
+        "sl-SI": {
+          "name": "150 zvezd",
+          "before": "Med pustolovščino zberi 150 zvezd.",
+          "after": "Zbranih je 150 zvezd!"
+        },
+        "fi": {
+          "name": "150 tähteä",
+          "before": "Kerää seikkailussa 150 tähteä.",
+          "after": "Keräsit 150 tähteä!"
+        },
+        "or-IN": {
+          "name": "୧୫୦ଟି ତାରା",
+          "before": "ଅଭିଯାନରେ ୧୫୦ଟି ତାରା ସଂଗ୍ରହ କର।",
+          "after": "ତୁମେ ୧୫୦ଟି ତାରା ପାଇଲ!"
         }
       }
     },
@@ -269,6 +749,121 @@
       "stars": 200,
       "image": "GameCenterAchievementImages/stars-200.png",
       "localizations": {
+        "ms": {
+          "name": "200 bintang",
+          "before": "Kumpulkan 200 bintang sepanjang pengembaraan.",
+          "after": "Kamu sudah mengumpulkan 200 bintang!"
+        },
+        "vi": {
+          "name": "200 sao",
+          "before": "Thu thập 200 sao trong cuộc phiêu lưu.",
+          "after": "Bạn đã thu thập 200 sao!"
+        },
+        "id": {
+          "name": "200 bintang",
+          "before": "Kumpulkan 200 bintang selama petualanganmu.",
+          "after": "Kamu berhasil mengumpulkan 200 bintang!"
+        },
+        "th": {
+          "name": "ดาว 200 ดวง",
+          "before": "สะสมดาวให้ครบ 200 ดวงตลอดการผจญภัย",
+          "after": "คุณสะสมดาวได้ 200 ดวงแล้ว!"
+        },
+        "ko": {
+          "name": "별 200개",
+          "before": "모험에서 별을 200개 모아요.",
+          "after": "별을 200개 모았어요!"
+        },
+        "te-IN": {
+          "name": "200 నక్షత్రాలు",
+          "before": "నీ సాహసయాత్రలో 200 నక్షత్రాలు సంపాదించు.",
+          "after": "నువ్వు 200 నక్షత్రాలు సంపాదించావు!"
+        },
+        "ta-IN": {
+          "name": "200 நட்சத்திரங்கள்",
+          "before": "உன் சாகசப் பயணத்தில் 200 நட்சத்திரங்களைச் சேகரி.",
+          "after": "நீ 200 நட்சத்திரங்களைச் சேகரித்துவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "200 ਤਾਰੇ",
+          "before": "ਆਪਣੇ ਸਾਹਸ ਦੌਰਾਨ 200 ਤਾਰੇ ਇਕੱਠੇ ਕਰੋ।",
+          "after": "ਤੂੰ 200 ਤਾਰੇ ਇਕੱਠੇ ਕਰ ਲਏ!"
+        },
+        "mr-IN": {
+          "name": "२०० तारे",
+          "before": "सफरीत २०० तारे गोळा कर.",
+          "after": "तू २०० तारे मिळवलेस!"
+        },
+        "ml-IN": {
+          "name": "200 നക്ഷത്രങ്ങൾ",
+          "before": "സാഹസയാത്രയിൽ 200 നക്ഷത്രങ്ങൾ ശേഖരിക്കൂ.",
+          "after": "നീ 200 നക്ഷത്രങ്ങൾ നേടി!"
+        },
+        "gu-IN": {
+          "name": "૨૦૦ તારા",
+          "before": "સાહસમાં ૨૦૦ તારા ભેગા કરો.",
+          "after": "તમે ૨૦૦ તારા મેળવ્યા!"
+        },
+        "kn-IN": {
+          "name": "೨೦೦ ನಕ್ಷತ್ರಗಳು",
+          "before": "ಸಾಹಸದಲ್ಲಿ ೨೦೦ ನಕ್ಷತ್ರಗಳನ್ನು ಸಂಗ್ರಹಿಸು.",
+          "after": "ನೀನು ೨೦೦ ನಕ್ಷತ್ರಗಳನ್ನು ಸಂಗ್ರಹಿಸಿದೆ!"
+        },
+        "bn-BD": {
+          "name": "২০০টি তারা",
+          "before": "অভিযানে ২০০টি তারা জোগাড় করো।",
+          "after": "তুমি ২০০টি তারা পেয়েছ!"
+        },
+        "uk": {
+          "name": "200 зірок",
+          "before": "Збери 200 зірок за час пригоди.",
+          "after": "У тебе вже 200 зірок!"
+        },
+        "hi": {
+          "name": "200 तारे",
+          "before": "अपनी साहसिक यात्रा में 200 तारे इकट्ठा करो।",
+          "after": "तुमने 200 तारे इकट्ठा कर लिए!"
+        },
+        "ro": {
+          "name": "200 de stele",
+          "before": "Adună 200 de stele în timpul aventurii.",
+          "after": "Ai adunat 200 de stele!"
+        },
+        "ru": {
+          "name": "200 звёзд",
+          "before": "Собери 200 звёзд за время приключения.",
+          "after": "Теперь у тебя 200 звёзд!"
+        },
+        "hu": {
+          "name": "200 csillag",
+          "before": "Gyűjts 200 csillagot a kaland során.",
+          "after": "Összegyűjtöttél 200 csillagot!"
+        },
+        "it": {
+          "name": "200 stelle",
+          "before": "Raccogli 200 stelle durante l’avventura.",
+          "after": "Hai raccolto 200 stelle!"
+        },
+        "el": {
+          "name": "200 αστέρια",
+          "before": "Μάζεψε 200 αστέρια στην περιπέτειά σου.",
+          "after": "Μάζεψες 200 αστέρια!"
+        },
+        "hr": {
+          "name": "200 zvjezdica",
+          "before": "Sakupi 200 zvjezdica tijekom pustolovine.",
+          "after": "Bravo, imaš 200 zvjezdica!"
+        },
+        "pl": {
+          "name": "200 gwiazdek",
+          "before": "Zbierz 200 gwiazdek podczas przygody.",
+          "after": "Masz już 200 gwiazdek!"
+        },
+        "tr": {
+          "name": "200 yıldız",
+          "before": "Macera boyunca 200 yıldız topla.",
+          "after": "200 yıldız topladın!"
+        },
         "en-GB": {
           "name": "200 stars",
           "before": "Collect 200 stars across the adventure.",
@@ -343,6 +938,51 @@
           "name": "200 estrelas",
           "before": "Junte 200 estrelas durante a aventura.",
           "after": "Você juntou 200 estrelas!"
+        },
+        "ca": {
+          "name": "200 estrelles",
+          "before": "Aconsegueix 200 estrelles durant l’aventura.",
+          "after": "Has aconseguit 200 estrelles!"
+        },
+        "cs": {
+          "name": "200 hvězd",
+          "before": "Posbírej v dobrodružství 200 hvězd.",
+          "after": "Máš 200 hvězd!"
+        },
+        "sk": {
+          "name": "200 hviezd",
+          "before": "Nazbieraj 200 hviezd počas dobrodružstva.",
+          "after": "Máš 200 hviezd!"
+        },
+        "no": {
+          "name": "200 stjerner",
+          "before": "Samle 200 stjerner på eventyret ditt.",
+          "after": "Du har samlet 200 stjerner!"
+        },
+        "sv": {
+          "name": "200 stjärnor",
+          "before": "Samla 200 stjärnor under äventyret.",
+          "after": "Du har samlat 200 stjärnor!"
+        },
+        "da": {
+          "name": "200 stjerner",
+          "before": "Saml 200 stjerner på dit eventyr.",
+          "after": "Du har samlet 200 stjerner!"
+        },
+        "sl-SI": {
+          "name": "200 zvezd",
+          "before": "Med pustolovščino zberi 200 zvezd.",
+          "after": "Zbranih je 200 zvezd!"
+        },
+        "fi": {
+          "name": "200 tähteä",
+          "before": "Kerää seikkailussa 200 tähteä.",
+          "after": "Keräsit 200 tähteä!"
+        },
+        "or-IN": {
+          "name": "୨୦୦ଟି ତାରା",
+          "before": "ଅଭିଯାନରେ ୨୦୦ଟି ତାରା ସଂଗ୍ରହ କର।",
+          "after": "ତୁମେ ୨୦୦ଟି ତାରା ପାଇଲ!"
         }
       }
     },
@@ -355,6 +995,121 @@
       "stars": 250,
       "image": "GameCenterAchievementImages/stars-250.png",
       "localizations": {
+        "ms": {
+          "name": "250 bintang",
+          "before": "Kumpulkan 250 bintang sepanjang pengembaraan.",
+          "after": "Kamu sudah mengumpulkan 250 bintang!"
+        },
+        "vi": {
+          "name": "250 sao",
+          "before": "Thu thập 250 sao trong cuộc phiêu lưu.",
+          "after": "Bạn đã thu thập 250 sao!"
+        },
+        "id": {
+          "name": "250 bintang",
+          "before": "Kumpulkan 250 bintang selama petualanganmu.",
+          "after": "Kamu berhasil mengumpulkan 250 bintang!"
+        },
+        "th": {
+          "name": "ดาว 250 ดวง",
+          "before": "สะสมดาวให้ครบ 250 ดวงตลอดการผจญภัย",
+          "after": "คุณสะสมดาวได้ 250 ดวงแล้ว!"
+        },
+        "ko": {
+          "name": "별 250개",
+          "before": "모험에서 별을 250개 모아요.",
+          "after": "별을 250개 모았어요!"
+        },
+        "te-IN": {
+          "name": "250 నక్షత్రాలు",
+          "before": "నీ సాహసయాత్రలో 250 నక్షత్రాలు సంపాదించు.",
+          "after": "నువ్వు 250 నక్షత్రాలు సంపాదించావు!"
+        },
+        "ta-IN": {
+          "name": "250 நட்சத்திரங்கள்",
+          "before": "உன் சாகசப் பயணத்தில் 250 நட்சத்திரங்களைச் சேகரி.",
+          "after": "நீ 250 நட்சத்திரங்களைச் சேகரித்துவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "250 ਤਾਰੇ",
+          "before": "ਆਪਣੇ ਸਾਹਸ ਦੌਰਾਨ 250 ਤਾਰੇ ਇਕੱਠੇ ਕਰੋ।",
+          "after": "ਤੂੰ 250 ਤਾਰੇ ਇਕੱਠੇ ਕਰ ਲਏ!"
+        },
+        "mr-IN": {
+          "name": "२५० तारे",
+          "before": "सफरीत २५० तारे गोळा कर.",
+          "after": "तू २५० तारे मिळवलेस!"
+        },
+        "ml-IN": {
+          "name": "250 നക്ഷത്രങ്ങൾ",
+          "before": "സാഹസയാത്രയിൽ 250 നക്ഷത്രങ്ങൾ ശേഖരിക്കൂ.",
+          "after": "നീ 250 നക്ഷത്രങ്ങൾ നേടി!"
+        },
+        "gu-IN": {
+          "name": "૨૫૦ તારા",
+          "before": "સાહસમાં ૨૫૦ તારા ભેગા કરો.",
+          "after": "તમે ૨૫૦ તારા મેળવ્યા!"
+        },
+        "kn-IN": {
+          "name": "೨೫೦ ನಕ್ಷತ್ರಗಳು",
+          "before": "ಸಾಹಸದಲ್ಲಿ ೨೫೦ ನಕ್ಷತ್ರಗಳನ್ನು ಸಂಗ್ರಹಿಸು.",
+          "after": "ನೀನು ೨೫೦ ನಕ್ಷತ್ರಗಳನ್ನು ಸಂಗ್ರಹಿಸಿದೆ!"
+        },
+        "bn-BD": {
+          "name": "২৫০টি তারা",
+          "before": "অভিযানে ২৫০টি তারা জোগাড় করো।",
+          "after": "তুমি ২৫০টি তারা পেয়েছ!"
+        },
+        "uk": {
+          "name": "250 зірок",
+          "before": "Збери 250 зірок за час пригоди.",
+          "after": "У тебе вже 250 зірок!"
+        },
+        "hi": {
+          "name": "250 तारे",
+          "before": "अपनी साहसिक यात्रा में 250 तारे इकट्ठा करो।",
+          "after": "तुमने 250 तारे इकट्ठा कर लिए!"
+        },
+        "ro": {
+          "name": "250 de stele",
+          "before": "Adună 250 de stele în timpul aventurii.",
+          "after": "Ai adunat 250 de stele!"
+        },
+        "ru": {
+          "name": "250 звёзд",
+          "before": "Собери 250 звёзд за время приключения.",
+          "after": "Теперь у тебя 250 звёзд!"
+        },
+        "hu": {
+          "name": "250 csillag",
+          "before": "Gyűjts 250 csillagot a kaland során.",
+          "after": "Összegyűjtöttél 250 csillagot!"
+        },
+        "it": {
+          "name": "250 stelle",
+          "before": "Raccogli 250 stelle durante l’avventura.",
+          "after": "Hai raccolto 250 stelle!"
+        },
+        "el": {
+          "name": "250 αστέρια",
+          "before": "Μάζεψε 250 αστέρια στην περιπέτειά σου.",
+          "after": "Μάζεψες 250 αστέρια!"
+        },
+        "hr": {
+          "name": "250 zvjezdica",
+          "before": "Sakupi 250 zvjezdica tijekom pustolovine.",
+          "after": "Bravo, imaš 250 zvjezdica!"
+        },
+        "pl": {
+          "name": "250 gwiazdek",
+          "before": "Zbierz 250 gwiazdek podczas przygody.",
+          "after": "Masz już 250 gwiazdek!"
+        },
+        "tr": {
+          "name": "250 yıldız",
+          "before": "Macera boyunca 250 yıldız topla.",
+          "after": "250 yıldız topladın!"
+        },
         "en-GB": {
           "name": "250 stars",
           "before": "Collect 250 stars across the adventure.",
@@ -429,6 +1184,51 @@
           "name": "250 estrelas",
           "before": "Junte 250 estrelas durante a aventura.",
           "after": "Você juntou 250 estrelas!"
+        },
+        "ca": {
+          "name": "250 estrelles",
+          "before": "Aconsegueix 250 estrelles durant l’aventura.",
+          "after": "Has aconseguit 250 estrelles!"
+        },
+        "cs": {
+          "name": "250 hvězd",
+          "before": "Posbírej v dobrodružství 250 hvězd.",
+          "after": "Máš 250 hvězd!"
+        },
+        "sk": {
+          "name": "250 hviezd",
+          "before": "Nazbieraj 250 hviezd počas dobrodružstva.",
+          "after": "Máš 250 hviezd!"
+        },
+        "no": {
+          "name": "250 stjerner",
+          "before": "Samle 250 stjerner på eventyret ditt.",
+          "after": "Du har samlet 250 stjerner!"
+        },
+        "sv": {
+          "name": "250 stjärnor",
+          "before": "Samla 250 stjärnor under äventyret.",
+          "after": "Du har samlat 250 stjärnor!"
+        },
+        "da": {
+          "name": "250 stjerner",
+          "before": "Saml 250 stjerner på dit eventyr.",
+          "after": "Du har samlet 250 stjerner!"
+        },
+        "sl-SI": {
+          "name": "250 zvezd",
+          "before": "Med pustolovščino zberi 250 zvezd.",
+          "after": "Zbranih je 250 zvezd!"
+        },
+        "fi": {
+          "name": "250 tähteä",
+          "before": "Kerää seikkailussa 250 tähteä.",
+          "after": "Keräsit 250 tähteä!"
+        },
+        "or-IN": {
+          "name": "୨୫୦ଟି ତାରା",
+          "before": "ଅଭିଯାନରେ ୨୫୦ଟି ତାରା ସଂଗ୍ରହ କର।",
+          "after": "ତୁମେ ୨୫୦ଟି ତାରା ପାଇଲ!"
         }
       }
     },
@@ -441,6 +1241,121 @@
       "stars": 300,
       "image": "GameCenterAchievementImages/stars-300.png",
       "localizations": {
+        "ms": {
+          "name": "300 bintang",
+          "before": "Kumpulkan 300 bintang sepanjang pengembaraan.",
+          "after": "Kamu sudah mengumpulkan 300 bintang!"
+        },
+        "vi": {
+          "name": "300 sao",
+          "before": "Thu thập 300 sao trong cuộc phiêu lưu.",
+          "after": "Bạn đã thu thập 300 sao!"
+        },
+        "id": {
+          "name": "300 bintang",
+          "before": "Kumpulkan 300 bintang selama petualanganmu.",
+          "after": "Kamu berhasil mengumpulkan 300 bintang!"
+        },
+        "th": {
+          "name": "ดาว 300 ดวง",
+          "before": "สะสมดาวให้ครบ 300 ดวงตลอดการผจญภัย",
+          "after": "คุณสะสมดาวได้ 300 ดวงแล้ว!"
+        },
+        "ko": {
+          "name": "별 300개",
+          "before": "모험에서 별을 300개 모아요.",
+          "after": "별을 300개 모았어요!"
+        },
+        "te-IN": {
+          "name": "300 నక్షత్రాలు",
+          "before": "నీ సాహసయాత్రలో 300 నక్షత్రాలు సంపాదించు.",
+          "after": "నువ్వు 300 నక్షత్రాలు సంపాదించావు!"
+        },
+        "ta-IN": {
+          "name": "300 நட்சத்திரங்கள்",
+          "before": "உன் சாகசப் பயணத்தில் 300 நட்சத்திரங்களைச் சேகரி.",
+          "after": "நீ 300 நட்சத்திரங்களைச் சேகரித்துவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "300 ਤਾਰੇ",
+          "before": "ਆਪਣੇ ਸਾਹਸ ਦੌਰਾਨ 300 ਤਾਰੇ ਇਕੱਠੇ ਕਰੋ।",
+          "after": "ਤੂੰ 300 ਤਾਰੇ ਇਕੱਠੇ ਕਰ ਲਏ!"
+        },
+        "mr-IN": {
+          "name": "३०० तारे",
+          "before": "सफरीत ३०० तारे गोळा कर.",
+          "after": "तू ३०० तारे मिळवलेस!"
+        },
+        "ml-IN": {
+          "name": "300 നക്ഷത്രങ്ങൾ",
+          "before": "സാഹസയാത്രയിൽ 300 നക്ഷത്രങ്ങൾ ശേഖരിക്കൂ.",
+          "after": "നീ 300 നക്ഷത്രങ്ങൾ നേടി!"
+        },
+        "gu-IN": {
+          "name": "૩૦૦ તારા",
+          "before": "સાહસમાં ૩૦૦ તારા ભેગા કરો.",
+          "after": "તમે ૩૦૦ તારા મેળવ્યા!"
+        },
+        "kn-IN": {
+          "name": "೩೦೦ ನಕ್ಷತ್ರಗಳು",
+          "before": "ಸಾಹಸದಲ್ಲಿ ೩೦೦ ನಕ್ಷತ್ರಗಳನ್ನು ಸಂಗ್ರಹಿಸು.",
+          "after": "ನೀನು ೩೦೦ ನಕ್ಷತ್ರಗಳನ್ನು ಸಂಗ್ರಹಿಸಿದೆ!"
+        },
+        "bn-BD": {
+          "name": "৩০০টি তারা",
+          "before": "অভিযানে ৩০০টি তারা জোগাড় করো।",
+          "after": "তুমি ৩০০টি তারা পেয়েছ!"
+        },
+        "uk": {
+          "name": "300 зірок",
+          "before": "Збери 300 зірок за час пригоди.",
+          "after": "У тебе вже 300 зірок!"
+        },
+        "hi": {
+          "name": "300 तारे",
+          "before": "अपनी साहसिक यात्रा में 300 तारे इकट्ठा करो।",
+          "after": "तुमने 300 तारे इकट्ठा कर लिए!"
+        },
+        "ro": {
+          "name": "300 de stele",
+          "before": "Adună 300 de stele în timpul aventurii.",
+          "after": "Ai adunat 300 de stele!"
+        },
+        "ru": {
+          "name": "300 звёзд",
+          "before": "Собери 300 звёзд за время приключения.",
+          "after": "Теперь у тебя 300 звёзд!"
+        },
+        "hu": {
+          "name": "300 csillag",
+          "before": "Gyűjts 300 csillagot a kaland során.",
+          "after": "Összegyűjtöttél 300 csillagot!"
+        },
+        "it": {
+          "name": "300 stelle",
+          "before": "Raccogli 300 stelle durante l’avventura.",
+          "after": "Hai raccolto 300 stelle!"
+        },
+        "el": {
+          "name": "300 αστέρια",
+          "before": "Μάζεψε 300 αστέρια στην περιπέτειά σου.",
+          "after": "Μάζεψες 300 αστέρια!"
+        },
+        "hr": {
+          "name": "300 zvjezdica",
+          "before": "Sakupi 300 zvjezdica tijekom pustolovine.",
+          "after": "Bravo, imaš 300 zvjezdica!"
+        },
+        "pl": {
+          "name": "300 gwiazdek",
+          "before": "Zbierz 300 gwiazdek podczas przygody.",
+          "after": "Masz już 300 gwiazdek!"
+        },
+        "tr": {
+          "name": "300 yıldız",
+          "before": "Macera boyunca 300 yıldız topla.",
+          "after": "300 yıldız topladın!"
+        },
         "en-GB": {
           "name": "300 stars",
           "before": "Collect 300 stars across the adventure.",
@@ -515,6 +1430,51 @@
           "name": "300 estrelas",
           "before": "Junte 300 estrelas durante a aventura.",
           "after": "Você juntou 300 estrelas!"
+        },
+        "ca": {
+          "name": "300 estrelles",
+          "before": "Aconsegueix 300 estrelles durant l’aventura.",
+          "after": "Has aconseguit 300 estrelles!"
+        },
+        "cs": {
+          "name": "300 hvězd",
+          "before": "Posbírej v dobrodružství 300 hvězd.",
+          "after": "Máš 300 hvězd!"
+        },
+        "sk": {
+          "name": "300 hviezd",
+          "before": "Nazbieraj 300 hviezd počas dobrodružstva.",
+          "after": "Máš 300 hviezd!"
+        },
+        "no": {
+          "name": "300 stjerner",
+          "before": "Samle 300 stjerner på eventyret ditt.",
+          "after": "Du har samlet 300 stjerner!"
+        },
+        "sv": {
+          "name": "300 stjärnor",
+          "before": "Samla 300 stjärnor under äventyret.",
+          "after": "Du har samlat 300 stjärnor!"
+        },
+        "da": {
+          "name": "300 stjerner",
+          "before": "Saml 300 stjerner på dit eventyr.",
+          "after": "Du har samlet 300 stjerner!"
+        },
+        "sl-SI": {
+          "name": "300 zvezd",
+          "before": "Med pustolovščino zberi 300 zvezd.",
+          "after": "Zbranih je 300 zvezd!"
+        },
+        "fi": {
+          "name": "300 tähteä",
+          "before": "Kerää seikkailussa 300 tähteä.",
+          "after": "Keräsit 300 tähteä!"
+        },
+        "or-IN": {
+          "name": "୩୦୦ଟି ତାରା",
+          "before": "ଅଭିଯାନରେ ୩୦୦ଟି ତାରା ସଂଗ୍ରହ କର।",
+          "after": "ତୁମେ ୩୦୦ଟି ତାରା ପାଇଲ!"
         }
       }
     },
@@ -529,6 +1489,121 @@
       "bossAsset": "boss-jungle",
       "image": "GameCenterAchievementImages/boss-1.png",
       "localizations": {
+        "ms": {
+          "name": "Tiko ditewaskan",
+          "before": "Tewaskan Tiko Penjaga Rimba pada Tahap 10.",
+          "after": "Kamu berjaya menewaskan Tiko Penjaga Rimba!"
+        },
+        "vi": {
+          "name": "Đã thắng Tiko",
+          "before": "Thắng Tiko, người gác rừng ở màn 10.",
+          "after": "Bạn đã thắng Tiko, người gác rừng!"
+        },
+        "id": {
+          "name": "Tiko dikalahkan",
+          "before": "Kalahkan Tiko si Penjaga Rimba di level 10.",
+          "after": "Kamu berhasil mengalahkan Tiko si Penjaga Rimba!"
+        },
+        "th": {
+          "name": "ชนะทีโก้",
+          "before": "เอาชนะทีโก้ ผู้พิทักษ์ป่าในด่าน 10",
+          "after": "คุณเอาชนะทีโก้ ผู้พิทักษ์ป่าแล้ว!"
+        },
+        "ko": {
+          "name": "티코 도전 성공",
+          "before": "10단계에서 정글 수호자 티코의 도전을 이겨요.",
+          "after": "정글 수호자 티코의 도전에서 이겼어요!"
+        },
+        "te-IN": {
+          "name": "టీకోపై విజయం",
+          "before": "10వ స్థాయిలో అడవి కాపరి టీకోను ఓడించు.",
+          "after": "నువ్వు అడవి కాపరి టీకోను ఓడించావు!"
+        },
+        "ta-IN": {
+          "name": "டிக்கோ சவாலில் வெற்றி",
+          "before": "நிலை 10ல் காட்டின் காவலன் டிக்கோவை வெல்.",
+          "after": "நீ காட்டின் காவலன் டிக்கோவை வென்றுவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "ਟੀਕੋ ’ਤੇ ਜਿੱਤ",
+          "before": "ਪੱਧਰ 10 ਵਿੱਚ ਜੰਗਲ ਦੇ ਰਖਵਾਲੇ ਟੀਕੋ ਨੂੰ ਹਰਾਓ।",
+          "after": "ਤੂੰ ਜੰਗਲ ਦੇ ਰਖਵਾਲੇ ਟੀਕੋ ਨੂੰ ਹਰਾ ਦਿੱਤਾ!"
+        },
+        "mr-IN": {
+          "name": "टिकोवर विजय",
+          "before": "पातळी १० मध्ये जंगलाचा रक्षक टिकोला हरव.",
+          "after": "तू जंगलाचा रक्षक टिकोला हरवलंस!"
+        },
+        "ml-IN": {
+          "name": "ടിക്കോ തോറ്റു",
+          "before": "ലെവൽ 10-ൽ കാടിന്റെ കാവൽക്കാരൻ ടിക്കോയെ തോൽപ്പിക്കൂ.",
+          "after": "നീ കാടിന്റെ കാവൽക്കാരൻ ടിക്കോയെ തോൽപ്പിച്ചു!"
+        },
+        "gu-IN": {
+          "name": "ટીકો સામે જીત",
+          "before": "સ્તર ૧૦માં ટીકોને હરાવો.",
+          "after": "તમે ટીકોને હરાવ્યા!"
+        },
+        "kn-IN": {
+          "name": "ಟಿಕೋ ವಿರುದ್ಧ ಗೆಲುವು",
+          "before": "೧೦ನೇ ಹಂತದಲ್ಲಿ ಟಿಕೋ ವಿರುದ್ಧ ಗೆಲ್ಲು.",
+          "after": "ನೀನು ಟಿಕೋ ವಿರುದ್ಧ ಗೆದ್ದೆ!"
+        },
+        "bn-BD": {
+          "name": "টিকোকে হারালে",
+          "before": "১০ নম্বর লেভেলে টিকোকে হারাও।",
+          "after": "তুমি টিকোকে হারিয়েছ!"
+        },
+        "uk": {
+          "name": "Перемога · Тіко",
+          "before": "Переможи Тіко, вартового джунглів на 10-му рівні.",
+          "after": "Перемога! Рівень 10 пройдено."
+        },
+        "hi": {
+          "name": "टीको को हराया",
+          "before": "स्तर 10 में जंगल के रखवाले टीको को हराओ।",
+          "after": "तुमने जंगल के रखवाले टीको को हरा दिया!"
+        },
+        "ro": {
+          "name": "Victorie: Tiko",
+          "before": "Învinge-l pe Tiko la nivelul 10.",
+          "after": "L-ai învins pe Tiko!"
+        },
+        "ru": {
+          "name": "Победа · Тико",
+          "before": "Победи Тико, хранителя джунглей на уровне 10.",
+          "after": "Твоя победа над боссом «Тико»!"
+        },
+        "hu": {
+          "name": "A dzsungel bajnoka",
+          "before": "Győzd le Tikót a 10. pályán.",
+          "after": "Legyőzted Tikót!"
+        },
+        "it": {
+          "name": "Tiko KO",
+          "before": "Nel livello 10, sconfiggi Tiko, il guardiano della giungla.",
+          "after": "Hai sconfitto Tiko!"
+        },
+        "el": {
+          "name": "Νίκη · Τίκο",
+          "before": "Κέρδισε τον Τίκο, τον φύλακα της ζούγκλας, στο επίπεδο 10.",
+          "after": "Κέρδισες τον Τίκο!"
+        },
+        "hr": {
+          "name": "Pobjeda · Tiko",
+          "before": "Pobijedi Tika, čuvara džungle na 10. razini.",
+          "after": "Pobjeda na 10. razini!"
+        },
+        "pl": {
+          "name": "Tiko pokonany",
+          "before": "Pokonaj Tiko, strażnika dżungli na poziomie 10.",
+          "after": "Tiko pokonany!"
+        },
+        "tr": {
+          "name": "Tiko yenildi",
+          "before": "10. seviyede Orman Bekçisi Tiko’yu yen.",
+          "after": "Tiko’yu yendin!"
+        },
         "en-GB": {
           "name": "Tiko defeated",
           "before": "Defeat Tiko the Jungle Guardian in level 10.",
@@ -603,6 +1678,51 @@
           "name": "Tiko: vitória",
           "before": "Vença Tiko, o Guardião da Selva no nível 10.",
           "after": "Você venceu Tiko, o Guardião da Selva!"
+        },
+        "ca": {
+          "name": "Victòria · Tiko",
+          "before": "Venç en Tiko, el Guardià de la Selva al nivell 10.",
+          "after": "Has vençut en Tiko, el Guardià de la Selva!"
+        },
+        "cs": {
+          "name": "Výhra · Tiko",
+          "before": "Poraz Tika, strážce džungle v úrovni 10.",
+          "after": "Vítězství! Tiko je poražen."
+        },
+        "sk": {
+          "name": "Výhra · Tiko",
+          "before": "Poraz Tika, strážcu džungle v úrovni 10.",
+          "after": "Zvládnuté! Úroveň 10 je za tebou."
+        },
+        "no": {
+          "name": "Tiko er slått",
+          "before": "Slå Tiko, jungelens vokter, på bane 10.",
+          "after": "Du slo Tiko, jungelens vokter!"
+        },
+        "sv": {
+          "name": "Tiko besegrad",
+          "before": "Besegra Tiko, djungelns väktare på bana 10.",
+          "after": "Du har besegrat Tiko, djungelns väktare!"
+        },
+        "da": {
+          "name": "Tiko besejret",
+          "before": "Besejr Tiko, junglens vogter på bane 10.",
+          "after": "Du har besejret Tiko, junglens vogter!"
+        },
+        "sl-SI": {
+          "name": "Tiko je premagan",
+          "before": "Na 1. stopnji premagaj Tika, varuha džungle.",
+          "after": "Zmaga na 1. stopnji! Tiko je premagan."
+        },
+        "fi": {
+          "name": "Voitit Tikon",
+          "before": "Päihitä tason 10 loppuvastus: Tiko, viidakon vartija.",
+          "after": "Päihitit Tikon!"
+        },
+        "or-IN": {
+          "name": "ଟିକୋ ହାରିଗଲା",
+          "before": "ପର୍ଯ୍ୟାୟ ୧୦ରେ ଜଙ୍ଗଲ ରକ୍ଷକ ଟିକୋଙ୍କୁ ହରାଅ।",
+          "after": "ତୁମେ ଜଙ୍ଗଲ ରକ୍ଷକ ଟିକୋଙ୍କୁ ହରାଇଲ!"
         }
       }
     },
@@ -617,6 +1737,121 @@
       "bossAsset": "boss-desert",
       "image": "GameCenterAchievementImages/boss-2.png",
       "localizations": {
+        "ms": {
+          "name": "Ekor Pasir ditewaskan",
+          "before": "Tewaskan Ekor Pasir Penjaga Gurun pada Tahap 20.",
+          "after": "Kamu berjaya menewaskan Ekor Pasir Penjaga Gurun!"
+        },
+        "vi": {
+          "name": "Đã thắng Đuôi Cát",
+          "before": "Thắng Đuôi Cát, người gác sa mạc ở màn 20.",
+          "after": "Bạn đã thắng Đuôi Cát, người gác sa mạc!"
+        },
+        "id": {
+          "name": "Ekor Pasir dikalahkan",
+          "before": "Kalahkan Ekor Pasir si Penjaga Gurun di level 20.",
+          "after": "Kamu berhasil mengalahkan Ekor Pasir si Penjaga Gurun!"
+        },
+        "th": {
+          "name": "ชนะแซนด์เทล",
+          "before": "เอาชนะแซนด์เทล ผู้พิทักษ์ทะเลทรายในด่าน 20",
+          "after": "คุณเอาชนะแซนด์เทล ผู้พิทักษ์ทะเลทรายแล้ว!"
+        },
+        "ko": {
+          "name": "모래꼬리 도전 성공",
+          "before": "20단계에서 사막 수호자 모래꼬리의 도전을 이겨요.",
+          "after": "사막 수호자 모래꼬리의 도전에서 이겼어요!"
+        },
+        "te-IN": {
+          "name": "శాండ్‌టెయిల్పై విజయం",
+          "before": "20వ స్థాయిలో ఎడారి కాపరి శాండ్‌టెయిల్ను ఓడించు.",
+          "after": "నువ్వు ఎడారి కాపరి శాండ్‌టెయిల్ను ఓడించావు!"
+        },
+        "ta-IN": {
+          "name": "மணல்வால் சவாலில் வெற்றி",
+          "before": "நிலை 20ல் பாலைவனக் காவலன் மணல்வாலை வெல்.",
+          "after": "நீ பாலைவனக் காவலன் மணல்வாலை வென்றுவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "ਸੈਂਡਟੇਲ ’ਤੇ ਜਿੱਤ",
+          "before": "ਪੱਧਰ 20 ਵਿੱਚ ਰੇਗਿਸਤਾਨ ਦੇ ਰਖਵਾਲੇ ਸੈਂਡਟੇਲ ਨੂੰ ਹਰਾਓ।",
+          "after": "ਤੂੰ ਰੇਗਿਸਤਾਨ ਦੇ ਰਖਵਾਲੇ ਸੈਂਡਟੇਲ ਨੂੰ ਹਰਾ ਦਿੱਤਾ!"
+        },
+        "mr-IN": {
+          "name": "सँडटेलवर विजय",
+          "before": "पातळी २० मध्ये वाळवंटाचा रक्षक सँडटेलला हरव.",
+          "after": "तू वाळवंटाचा रक्षक सँडटेलला हरवलंस!"
+        },
+        "ml-IN": {
+          "name": "സാൻഡ്‌ടെയിൽ തോറ്റു",
+          "before": "ലെവൽ 20-ൽ മരുഭൂമിയുടെ കാവൽക്കാരൻ സാൻഡ്‌ടെയിലിനെ തോൽപ്പിക്കൂ.",
+          "after": "നീ മരുഭൂമിയുടെ കാവൽക്കാരൻ സാൻഡ്‌ടെയിലിനെ തോൽപ്പിച്ചു!"
+        },
+        "gu-IN": {
+          "name": "સૅન્ડટેલ સામે જીત",
+          "before": "સ્તર ૨૦માં સૅન્ડટેલને હરાવો.",
+          "after": "તમે સૅન્ડટેલને હરાવ્યા!"
+        },
+        "kn-IN": {
+          "name": "ಸ್ಯಾಂಡ್‌ಟೇಲ್ ವಿರುದ್ಧ ಗೆಲುವು",
+          "before": "೨೦ನೇ ಹಂತದಲ್ಲಿ ಸ್ಯಾಂಡ್‌ಟೇಲ್ ವಿರುದ್ಧ ಗೆಲ್ಲು.",
+          "after": "ನೀನು ಸ್ಯಾಂಡ್‌ಟೇಲ್ ವಿರುದ್ಧ ಗೆದ್ದೆ!"
+        },
+        "bn-BD": {
+          "name": "স্যান্ডটেইলকে হারালে",
+          "before": "২০ নম্বর লেভেলে স্যান্ডটেইলকে হারাও।",
+          "after": "তুমি স্যান্ডটেইলকে হারিয়েছ!"
+        },
+        "uk": {
+          "name": "Перемога · Піскохвіст",
+          "before": "Переможи Піскохвоста, вартового пустелі на 20-му рівні.",
+          "after": "Перемога! Рівень 20 пройдено."
+        },
+        "hi": {
+          "name": "सैंडटेल को हराया",
+          "before": "स्तर 20 में रेगिस्तान के रखवाले सैंडटेल को हराओ।",
+          "after": "तुमने रेगिस्तान के रखवाले सैंडटेल को हरा दिया!"
+        },
+        "ro": {
+          "name": "Victorie: Coadă-de-Nisip",
+          "before": "Învinge-l pe Coadă-de-Nisip la nivelul 20.",
+          "after": "L-ai învins pe Coadă-de-Nisip!"
+        },
+        "ru": {
+          "name": "Победа · Пескохвост",
+          "before": "Победи Пескохвоста, хранителя пустыни на уровне 20.",
+          "after": "Твоя победа над боссом «Пескохвост»!"
+        },
+        "hu": {
+          "name": "A sivatag bajnoka",
+          "before": "Győzd le Homokfarkat a 20. pályán.",
+          "after": "Legyőzted Homokfarkat!"
+        },
+        "it": {
+          "name": "Codasabbia KO",
+          "before": "Nel livello 20, sconfiggi Codasabbia, il guardiano del deserto.",
+          "after": "Hai sconfitto Codasabbia!"
+        },
+        "el": {
+          "name": "Νίκη · Αμμόουρος",
+          "before": "Κέρδισε τον Αμμόουρο, τον φύλακα της ερήμου, στο επίπεδο 20.",
+          "after": "Κέρδισες τον Αμμόουρο!"
+        },
+        "hr": {
+          "name": "Pobjeda · Pješčani Rep",
+          "before": "Pobijedi Pješčanog Repa, čuvara pustinje na 20. razini.",
+          "after": "Pobjeda na 20. razini!"
+        },
+        "pl": {
+          "name": "Piaskoogon pokonany",
+          "before": "Pokonaj Piaskoogona, strażnika pustyni na poziomie 20.",
+          "after": "Piaskoogon pokonany!"
+        },
+        "tr": {
+          "name": "Kumkuyruk yenildi",
+          "before": "20. seviyede Çöl Bekçisi Kumkuyruk’u yen.",
+          "after": "Kumkuyruk’u yendin!"
+        },
         "en-GB": {
           "name": "Sandtail defeated",
           "before": "Defeat Sandtail the Desert Guardian in level 20.",
@@ -691,6 +1926,51 @@
           "name": "Cauda de Areia: vitória",
           "before": "Vença Cauda de Areia, o Guardião do Deserto no nível 20.",
           "after": "Você venceu Cauda de Areia, o Guardião do Deserto!"
+        },
+        "ca": {
+          "name": "Victòria · Cua de Sorra",
+          "before": "Venç en Cua de Sorra, el Guardià del Desert al nivell 20.",
+          "after": "Has vençut en Cua de Sorra, el Guardià del Desert!"
+        },
+        "cs": {
+          "name": "Výhra · Písečný ocas",
+          "before": "Poraz Písečný ocas, strážce pouště v úrovni 20.",
+          "after": "Vítězství! Písečný ocas je poražen."
+        },
+        "sk": {
+          "name": "Výhra · Piesočný chvost",
+          "before": "Poraz Piesočný chvost, strážcu púšte v úrovni 20.",
+          "after": "Zvládnuté! Úroveň 20 je za tebou."
+        },
+        "no": {
+          "name": "Sandhale er slått",
+          "before": "Slå Sandhale, ørkenens vokter, på bane 20.",
+          "after": "Du slo Sandhale, ørkenens vokter!"
+        },
+        "sv": {
+          "name": "Sandsvans besegrad",
+          "before": "Besegra Sandsvans, öknens väktare på bana 20.",
+          "after": "Du har besegrat Sandsvans, öknens väktare!"
+        },
+        "da": {
+          "name": "Sandhale besejret",
+          "before": "Besejr Sandhale, ørkenens vogter på bane 20.",
+          "after": "Du har besejret Sandhale, ørkenens vogter!"
+        },
+        "sl-SI": {
+          "name": "Peščeni rep je premagan",
+          "before": "Na 2. stopnji premagaj Peščeni rep, varuha puščave.",
+          "after": "Zmaga na 2. stopnji! Peščeni rep je premagan."
+        },
+        "fi": {
+          "name": "Voitit Hiekkahännän",
+          "before": "Päihitä tason 20 loppuvastus: Hiekkahäntä, aavikon vartija.",
+          "after": "Päihitit Hiekkahännän!"
+        },
+        "or-IN": {
+          "name": "ସ୍ୟାଣ୍ଡଟେଲ୍ ହାରିଗଲା",
+          "before": "ପର୍ଯ୍ୟାୟ ୨୦ରେ ମରୁଭୂମି ରକ୍ଷକ ସ୍ୟାଣ୍ଡଟେଲ୍ଙ୍କୁ ହରାଅ।",
+          "after": "ତୁମେ ମରୁଭୂମି ରକ୍ଷକ ସ୍ୟାଣ୍ଡଟେଲ୍ଙ୍କୁ ହରାଇଲ!"
         }
       }
     },
@@ -705,6 +1985,121 @@
       "bossAsset": "boss-volcano",
       "image": "GameCenterAchievementImages/boss-3.png",
       "localizations": {
+        "ms": {
+          "name": "Magma ditewaskan",
+          "before": "Tewaskan Magma Triceratops Api pada Tahap 30.",
+          "after": "Kamu berjaya menewaskan Magma Triceratops Api!"
+        },
+        "vi": {
+          "name": "Đã thắng Magma",
+          "before": "Thắng Magma, khủng long ba sừng lửa ở màn 30.",
+          "after": "Bạn đã thắng Magma, khủng long ba sừng lửa!"
+        },
+        "id": {
+          "name": "Magma dikalahkan",
+          "before": "Kalahkan Magma si Triceratops Api di level 30.",
+          "after": "Kamu berhasil mengalahkan Magma si Triceratops Api!"
+        },
+        "th": {
+          "name": "ชนะแม็กมา",
+          "before": "เอาชนะแม็กมา ไทรเซอราทอปส์แห่งไฟในด่าน 30",
+          "after": "คุณเอาชนะแม็กมา ไทรเซอราทอปส์แห่งไฟแล้ว!"
+        },
+        "ko": {
+          "name": "마그마 도전 성공",
+          "before": "30단계에서 불꽃 트리케라톱스 마그마의 도전을 이겨요.",
+          "after": "불꽃 트리케라톱스 마그마의 도전에서 이겼어요!"
+        },
+        "te-IN": {
+          "name": "మాగ్మాపై విజయం",
+          "before": "30వ స్థాయిలో అగ్ని ట్రైసెరాటాప్స్ మాగ్మాను ఓడించు.",
+          "after": "నువ్వు అగ్ని ట్రైసెరాటాప్స్ మాగ్మాను ఓడించావు!"
+        },
+        "ta-IN": {
+          "name": "மாக்மா சவாலில் வெற்றி",
+          "before": "நிலை 30ல் நெருப்பு டிரைசெராடாப்ஸ் மாக்மாவை வெல்.",
+          "after": "நீ நெருப்பு டிரைசெராடாப்ஸ் மாக்மாவை வென்றுவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "ਮੈਗਮਾ ’ਤੇ ਜਿੱਤ",
+          "before": "ਪੱਧਰ 30 ਵਿੱਚ ਅੱਗ ਵਾਲੇ ਟ੍ਰਾਈਸੈਰਾਟੌਪਸ ਮੈਗਮਾ ਨੂੰ ਹਰਾਓ।",
+          "after": "ਤੂੰ ਅੱਗ ਵਾਲੇ ਟ੍ਰਾਈਸੈਰਾਟੌਪਸ ਮੈਗਮਾ ਨੂੰ ਹਰਾ ਦਿੱਤਾ!"
+        },
+        "mr-IN": {
+          "name": "मॅग्मावर विजय",
+          "before": "पातळी ३० मध्ये आगीचा ट्रायसेराटॉप्स मॅग्माला हरव.",
+          "after": "तू आगीचा ट्रायसेराटॉप्स मॅग्माला हरवलंस!"
+        },
+        "ml-IN": {
+          "name": "മാഗ്മ തോറ്റു",
+          "before": "ലെവൽ 30-ൽ തീക്കൊമ്പൻ മാഗ്മയെ തോൽപ്പിക്കൂ.",
+          "after": "നീ തീക്കൊമ്പൻ മാഗ്മയെ തോൽപ്പിച്ചു!"
+        },
+        "gu-IN": {
+          "name": "મૅગ્મા સામે જીત",
+          "before": "સ્તર ૩૦માં મૅગ્માને હરાવો.",
+          "after": "તમે મૅગ્માને હરાવ્યા!"
+        },
+        "kn-IN": {
+          "name": "ಮ್ಯಾಗ್ಮಾ ವಿರುದ್ಧ ಗೆಲುವು",
+          "before": "೩೦ನೇ ಹಂತದಲ್ಲಿ ಮ್ಯಾಗ್ಮಾ ವಿರುದ್ಧ ಗೆಲ್ಲು.",
+          "after": "ನೀನು ಮ್ಯಾಗ್ಮಾ ವಿರುದ್ಧ ಗೆದ್ದೆ!"
+        },
+        "bn-BD": {
+          "name": "ম্যাগমাকে হারালে",
+          "before": "৩০ নম্বর লেভেলে ম্যাগমাকে হারাও।",
+          "after": "তুমি ম্যাগমাকে হারিয়েছ!"
+        },
+        "uk": {
+          "name": "Перемога · Магма",
+          "before": "Переможи Магму, вогняного трицератопса на 30-му рівні.",
+          "after": "Перемога! Рівень 30 пройдено."
+        },
+        "hi": {
+          "name": "मैग्मा को हराया",
+          "before": "स्तर 30 में आग वाले ट्राइसेराटॉप्स मैग्मा को हराओ।",
+          "after": "तुमने आग वाले ट्राइसेराटॉप्स मैग्मा को हरा दिया!"
+        },
+        "ro": {
+          "name": "Victorie: Magma",
+          "before": "Învinge-l pe Magma la nivelul 30.",
+          "after": "L-ai învins pe Magma!"
+        },
+        "ru": {
+          "name": "Победа · Магма",
+          "before": "Победи Магму, огненного трицератопса на уровне 30.",
+          "after": "Твоя победа над боссом «Магма»!"
+        },
+        "hu": {
+          "name": "A vulkán bajnoka",
+          "before": "Győzd le Magmát a 30. pályán.",
+          "after": "Legyőzted Magmát!"
+        },
+        "it": {
+          "name": "Magma KO",
+          "before": "Nel livello 30, sconfiggi Magma, il triceratopo di fuoco.",
+          "after": "Hai sconfitto Magma!"
+        },
+        "el": {
+          "name": "Νίκη · Μάγμα",
+          "before": "Κέρδισε τον Μάγμα, τον πύρινο τρικεράτωπα, στο επίπεδο 30.",
+          "after": "Κέρδισες τον Μάγμα!"
+        },
+        "hr": {
+          "name": "Pobjeda · Magma",
+          "before": "Pobijedi Magmu, vatrenog triceratopsa na 30. razini.",
+          "after": "Pobjeda na 30. razini!"
+        },
+        "pl": {
+          "name": "Magma pokonana",
+          "before": "Pokonaj Magmę, ognistego triceratopsa na poziomie 30.",
+          "after": "Magma pokonana!"
+        },
+        "tr": {
+          "name": "Magma yenildi",
+          "before": "30. seviyede Ateş Triseratopsu Magma’yı yen.",
+          "after": "Magma’yı yendin!"
+        },
         "en-GB": {
           "name": "Magma defeated",
           "before": "Defeat Magma the Fire Triceratops in level 30.",
@@ -779,6 +2174,51 @@
           "name": "Magma: vitória",
           "before": "Vença Magma, o Tricerátops de Fogo no nível 30.",
           "after": "Você venceu Magma, o Tricerátops de Fogo!"
+        },
+        "ca": {
+          "name": "Victòria · Magma",
+          "before": "Venç en Magma, el Triceratop de Foc al nivell 30.",
+          "after": "Has vençut en Magma, el Triceratop de Foc!"
+        },
+        "cs": {
+          "name": "Výhra · Magma",
+          "before": "Poraz Magmu, ohnivého triceratopse v úrovni 30.",
+          "after": "Vítězství! Magma je poražen."
+        },
+        "sk": {
+          "name": "Výhra · Magma",
+          "before": "Poraz Magmu, ohnivého triceratopsa v úrovni 30.",
+          "after": "Zvládnuté! Úroveň 30 je za tebou."
+        },
+        "no": {
+          "name": "Magma er slått",
+          "before": "Slå Magma, ildtriceratopsen, på bane 30.",
+          "after": "Du slo Magma, ildtriceratopsen!"
+        },
+        "sv": {
+          "name": "Magma besegrad",
+          "before": "Besegra Magma, eldtriceratopsen på bana 30.",
+          "after": "Du har besegrat Magma, eldtriceratopsen!"
+        },
+        "da": {
+          "name": "Magma besejret",
+          "before": "Besejr Magma, ildtriceratopsen på bane 30.",
+          "after": "Du har besejret Magma, ildtriceratopsen!"
+        },
+        "sl-SI": {
+          "name": "Magma je premagan",
+          "before": "Na 3. stopnji premagaj Magmo, ognjenega triceratopsa.",
+          "after": "Zmaga na 3. stopnji! Magma je premagan."
+        },
+        "fi": {
+          "name": "Voitit Magman",
+          "before": "Päihitä tason 30 loppuvastus: Magma, tulitriceratops.",
+          "after": "Päihitit Magman!"
+        },
+        "or-IN": {
+          "name": "ମ୍ୟାଗ୍ମା ହାରିଗଲା",
+          "before": "ପର୍ଯ୍ୟାୟ ୩୦ରେ ଅଗ୍ନି ଟ୍ରାଇସେରାଟପ୍ସ ମ୍ୟାଗ୍ମାଙ୍କୁ ହରାଅ।",
+          "after": "ତୁମେ ଅଗ୍ନି ଟ୍ରାଇସେରାଟପ୍ସ ମ୍ୟାଗ୍ମାଙ୍କୁ ହରାଇଲ!"
         }
       }
     },
@@ -793,6 +2233,121 @@
       "bossAsset": "boss-clock-village",
       "image": "GameCenterAchievementImages/boss-4.png",
       "localizations": {
+        "ms": {
+          "name": "Datuk Bandar Tik-Tok ditewaskan",
+          "before": "Tewaskan Datuk Bandar Tik-Tok pada Tahap 40.",
+          "after": "Kamu berjaya menewaskan Datuk Bandar Tik-Tok!"
+        },
+        "vi": {
+          "name": "Đã thắng Trưởng làng Tích Tắc",
+          "before": "Thắng Trưởng làng Tích Tắc ở màn 40.",
+          "after": "Bạn đã thắng Trưởng làng Tích Tắc!"
+        },
+        "id": {
+          "name": "Wali Kota Tik-Tok dikalahkan",
+          "before": "Kalahkan Wali Kota Tik-Tok di level 40.",
+          "after": "Kamu berhasil mengalahkan Wali Kota Tik-Tok!"
+        },
+        "th": {
+          "name": "ชนะนายกติ๊กต็อก",
+          "before": "เอาชนะนายกติ๊กต็อกในด่าน 40",
+          "after": "คุณเอาชนะนายกติ๊กต็อกแล้ว!"
+        },
+        "ko": {
+          "name": "째깍 시장님 도전 성공",
+          "before": "40단계에서 째깍 시장님의 도전을 이겨요.",
+          "after": "째깍 시장님의 도전에서 이겼어요!"
+        },
+        "te-IN": {
+          "name": "టిక్‌టాక్పై విజయం",
+          "before": "40వ స్థాయిలో గ్రామ పెద్ద టిక్‌టాక్ను ఓడించు.",
+          "after": "నువ్వు గ్రామ పెద్ద టిక్‌టాక్ను ఓడించావు!"
+        },
+        "ta-IN": {
+          "name": "டிக்-டாக் சவாலில் வெற்றி",
+          "before": "நிலை 40ல் மேயர் டிக்-டாக்கை வெல்.",
+          "after": "நீ மேயர் டிக்-டாக்கை வென்றுவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "ਮੇਅਰ ਟਿੱਕ-ਟੌਕ ’ਤੇ ਜਿੱਤ",
+          "before": "ਪੱਧਰ 40 ਵਿੱਚ ਮੇਅਰ ਟਿੱਕ-ਟੌਕ ਨੂੰ ਹਰਾਓ।",
+          "after": "ਤੂੰ ਮੇਅਰ ਟਿੱਕ-ਟੌਕ ਨੂੰ ਹਰਾ ਦਿੱਤਾ!"
+        },
+        "mr-IN": {
+          "name": "गावप्रमुख टिक-टॉकवर विजय",
+          "before": "पातळी ४० मध्ये गावप्रमुख टिक-टॉकला हरव.",
+          "after": "तू गावप्रमुख टिक-टॉकला हरवलंस!"
+        },
+        "ml-IN": {
+          "name": "മേയർ ടിക് ടോക് തോറ്റു",
+          "before": "ലെവൽ 40-ൽ മേയർ ടിക് ടോക്കിനെ തോൽപ്പിക്കൂ.",
+          "after": "നീ മേയർ ടിക് ടോക്കിനെ തോൽപ്പിച്ചു!"
+        },
+        "gu-IN": {
+          "name": "મેયર ટિક-ટૉક સામે જીત",
+          "before": "સ્તર ૪૦માં મેયર ટિક-ટૉકને હરાવો.",
+          "after": "તમે મેયર ટિક-ટૉકને હરાવ્યા!"
+        },
+        "kn-IN": {
+          "name": "ಊರಿನ ಮುಖ್ಯಸ್ಥ ಟಿಕ್‌ಟಾಕ್ ವಿರುದ್ಧ ಗೆಲುವು",
+          "before": "೪೦ನೇ ಹಂತದಲ್ಲಿ ಊರಿನ ಮುಖ್ಯಸ್ಥ ಟಿಕ್‌ಟಾಕ್ ವಿರುದ್ಧ ಗೆಲ್ಲು.",
+          "after": "ನೀನು ಊರಿನ ಮುಖ್ಯಸ್ಥ ಟಿಕ್‌ಟಾಕ್ ವಿರುದ್ಧ ಗೆದ್ದೆ!"
+        },
+        "bn-BD": {
+          "name": "মেয়র টিকটককে হারালে",
+          "before": "৪০ নম্বর লেভেলে মেয়র টিকটককে হারাও।",
+          "after": "তুমি মেয়র টিকটককে হারিয়েছ!"
+        },
+        "uk": {
+          "name": "Перемога · Мер Тік-Так",
+          "before": "Переможи мера Тік-Така на 40-му рівні.",
+          "after": "Перемога! Рівень 40 пройдено."
+        },
+        "hi": {
+          "name": "मेयर टिक-टॉक को हराया",
+          "before": "स्तर 40 में मेयर टिक-टॉक को हराओ।",
+          "after": "तुमने मेयर टिक-टॉक को हरा दिया!"
+        },
+        "ro": {
+          "name": "Victorie: Primarul Tic-Tac",
+          "before": "Învinge-l pe primarul Tic-Tac la nivelul 40.",
+          "after": "L-ai învins pe primarul Tic-Tac!"
+        },
+        "ru": {
+          "name": "Победа · Мэр Тик-Так",
+          "before": "Победи мэра Тик-Така на уровне 40.",
+          "after": "Твоя победа над боссом «Мэр Тик-Так»!"
+        },
+        "hu": {
+          "name": "Órafalu bajnoka",
+          "before": "Győzd le Tik-tak polgármestert a 40. pályán.",
+          "after": "Legyőzted Tik-tak polgármestert!"
+        },
+        "it": {
+          "name": "Il sindaco Tic Tac KO",
+          "before": "Sconfiggi il sindaco Tic Tac al livello 40.",
+          "after": "Hai sconfitto il sindaco Tic Tac!"
+        },
+        "el": {
+          "name": "Νίκη · Δήμαρχος Τικ-Τακ",
+          "before": "Κέρδισε τον Δήμαρχο Τικ-Τακ στο επίπεδο 40.",
+          "after": "Κέρδισες τον Δήμαρχο Τικ-Τακ!"
+        },
+        "hr": {
+          "name": "Pobjeda · Gradonačelnik Tik-Tak",
+          "before": "Pobijedi gradonačelnika Tik-Taka na 40. razini.",
+          "after": "Pobjeda na 40. razini!"
+        },
+        "pl": {
+          "name": "Burmistrz Tik-Tak pokonany",
+          "before": "Pokonaj burmistrza Tik-Taka na poziomie 40.",
+          "after": "Burmistrz Tik-Tak pokonany!"
+        },
+        "tr": {
+          "name": "Başkan Tik Tak yenildi",
+          "before": "40. seviyede Belediye Başkanı Tik Tak’ı yen.",
+          "after": "Başkan Tik Tak’ı yendin!"
+        },
         "en-GB": {
           "name": "Mayor Tick-Tock defeated",
           "before": "Defeat Mayor Tick-Tock in level 40.",
@@ -867,6 +2422,51 @@
           "name": "Presidente Tique-Taque: vitória",
           "before": "Vença o Presidente Tique-Taque no nível 40.",
           "after": "Você venceu o Presidente Tique-Taque!"
+        },
+        "ca": {
+          "name": "Victòria · L’alcalde Tic-tac",
+          "before": "Venç l’alcalde Tic-tac al nivell 40.",
+          "after": "Has vençut l’alcalde Tic-tac!"
+        },
+        "cs": {
+          "name": "Výhra · Starosta Tik Tak",
+          "before": "Poraz starostu Tik Taka v úrovni 40.",
+          "after": "Vítězství! Starosta Tik Tak je poražen."
+        },
+        "sk": {
+          "name": "Výhra · Starosta Tik Tak",
+          "before": "Poraz starostu Tik Taka v úrovni 40.",
+          "after": "Zvládnuté! Úroveň 40 je za tebou."
+        },
+        "no": {
+          "name": "Ordfører Tikk-Takk er slått",
+          "before": "Slå ordfører Tikk-Takk på bane 40.",
+          "after": "Du slo ordfører Tikk-Takk!"
+        },
+        "sv": {
+          "name": "Borgmästare Tick-Tack besegrad",
+          "before": "Besegra borgmästare Tick-Tack på bana 40.",
+          "after": "Du har besegrat borgmästare Tick-Tack!"
+        },
+        "da": {
+          "name": "Borgmester Tik-Tak besejret",
+          "before": "Besejr borgmester Tik-Tak på bane 40.",
+          "after": "Du har besejret borgmester Tik-Tak!"
+        },
+        "sl-SI": {
+          "name": "Župan Tik Tak je premagan",
+          "before": "Na 4. stopnji premagaj župana Tik Taka.",
+          "after": "Zmaga na 4. stopnji! Župan Tik Tak je premagan."
+        },
+        "fi": {
+          "name": "Voitit pormestari Tik-Takin",
+          "before": "Päihitä tason 40 loppuvastus: pormestari Tik-Tak.",
+          "after": "Päihitit pormestari Tik-Takin!"
+        },
+        "or-IN": {
+          "name": "ନଗରପାଳ ଟିକ୍‌ଟକ୍ ହାରିଗଲା",
+          "before": "ପର୍ଯ୍ୟାୟ ୪୦ରେ ନଗରପାଳ ଟିକ୍‌ଟକ୍ଙ୍କୁ ହରାଅ।",
+          "after": "ତୁମେ ନଗରପାଳ ଟିକ୍‌ଟକ୍ଙ୍କୁ ହରାଇଲ!"
         }
       }
     },
@@ -881,6 +2481,121 @@
       "bossAsset": "boss-crystal-cave",
       "image": "GameCenterAchievementImages/boss-5.png",
       "localizations": {
+        "ms": {
+          "name": "Prisma ditewaskan",
+          "before": "Tewaskan Prisma Penjaga Kristal pada Tahap 50.",
+          "after": "Kamu berjaya menewaskan Prisma Penjaga Kristal!"
+        },
+        "vi": {
+          "name": "Đã thắng Prisma",
+          "before": "Thắng Prisma, người gác pha lê ở màn 50.",
+          "after": "Bạn đã thắng Prisma, người gác pha lê!"
+        },
+        "id": {
+          "name": "Prisma dikalahkan",
+          "before": "Kalahkan Prisma si Penjaga Kristal di level 50.",
+          "after": "Kamu berhasil mengalahkan Prisma si Penjaga Kristal!"
+        },
+        "th": {
+          "name": "ชนะพริสมา",
+          "before": "เอาชนะพริสมา ผู้พิทักษ์คริสตัลในด่าน 50",
+          "after": "คุณเอาชนะพริสมา ผู้พิทักษ์คริสตัลแล้ว!"
+        },
+        "ko": {
+          "name": "프리즈마 도전 성공",
+          "before": "50단계에서 수정 수호자 프리즈마의 도전을 이겨요.",
+          "after": "수정 수호자 프리즈마의 도전에서 이겼어요!"
+        },
+        "te-IN": {
+          "name": "ప్రిజ్మాపై విజయం",
+          "before": "50వ స్థాయిలో స్ఫటికాల కాపరి ప్రిజ్మాను ఓడించు.",
+          "after": "నువ్వు స్ఫటికాల కాపరి ప్రిజ్మాను ఓడించావు!"
+        },
+        "ta-IN": {
+          "name": "பிரிஸ்மா சவாலில் வெற்றி",
+          "before": "நிலை 50ல் படிகக் காவலன் பிரிஸ்மாவை வெல்.",
+          "after": "நீ படிகக் காவலன் பிரிஸ்மாவை வென்றுவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "ਪ੍ਰਿਜ਼ਮਾ ’ਤੇ ਜਿੱਤ",
+          "before": "ਪੱਧਰ 50 ਵਿੱਚ ਕ੍ਰਿਸਟਲਾਂ ਦੇ ਰਖਵਾਲੇ ਪ੍ਰਿਜ਼ਮਾ ਨੂੰ ਹਰਾਓ।",
+          "after": "ਤੂੰ ਕ੍ਰਿਸਟਲਾਂ ਦੇ ਰਖਵਾਲੇ ਪ੍ਰਿਜ਼ਮਾ ਨੂੰ ਹਰਾ ਦਿੱਤਾ!"
+        },
+        "mr-IN": {
+          "name": "प्रिझ्मावर विजय",
+          "before": "पातळी ५० मध्ये स्फटिकांचा रक्षक प्रिझ्माला हरव.",
+          "after": "तू स्फटिकांचा रक्षक प्रिझ्माला हरवलंस!"
+        },
+        "ml-IN": {
+          "name": "പ്രിസ്മ തോറ്റു",
+          "before": "ലെവൽ 50-ൽ പരൽക്കാവൽക്കാരൻ പ്രിസ്മയെ തോൽപ്പിക്കൂ.",
+          "after": "നീ പരൽക്കാവൽക്കാരൻ പ്രിസ്മയെ തോൽപ്പിച്ചു!"
+        },
+        "gu-IN": {
+          "name": "પ્રિઝમા સામે જીત",
+          "before": "સ્તર ૫૦માં પ્રિઝમાને હરાવો.",
+          "after": "તમે પ્રિઝમાને હરાવ્યા!"
+        },
+        "kn-IN": {
+          "name": "ಪ್ರಿಸ್ಮಾ ವಿರುದ್ಧ ಗೆಲುವು",
+          "before": "೫೦ನೇ ಹಂತದಲ್ಲಿ ಪ್ರಿಸ್ಮಾ ವಿರುದ್ಧ ಗೆಲ್ಲು.",
+          "after": "ನೀನು ಪ್ರಿಸ್ಮಾ ವಿರುದ್ಧ ಗೆದ್ದೆ!"
+        },
+        "bn-BD": {
+          "name": "প্রিজমাকে হারালে",
+          "before": "৫০ নম্বর লেভেলে প্রিজমাকে হারাও।",
+          "after": "তুমি প্রিজমাকে হারিয়েছ!"
+        },
+        "uk": {
+          "name": "Перемога · Призма",
+          "before": "Переможи Призму, вартову кристалів на 50-му рівні.",
+          "after": "Перемога! Рівень 50 пройдено."
+        },
+        "hi": {
+          "name": "प्रिज़्मा को हराया",
+          "before": "स्तर 50 में चमकते पत्थरों के रखवाले प्रिज़्मा को हराओ।",
+          "after": "तुमने चमकते पत्थरों के रखवाले प्रिज़्मा को हरा दिया!"
+        },
+        "ro": {
+          "name": "Victorie: Prisma",
+          "before": "Învinge-l pe Prisma la nivelul 50.",
+          "after": "L-ai învins pe Prisma!"
+        },
+        "ru": {
+          "name": "Победа · Призма",
+          "before": "Победи Призму, хранителя кристаллов на уровне 50.",
+          "after": "Твоя победа над боссом «Призма»!"
+        },
+        "hu": {
+          "name": "A barlang bajnoka",
+          "before": "Győzd le Prizmát az 50. pályán.",
+          "after": "Legyőzted Prizmát!"
+        },
+        "it": {
+          "name": "Prisma KO",
+          "before": "Nel livello 50, sconfiggi Prisma, il guardiano dei cristalli.",
+          "after": "Hai sconfitto Prisma!"
+        },
+        "el": {
+          "name": "Νίκη · Πρίσμα",
+          "before": "Κέρδισε τον Πρίσμα, τον φύλακα των κρυστάλλων, στο επίπεδο 50.",
+          "after": "Κέρδισες τον Πρίσμα!"
+        },
+        "hr": {
+          "name": "Pobjeda · Prizma",
+          "before": "Pobijedi Prizmu, čuvara kristala na 50. razini.",
+          "after": "Pobjeda na 50. razini!"
+        },
+        "pl": {
+          "name": "Pryzmat pokonany",
+          "before": "Pokonaj Pryzmata, strażnika kryształów na poziomie 50.",
+          "after": "Pryzmat pokonany!"
+        },
+        "tr": {
+          "name": "Prisma yenildi",
+          "before": "50. seviyede Kristal Bekçisi Prisma’yı yen.",
+          "after": "Prisma’yı yendin!"
+        },
         "en-GB": {
           "name": "Prisma defeated",
           "before": "Defeat Prisma the Crystal Guardian in level 50.",
@@ -955,6 +2670,51 @@
           "name": "Prisma: vitória",
           "before": "Vença Prisma, o Guardião dos Cristais no nível 50.",
           "after": "Você venceu Prisma, o Guardião dos Cristais!"
+        },
+        "ca": {
+          "name": "Victòria · Prisma",
+          "before": "Venç en Prisma, el Guardià dels Cristalls al nivell 50.",
+          "after": "Has vençut en Prisma, el Guardià dels Cristalls!"
+        },
+        "cs": {
+          "name": "Výhra · Prisma",
+          "before": "Poraz Prismu, strážce krystalů v úrovni 50.",
+          "after": "Vítězství! Prisma je poražen."
+        },
+        "sk": {
+          "name": "Výhra · Prisma",
+          "before": "Poraz Prismu, strážkyňu kryštálov v úrovni 50.",
+          "after": "Zvládnuté! Úroveň 50 je za tebou."
+        },
+        "no": {
+          "name": "Prisma er slått",
+          "before": "Slå Prisma, krystallvokteren, på bane 50.",
+          "after": "Du slo Prisma, krystallvokteren!"
+        },
+        "sv": {
+          "name": "Prisma besegrad",
+          "before": "Besegra Prisma, kristallväktaren på bana 50.",
+          "after": "Du har besegrat Prisma, kristallväktaren!"
+        },
+        "da": {
+          "name": "Prisma besejret",
+          "before": "Besejr Prisma, krystalvogteren på bane 50.",
+          "after": "Du har besejret Prisma, krystalvogteren!"
+        },
+        "sl-SI": {
+          "name": "Prizma je premagan",
+          "before": "Na 5. stopnji premagaj Prizmo, varuha kristalov.",
+          "after": "Zmaga na 5. stopnji! Prizma je premagan."
+        },
+        "fi": {
+          "name": "Voitit Prisman",
+          "before": "Päihitä tason 50 loppuvastus: Prisma, kristallien vartija.",
+          "after": "Päihitit Prisman!"
+        },
+        "or-IN": {
+          "name": "ପ୍ରିଜ୍‌ମା ହାରିଗଲା",
+          "before": "ପର୍ଯ୍ୟାୟ ୫୦ରେ ସ୍ଫଟିକ ରକ୍ଷକ ପ୍ରିଜ୍‌ମାଙ୍କୁ ହରାଅ।",
+          "after": "ତୁମେ ସ୍ଫଟିକ ରକ୍ଷକ ପ୍ରିଜ୍‌ମାଙ୍କୁ ହରାଇଲ!"
         }
       }
     },
@@ -969,6 +2729,121 @@
       "bossAsset": "boss-clock-city",
       "image": "GameCenterAchievementImages/boss-6.png",
       "localizations": {
+        "ms": {
+          "name": "Neon ditewaskan",
+          "before": "Tewaskan Neon Robot Jam pada Tahap 60.",
+          "after": "Kamu berjaya menewaskan Neon Robot Jam!"
+        },
+        "vi": {
+          "name": "Đã thắng Neon",
+          "before": "Thắng Neon, rô-bốt đồng hồ ở màn 60.",
+          "after": "Bạn đã thắng Neon, rô-bốt đồng hồ!"
+        },
+        "id": {
+          "name": "Neon dikalahkan",
+          "before": "Kalahkan Neon si Robot Jam di level 60.",
+          "after": "Kamu berhasil mengalahkan Neon si Robot Jam!"
+        },
+        "th": {
+          "name": "ชนะนีออน",
+          "before": "เอาชนะนีออน หุ่นยนต์นาฬิกาในด่าน 60",
+          "after": "คุณเอาชนะนีออน หุ่นยนต์นาฬิกาแล้ว!"
+        },
+        "ko": {
+          "name": "네온 도전 성공",
+          "before": "60단계에서 시계 로봇 네온의 도전을 이겨요.",
+          "after": "시계 로봇 네온의 도전에서 이겼어요!"
+        },
+        "te-IN": {
+          "name": "నియాన్పై విజయం",
+          "before": "60వ స్థాయిలో గడియారాల రోబో నియాన్ను ఓడించు.",
+          "after": "నువ్వు గడియారాల రోబో నియాన్ను ఓడించావు!"
+        },
+        "ta-IN": {
+          "name": "நியான் சவாலில் வெற்றி",
+          "before": "நிலை 60ல் கடிகார ரோபோ நியானை வெல்.",
+          "after": "நீ கடிகார ரோபோ நியானை வென்றுவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "ਨੀਓਨ ’ਤੇ ਜਿੱਤ",
+          "before": "ਪੱਧਰ 60 ਵਿੱਚ ਘੜੀ ਵਾਲੇ ਰੋਬੋਟ ਨੀਓਨ ਨੂੰ ਹਰਾਓ।",
+          "after": "ਤੂੰ ਘੜੀ ਵਾਲੇ ਰੋਬੋਟ ਨੀਓਨ ਨੂੰ ਹਰਾ ਦਿੱਤਾ!"
+        },
+        "mr-IN": {
+          "name": "निऑनवर विजय",
+          "before": "पातळी ६० मध्ये घड्याळांचा रोबो निऑनला हरव.",
+          "after": "तू घड्याळांचा रोबो निऑनला हरवलंस!"
+        },
+        "ml-IN": {
+          "name": "നിയോൺ തോറ്റു",
+          "before": "ലെവൽ 60-ൽ ക്ലോക്ക് റോബോട്ട് നിയോണിനെ തോൽപ്പിക്കൂ.",
+          "after": "നീ ക്ലോക്ക് റോബോട്ട് നിയോണിനെ തോൽപ്പിച്ചു!"
+        },
+        "gu-IN": {
+          "name": "નિયોન સામે જીત",
+          "before": "સ્તર ૬૦માં નિયોનને હરાવો.",
+          "after": "તમે નિયોનને હરાવ્યા!"
+        },
+        "kn-IN": {
+          "name": "ನಿಯಾನ್ ವಿರುದ್ಧ ಗೆಲುವು",
+          "before": "೬೦ನೇ ಹಂತದಲ್ಲಿ ನಿಯಾನ್ ವಿರುದ್ಧ ಗೆಲ್ಲು.",
+          "after": "ನೀನು ನಿಯಾನ್ ವಿರುದ್ಧ ಗೆದ್ದೆ!"
+        },
+        "bn-BD": {
+          "name": "নিয়নকে হারালে",
+          "before": "৬০ নম্বর লেভেলে নিয়নকে হারাও।",
+          "after": "তুমি নিয়নকে হারিয়েছ!"
+        },
+        "uk": {
+          "name": "Перемога · Неон",
+          "before": "Переможи Неона, робота-годинникаря на 60-му рівні.",
+          "after": "Перемога! Рівень 60 пройдено."
+        },
+        "hi": {
+          "name": "नीऑन को हराया",
+          "before": "स्तर 60 में घड़ी वाले रोबोट नीऑन को हराओ।",
+          "after": "तुमने घड़ी वाले रोबोट नीऑन को हरा दिया!"
+        },
+        "ro": {
+          "name": "Victorie: Neon",
+          "before": "Învinge-l pe Neon la nivelul 60.",
+          "after": "L-ai învins pe Neon!"
+        },
+        "ru": {
+          "name": "Победа · Неон",
+          "before": "Победи Неона, робота-часовщика на уровне 60.",
+          "after": "Твоя победа над боссом «Неон»!"
+        },
+        "hu": {
+          "name": "Óraváros bajnoka",
+          "before": "Győzd le Neont a 60. pályán.",
+          "after": "Legyőzted Neont!"
+        },
+        "it": {
+          "name": "Neon KO",
+          "before": "Nel livello 60, sconfiggi Neon, il robot degli orologi.",
+          "after": "Hai sconfitto Neon!"
+        },
+        "el": {
+          "name": "Νίκη · Νέον",
+          "before": "Κέρδισε το Νέον, το ρομπότ των ρολογιών, στο επίπεδο 60.",
+          "after": "Κέρδισες το Νέον!"
+        },
+        "hr": {
+          "name": "Pobjeda · Neon",
+          "before": "Pobijedi Neona, robota sa satom na 60. razini.",
+          "after": "Pobjeda na 60. razini!"
+        },
+        "pl": {
+          "name": "Neon pokonany",
+          "before": "Pokonaj Neona, zegarowego robota na poziomie 60.",
+          "after": "Neon pokonany!"
+        },
+        "tr": {
+          "name": "Neon yenildi",
+          "before": "60. seviyede Saat Robotu Neon’u yen.",
+          "after": "Neon’u yendin!"
+        },
         "en-GB": {
           "name": "Neon defeated",
           "before": "Defeat Neon the Clock Robot in level 60.",
@@ -1043,6 +2918,51 @@
           "name": "Neon: vitória",
           "before": "Vença Neon, o Robô dos Relógios no nível 60.",
           "after": "Você venceu Neon, o Robô dos Relógios!"
+        },
+        "ca": {
+          "name": "Victòria · Neó",
+          "before": "Venç en Neó, el Robot Rellotger al nivell 60.",
+          "after": "Has vençut en Neó, el Robot Rellotger!"
+        },
+        "cs": {
+          "name": "Výhra · Neon",
+          "before": "Poraz Neona, hodinového robota v úrovni 60.",
+          "after": "Vítězství! Neon je poražen."
+        },
+        "sk": {
+          "name": "Výhra · Neón",
+          "before": "Poraz Neóna, hodinového robota v úrovni 60.",
+          "after": "Zvládnuté! Úroveň 60 je za tebou."
+        },
+        "no": {
+          "name": "Neon er slått",
+          "before": "Slå Neon, klokkeroboten, på bane 60.",
+          "after": "Du slo Neon, klokkeroboten!"
+        },
+        "sv": {
+          "name": "Neon besegrad",
+          "before": "Besegra Neon, klockroboten på bana 60.",
+          "after": "Du har besegrat Neon, klockroboten!"
+        },
+        "da": {
+          "name": "Neon besejret",
+          "before": "Besejr Neon, urrobotten på bane 60.",
+          "after": "Du har besejret Neon, urrobotten!"
+        },
+        "sl-SI": {
+          "name": "Neon je premagan",
+          "before": "Na 6. stopnji premagaj Neona, robota z uro.",
+          "after": "Zmaga na 6. stopnji! Neon je premagan."
+        },
+        "fi": {
+          "name": "Voitit Neonin",
+          "before": "Päihitä tason 60 loppuvastus: Neon, kellorobotti.",
+          "after": "Päihitit Neonin!"
+        },
+        "or-IN": {
+          "name": "ନିଅନ୍ ହାରିଗଲା",
+          "before": "ପର୍ଯ୍ୟାୟ ୬୦ରେ ଘଡ଼ି ରୋବଟ୍ ନିଅନ୍ଙ୍କୁ ହରାଅ।",
+          "after": "ତୁମେ ଘଡ଼ି ରୋବଟ୍ ନିଅନ୍ଙ୍କୁ ହରାଇଲ!"
         }
       }
     },
@@ -1057,6 +2977,121 @@
       "bossAsset": "boss-sleep-valley",
       "image": "GameCenterAchievementImages/boss-7.png",
       "localizations": {
+        "ms": {
+          "name": "Dozy ditewaskan",
+          "before": "Tewaskan Dozy Si Dino Pemimpi pada Tahap 70.",
+          "after": "Kamu berjaya menewaskan Dozy Si Dino Pemimpi!"
+        },
+        "vi": {
+          "name": "Đã thắng Dozy",
+          "before": "Thắng Dozy, khủng long mộng mơ ở màn 70.",
+          "after": "Bạn đã thắng Dozy, khủng long mộng mơ!"
+        },
+        "id": {
+          "name": "Dozy dikalahkan",
+          "before": "Kalahkan Dozy si Dino Pemimpi di level 70.",
+          "after": "Kamu berhasil mengalahkan Dozy si Dino Pemimpi!"
+        },
+        "th": {
+          "name": "ชนะโดซี่",
+          "before": "เอาชนะโดซี่ ไดโนเสาร์จอมฝันในด่าน 70",
+          "after": "คุณเอาชนะโดซี่ ไดโนเสาร์จอมฝันแล้ว!"
+        },
+        "ko": {
+          "name": "꾸벅이 도전 성공",
+          "before": "70단계에서 꿈꾸는 공룡 꾸벅이의 도전을 이겨요.",
+          "after": "꿈꾸는 공룡 꾸벅이의 도전에서 이겼어요!"
+        },
+        "te-IN": {
+          "name": "డోజీపై విజయం",
+          "before": "70వ స్థాయిలో కలల డైనో డోజీను ఓడించు.",
+          "after": "నువ్వు కలల డైనో డోజీను ఓడించావు!"
+        },
+        "ta-IN": {
+          "name": "டோஸி சவாலில் வெற்றி",
+          "before": "நிலை 70ல் கனவு டினோ டோஸியை வெல்.",
+          "after": "நீ கனவு டினோ டோஸியை வென்றுவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "ਡੋਜ਼ੀ ’ਤੇ ਜਿੱਤ",
+          "before": "ਪੱਧਰ 70 ਵਿੱਚ ਸੁਪਨੇ ਵੇਖਣ ਵਾਲੇ ਡੋਜ਼ੀ ਨੂੰ ਹਰਾਓ।",
+          "after": "ਤੂੰ ਸੁਪਨੇ ਵੇਖਣ ਵਾਲੇ ਡੋਜ਼ੀ ਨੂੰ ਹਰਾ ਦਿੱਤਾ!"
+        },
+        "mr-IN": {
+          "name": "डोझीवर विजय",
+          "before": "पातळी ७० मध्ये स्वप्नांचा डिनो डोझीला हरव.",
+          "after": "तू स्वप्नांचा डिनो डोझीला हरवलंस!"
+        },
+        "ml-IN": {
+          "name": "ഡോസി തോറ്റു",
+          "before": "ലെവൽ 70-ൽ സ്വപ്നഡിനോ ഡോസിയെ തോൽപ്പിക്കൂ.",
+          "after": "നീ സ്വപ്നഡിനോ ഡോസിയെ തോൽപ്പിച്ചു!"
+        },
+        "gu-IN": {
+          "name": "ડોઝી સામે જીત",
+          "before": "સ્તર ૭૦માં ડોઝીને હરાવો.",
+          "after": "તમે ડોઝીને હરાવ્યા!"
+        },
+        "kn-IN": {
+          "name": "ಡೋಜಿ ವಿರುದ್ಧ ಗೆಲುವು",
+          "before": "೭೦ನೇ ಹಂತದಲ್ಲಿ ಡೋಜಿ ವಿರುದ್ಧ ಗೆಲ್ಲು.",
+          "after": "ನೀನು ಡೋಜಿ ವಿರುದ್ಧ ಗೆದ್ದೆ!"
+        },
+        "bn-BD": {
+          "name": "ডোজিকে হারালে",
+          "before": "৭০ নম্বর লেভেলে ডোজিকে হারাও।",
+          "after": "তুমি ডোজিকে হারিয়েছ!"
+        },
+        "uk": {
+          "name": "Перемога · Дрімко",
+          "before": "Переможи Дрімка, динозаврика снів на 70-му рівні.",
+          "after": "Перемога! Рівень 70 пройдено."
+        },
+        "hi": {
+          "name": "डोज़ी को हराया",
+          "before": "स्तर 70 में सपनों वाले डीनो डोज़ी को हराओ।",
+          "after": "तुमने सपनों वाले डीनो डोज़ी को हरा दिया!"
+        },
+        "ro": {
+          "name": "Victorie: Dozy",
+          "before": "Învinge-l pe Dozy la nivelul 70.",
+          "after": "L-ai învins pe Dozy!"
+        },
+        "ru": {
+          "name": "Победа · Соня",
+          "before": "Победи Соню, динозаврика снов на уровне 70.",
+          "after": "Твоя победа над боссом «Соня»!"
+        },
+        "hu": {
+          "name": "Álomvölgy bajnoka",
+          "before": "Győzd le Szundit a 70. pályán.",
+          "after": "Legyőzted Szundit!"
+        },
+        "it": {
+          "name": "Nanna KO",
+          "before": "Nel livello 70, sconfiggi Nanna, il dinosauro dei sogni.",
+          "after": "Hai sconfitto Nanna!"
+        },
+        "el": {
+          "name": "Νίκη · Ντόζι",
+          "before": "Κέρδισε τον Ντόζι, τον ονειρόσαυρο, στο επίπεδο 70.",
+          "after": "Κέρδισες τον Ντόζι!"
+        },
+        "hr": {
+          "name": "Pobjeda · Drijemko",
+          "before": "Pobijedi Drijemka, dinosaura iz snova na 70. razini.",
+          "after": "Pobjeda na 70. razini!"
+        },
+        "pl": {
+          "name": "Śpioch pokonany",
+          "before": "Pokonaj Śpiocha, dinozaura ze snów na poziomie 70.",
+          "after": "Śpioch pokonany!"
+        },
+        "tr": {
+          "name": "Uykucu yenildi",
+          "before": "70. seviyede Rüya Dinozoru Uykucu’yu yen.",
+          "after": "Uykucu’yu yendin!"
+        },
         "en-GB": {
           "name": "Dozy defeated",
           "before": "Defeat Dozy the Dreamsaurus in level 70.",
@@ -1131,6 +3166,51 @@
           "name": "Soninho: vitória",
           "before": "Vença Soninho, o Dinossauro dos Sonhos no nível 70.",
           "after": "Você venceu Soninho, o Dinossauro dos Sonhos!"
+        },
+        "ca": {
+          "name": "Victòria · Somi",
+          "before": "Venç en Somi, el Dinosaure dels Somnis al nivell 70.",
+          "after": "Has vençut en Somi, el Dinosaure dels Somnis!"
+        },
+        "cs": {
+          "name": "Výhra · Dřímal",
+          "before": "Poraz Dřímala, dinosaura ze snů v úrovni 70.",
+          "after": "Vítězství! Dřímal je poražen."
+        },
+        "sk": {
+          "name": "Výhra · Spachtoš",
+          "before": "Poraz Spachtoša, dinosaura zo sna v úrovni 70.",
+          "after": "Zvládnuté! Úroveň 70 je za tebou."
+        },
+        "no": {
+          "name": "Dozy er slått",
+          "before": "Slå Dozy, drømmedinoen, på bane 70.",
+          "after": "Du slo Dozy, drømmedinoen!"
+        },
+        "sv": {
+          "name": "Tuss besegrad",
+          "before": "Besegra Tuss, drömsaurien på bana 70.",
+          "after": "Du har besegrat Tuss, drömsaurien!"
+        },
+        "da": {
+          "name": "Dozy besejret",
+          "before": "Besejr Dozy, drømmedinoen på bane 70.",
+          "after": "Du har besejret Dozy, drømmedinoen!"
+        },
+        "sl-SI": {
+          "name": "Zaspanko je premagan",
+          "before": "Na 7. stopnji premagaj Zaspanka, sanjskega dinozavra.",
+          "after": "Zmaga na 7. stopnji! Zaspanko je premagan."
+        },
+        "fi": {
+          "name": "Voitit Uneliaan",
+          "before": "Päihitä tason 70 loppuvastus: Unelias unidino.",
+          "after": "Päihitit Uneliaan!"
+        },
+        "or-IN": {
+          "name": "ଡୋଜି ହାରିଗଲା",
+          "before": "ପର୍ଯ୍ୟାୟ ୭୦ରେ ସ୍ୱପ୍ନ ଡାଇନୋସର୍ ଡୋଜିଙ୍କୁ ହରାଅ।",
+          "after": "ତୁମେ ସ୍ୱପ୍ନ ଡାଇନୋସର୍ ଡୋଜିଙ୍କୁ ହରାଇଲ!"
         }
       }
     },
@@ -1145,6 +3225,121 @@
       "bossAsset": "boss-time-machine",
       "image": "GameCenterAchievementImages/boss-8.png",
       "localizations": {
+        "ms": {
+          "name": "Profesor Bandul ditewaskan",
+          "before": "Tewaskan Profesor Bandul pada Tahap 80.",
+          "after": "Kamu berjaya menewaskan Profesor Bandul!"
+        },
+        "vi": {
+          "name": "Đã thắng Giáo sư Con Lắc",
+          "before": "Thắng Giáo sư Con Lắc ở màn 80.",
+          "after": "Bạn đã thắng Giáo sư Con Lắc!"
+        },
+        "id": {
+          "name": "Profesor Bandul dikalahkan",
+          "before": "Kalahkan Profesor Bandul di level 80.",
+          "after": "Kamu berhasil mengalahkan Profesor Bandul!"
+        },
+        "th": {
+          "name": "ชนะศาสตราจารย์ลูกตุ้ม",
+          "before": "เอาชนะศาสตราจารย์ลูกตุ้มในด่าน 80",
+          "after": "คุณเอาชนะศาสตราจารย์ลูกตุ้มแล้ว!"
+        },
+        "ko": {
+          "name": "흔들이 박사 도전 성공",
+          "before": "80단계에서 흔들이 박사의 도전을 이겨요.",
+          "after": "흔들이 박사의 도전에서 이겼어요!"
+        },
+        "te-IN": {
+          "name": "ప్రొఫెసర్ పెండ్యులంపై విజయం",
+          "before": "80వ స్థాయిలో ప్రొఫెసర్ పెండ్యులంను ఓడించు.",
+          "after": "నువ్వు ప్రొఫెసర్ పెండ్యులంను ఓడించావు!"
+        },
+        "ta-IN": {
+          "name": "பெண்டுலம் சவாலில் வெற்றி",
+          "before": "நிலை 80ல் பேராசிரியர் பெண்டுலத்தை வெல்.",
+          "after": "நீ பேராசிரியர் பெண்டுலத்தை வென்றுவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "ਪ੍ਰੋਫ਼ੈਸਰ ਪੈਂਡੂਲਮ ’ਤੇ ਜਿੱਤ",
+          "before": "ਪੱਧਰ 80 ਵਿੱਚ ਪ੍ਰੋਫ਼ੈਸਰ ਪੈਂਡੂਲਮ ਨੂੰ ਹਰਾਓ।",
+          "after": "ਤੂੰ ਪ੍ਰੋਫ਼ੈਸਰ ਪੈਂਡੂਲਮ ਨੂੰ ਹਰਾ ਦਿੱਤਾ!"
+        },
+        "mr-IN": {
+          "name": "प्राध्यापक लंबकावर विजय",
+          "before": "पातळी ८० मध्ये प्राध्यापक लंबकांना हरव.",
+          "after": "तू प्राध्यापक लंबकांना हरवलंस!"
+        },
+        "ml-IN": {
+          "name": "പ്രൊഫസർ പെൻഡുലം തോറ്റു",
+          "before": "ലെവൽ 80-ൽ പ്രൊഫസർ പെൻഡുലത്തെ തോൽപ്പിക്കൂ.",
+          "after": "നീ പ്രൊഫസർ പെൻഡുലത്തെ തോൽപ്പിച്ചു!"
+        },
+        "gu-IN": {
+          "name": "પ્રોફેસર લોલક સામે જીત",
+          "before": "સ્તર ૮૦માં પ્રોફેસર લોલકને હરાવો.",
+          "after": "તમે પ્રોફેસર લોલકને હરાવ્યા!"
+        },
+        "kn-IN": {
+          "name": "ಪ್ರೊಫೆಸರ್ ಪೆಂಡುಲಮ್ ವಿರುದ್ಧ ಗೆಲುವು",
+          "before": "೮೦ನೇ ಹಂತದಲ್ಲಿ ಪ್ರೊಫೆಸರ್ ಪೆಂಡುಲಮ್ ವಿರುದ್ಧ ಗೆಲ್ಲು.",
+          "after": "ನೀನು ಪ್ರೊಫೆಸರ್ ಪೆಂಡುಲಮ್ ವಿರುದ್ಧ ಗೆದ್ದೆ!"
+        },
+        "bn-BD": {
+          "name": "অধ্যাপক পেন্ডুলামকে হারালে",
+          "before": "৮০ নম্বর লেভেলে অধ্যাপক পেন্ডুলামকে হারাও।",
+          "after": "তুমি অধ্যাপক পেন্ডুলামকে হারিয়েছ!"
+        },
+        "uk": {
+          "name": "Перемога · Професор Маятник",
+          "before": "Переможи професора Маятника на 80-му рівні.",
+          "after": "Перемога! Рівень 80 пройдено."
+        },
+        "hi": {
+          "name": "प्रोफ़ेसर पेंडुलम को हराया",
+          "before": "स्तर 80 में प्रोफ़ेसर पेंडुलम को हराओ।",
+          "after": "तुमने प्रोफ़ेसर पेंडुलम को हरा दिया!"
+        },
+        "ro": {
+          "name": "Victorie: Profesorul Pendul",
+          "before": "Învinge-l pe profesorul Pendul la nivelul 80.",
+          "after": "L-ai învins pe profesorul Pendul!"
+        },
+        "ru": {
+          "name": "Победа · Профессор Маятник",
+          "before": "Победи профессора Маятника на уровне 80.",
+          "after": "Твоя победа над боссом «Профессор Маятник»!"
+        },
+        "hu": {
+          "name": "Az időgép bajnoka",
+          "before": "Győzd le Inga professzort a 80. pályán.",
+          "after": "Legyőzted Inga professzort!"
+        },
+        "it": {
+          "name": "Il professor Pendolo KO",
+          "before": "Sconfiggi il professor Pendolo al livello 80.",
+          "after": "Hai sconfitto il professor Pendolo!"
+        },
+        "el": {
+          "name": "Νίκη · Καθηγητής Εκκρεμές",
+          "before": "Κέρδισε τον Καθηγητή Εκκρεμές στο επίπεδο 80.",
+          "after": "Κέρδισες τον Καθηγητή Εκκρεμές!"
+        },
+        "hr": {
+          "name": "Pobjeda · Profesor Njihalo",
+          "before": "Pobijedi profesora Njihala na 80. razini.",
+          "after": "Pobjeda na 80. razini!"
+        },
+        "pl": {
+          "name": "Profesor Wahadło pokonany",
+          "before": "Pokonaj profesora Wahadłę na poziomie 80.",
+          "after": "Profesor Wahadło pokonany!"
+        },
+        "tr": {
+          "name": "Profesör Sarkaç yenildi",
+          "before": "80. seviyede Profesör Sarkaç’ı yen.",
+          "after": "Profesör Sarkaç’ı yendin!"
+        },
         "en-GB": {
           "name": "Professor Pendulum defeated",
           "before": "Defeat Professor Pendulum in level 80.",
@@ -1219,6 +3414,51 @@
           "name": "Professor Pêndulo: vitória",
           "before": "Vença o Professor Pêndulo no nível 80.",
           "after": "Você venceu o Professor Pêndulo!"
+        },
+        "ca": {
+          "name": "Victòria · El professor Pèndol",
+          "before": "Venç el professor Pèndol al nivell 80.",
+          "after": "Has vençut el professor Pèndol!"
+        },
+        "cs": {
+          "name": "Výhra · Profesor Kyvadlo",
+          "before": "Poraz profesora Kyvadla v úrovni 80.",
+          "after": "Vítězství! Profesor Kyvadlo je poražen."
+        },
+        "sk": {
+          "name": "Výhra · Profesor Kyvadlo",
+          "before": "Poraz profesora Kyvadla v úrovni 80.",
+          "after": "Zvládnuté! Úroveň 80 je za tebou."
+        },
+        "no": {
+          "name": "Professor Pendel er slått",
+          "before": "Slå professor Pendel på bane 80.",
+          "after": "Du slo professor Pendel!"
+        },
+        "sv": {
+          "name": "Professor Pendel besegrad",
+          "before": "Besegra professor Pendel på bana 80.",
+          "after": "Du har besegrat professor Pendel!"
+        },
+        "da": {
+          "name": "Professor Pendul besejret",
+          "before": "Besejr professor Pendul på bane 80.",
+          "after": "Du har besejret professor Pendul!"
+        },
+        "sl-SI": {
+          "name": "Profesor Nihalo je premagan",
+          "before": "Na 8. stopnji premagaj profesorja Nihala.",
+          "after": "Zmaga na 8. stopnji! Profesor Nihalo je premagan."
+        },
+        "fi": {
+          "name": "Voitit professori Heilurin",
+          "before": "Päihitä tason 80 loppuvastus: professori Heiluri.",
+          "after": "Päihitit professori Heilurin!"
+        },
+        "or-IN": {
+          "name": "ପ୍ରଫେସର୍ ପେଣ୍ଡୁଲମ୍ ହାରିଗଲା",
+          "before": "ପର୍ଯ୍ୟାୟ ୮୦ରେ ପ୍ରଫେସର୍ ପେଣ୍ଡୁଲମ୍ଙ୍କୁ ହରାଅ।",
+          "after": "ତୁମେ ପ୍ରଫେସର୍ ପେଣ୍ଡୁଲମ୍ଙ୍କୁ ହରାଇଲ!"
         }
       }
     },
@@ -1233,6 +3473,121 @@
       "bossAsset": "boss-pirates",
       "image": "GameCenterAchievementImages/boss-9.png",
       "localizations": {
+        "ms": {
+          "name": "Kapten Jam Pasir ditewaskan",
+          "before": "Tewaskan Kapten Jam Pasir pada Tahap 90.",
+          "after": "Kamu berjaya menewaskan Kapten Jam Pasir!"
+        },
+        "vi": {
+          "name": "Đã thắng Thuyền trưởng Đồng Hồ Cát",
+          "before": "Thắng Thuyền trưởng Đồng Hồ Cát ở màn 90.",
+          "after": "Bạn đã thắng Thuyền trưởng Đồng Hồ Cát!"
+        },
+        "id": {
+          "name": "Kapten Jam Pasir dikalahkan",
+          "before": "Kalahkan Kapten Jam Pasir di level 90.",
+          "after": "Kamu berhasil mengalahkan Kapten Jam Pasir!"
+        },
+        "th": {
+          "name": "ชนะกัปตันนาฬิกาทราย",
+          "before": "เอาชนะกัปตันนาฬิกาทรายในด่าน 90",
+          "after": "คุณเอาชนะกัปตันนาฬิกาทรายแล้ว!"
+        },
+        "ko": {
+          "name": "모래시계 선장 도전 성공",
+          "before": "90단계에서 모래시계 선장의 도전을 이겨요.",
+          "after": "모래시계 선장의 도전에서 이겼어요!"
+        },
+        "te-IN": {
+          "name": "కెప్టెన్ అవర్‌గ్లాస్పై విజయం",
+          "before": "90వ స్థాయిలో కెప్టెన్ అవర్‌గ్లాస్ను ఓడించు.",
+          "after": "నువ్వు కెప్టెన్ అవర్‌గ్లాస్ను ఓడించావు!"
+        },
+        "ta-IN": {
+          "name": "மணற்கடிகாரம் சவாலில் வெற்றி",
+          "before": "நிலை 90ல் கேப்டன் மணற்கடிகாரத்தை வெல்.",
+          "after": "நீ கேப்டன் மணற்கடிகாரத்தை வென்றுவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "ਕਪਤਾਨ ਰੇਤਘੜੀ ’ਤੇ ਜਿੱਤ",
+          "before": "ਪੱਧਰ 90 ਵਿੱਚ ਕਪਤਾਨ ਰੇਤਘੜੀ ਨੂੰ ਹਰਾਓ।",
+          "after": "ਤੂੰ ਕਪਤਾਨ ਰੇਤਘੜੀ ਨੂੰ ਹਰਾ ਦਿੱਤਾ!"
+        },
+        "mr-IN": {
+          "name": "कॅप्टन वाळूघड्याळावर विजय",
+          "before": "पातळी ९० मध्ये कॅप्टन वाळूघड्याळाला हरव.",
+          "after": "तू कॅप्टन वाळूघड्याळाला हरवलंस!"
+        },
+        "ml-IN": {
+          "name": "ക്യാപ്റ്റൻ മണൽഘടികാരം തോറ്റു",
+          "before": "ലെവൽ 90-ൽ ക്യാപ്റ്റൻ മണൽഘടികാരത്തെ തോൽപ്പിക്കൂ.",
+          "after": "നീ ക്യാപ്റ്റൻ മണൽഘടികാരത്തെ തോൽപ്പിച്ചു!"
+        },
+        "gu-IN": {
+          "name": "કૅપ્ટન રેતઘડી સામે જીત",
+          "before": "સ્તર ૯૦માં કૅપ્ટન રેતઘડીને હરાવો.",
+          "after": "તમે કૅપ્ટન રેતઘડીને હરાવ્યા!"
+        },
+        "kn-IN": {
+          "name": "ಕ್ಯಾಪ್ಟನ್ ಮರಳುಗಡಿಯಾರ ವಿರುದ್ಧ ಗೆಲುವು",
+          "before": "೯೦ನೇ ಹಂತದಲ್ಲಿ ಕ್ಯಾಪ್ಟನ್ ಮರಳುಗಡಿಯಾರ ವಿರುದ್ಧ ಗೆಲ್ಲು.",
+          "after": "ನೀನು ಕ್ಯಾಪ್ಟನ್ ಮರಳುಗಡಿಯಾರ ವಿರುದ್ಧ ಗೆದ್ದೆ!"
+        },
+        "bn-BD": {
+          "name": "ক্যাপ্টেন আওয়ারগ্লাসকে হারালে",
+          "before": "৯০ নম্বর লেভেলে ক্যাপ্টেন আওয়ারগ্লাসকে হারাও।",
+          "after": "তুমি ক্যাপ্টেন আওয়ারগ্লাসকে হারিয়েছ!"
+        },
+        "uk": {
+          "name": "Перемога · Капітан Пісочний Годинник",
+          "before": "Переможи капітана Пісочного Годинника на 90-му рівні.",
+          "after": "Перемога! Рівень 90 пройдено."
+        },
+        "hi": {
+          "name": "कैप्टन आवरग्लास को हराया",
+          "before": "स्तर 90 में कैप्टन आवरग्लास को हराओ।",
+          "after": "तुमने कैप्टन आवरग्लास को हरा दिया!"
+        },
+        "ro": {
+          "name": "Victorie: Căpitanul Clepsidră",
+          "before": "Învinge-l pe căpitanul Clepsidră la nivelul 90.",
+          "after": "L-ai învins pe căpitanul Clepsidră!"
+        },
+        "ru": {
+          "name": "Победа · Капитан Песочные Часы",
+          "before": "Победи капитана Песочные Часы на уровне 90.",
+          "after": "Твоя победа над боссом «Капитан Песочные Часы»!"
+        },
+        "hu": {
+          "name": "A kalózok bajnoka",
+          "before": "Győzd le Homokóra kapitányt a 90. pályán.",
+          "after": "Legyőzted Homokóra kapitányt!"
+        },
+        "it": {
+          "name": "Capitan Clessidra KO",
+          "before": "Sconfiggi Capitan Clessidra al livello 90.",
+          "after": "Hai sconfitto Capitan Clessidra!"
+        },
+        "el": {
+          "name": "Νίκη · Καπετάν Κλεψύδρα",
+          "before": "Κέρδισε τον Καπετάν Κλεψύδρα στο επίπεδο 90.",
+          "after": "Κέρδισες τον Καπετάν Κλεψύδρα!"
+        },
+        "hr": {
+          "name": "Pobjeda · Kapetan Pješčani Sat",
+          "before": "Pobijedi kapetana Pješčanog Sata na 90. razini.",
+          "after": "Pobjeda na 90. razini!"
+        },
+        "pl": {
+          "name": "Kapitan Klepsydra pokonany",
+          "before": "Pokonaj kapitana Klepsydrę na poziomie 90.",
+          "after": "Kapitan Klepsydra pokonany!"
+        },
+        "tr": {
+          "name": "Kaptan Kum Saati yenildi",
+          "before": "90. seviyede Kaptan Kum Saati’ni yen.",
+          "after": "Kaptan Kum Saati’ni yendin!"
+        },
         "en-GB": {
           "name": "Captain Hourglass defeated",
           "before": "Defeat Captain Hourglass in level 90.",
@@ -1307,6 +3662,51 @@
           "name": "Capitão Ampulheta: vitória",
           "before": "Vença o Capitão Ampulheta no nível 90.",
           "after": "Você venceu o Capitão Ampulheta!"
+        },
+        "ca": {
+          "name": "Victòria · El capità Rellotge de Sorra",
+          "before": "Venç el capità Rellotge de Sorra al nivell 90.",
+          "after": "Has vençut el capità Rellotge de Sorra!"
+        },
+        "cs": {
+          "name": "Výhra · Kapitán Přesýpací hodiny",
+          "before": "Poraz kapitána Přesýpací hodiny v úrovni 90.",
+          "after": "Vítězství! Kapitán Přesýpací hodiny je poražen."
+        },
+        "sk": {
+          "name": "Výhra · Kapitán Presýpacie hodiny",
+          "before": "Poraz kapitána Presýpacie hodiny v úrovni 90.",
+          "after": "Zvládnuté! Úroveň 90 je za tebou."
+        },
+        "no": {
+          "name": "Kaptein Timeglass er slått",
+          "before": "Slå kaptein Timeglass på bane 90.",
+          "after": "Du slo kaptein Timeglass!"
+        },
+        "sv": {
+          "name": "Kapten Timglas besegrad",
+          "before": "Besegra kapten Timglas på bana 90.",
+          "after": "Du har besegrat kapten Timglas!"
+        },
+        "da": {
+          "name": "Kaptajn Timeglas besejret",
+          "before": "Besejr kaptajn Timeglas på bane 90.",
+          "after": "Du har besejret kaptajn Timeglas!"
+        },
+        "sl-SI": {
+          "name": "Kapitan Peščena ura je premagan",
+          "before": "Na 9. stopnji premagaj kapitana Peščeno uro.",
+          "after": "Zmaga na 9. stopnji! Kapitan Peščena ura je premagan."
+        },
+        "fi": {
+          "name": "Voitit kapteeni Tiimalasin",
+          "before": "Päihitä tason 90 loppuvastus: kapteeni Tiimalasi.",
+          "after": "Päihitit kapteeni Tiimalasin!"
+        },
+        "or-IN": {
+          "name": "କ୍ୟାପ୍ଟେନ୍ ବାଲିଘଡ଼ି ହାରିଗଲା",
+          "before": "ପର୍ଯ୍ୟାୟ ୯୦ରେ କ୍ୟାପ୍ଟେନ୍ ବାଲିଘଡ଼ିଙ୍କୁ ହରାଅ।",
+          "after": "ତୁମେ କ୍ୟାପ୍ଟେନ୍ ବାଲିଘଡ଼ିଙ୍କୁ ହରାଇଲ!"
         }
       }
     },
@@ -1321,6 +3721,121 @@
       "bossAsset": "boss-castle",
       "image": "GameCenterAchievementImages/boss-10.png",
       "localizations": {
+        "ms": {
+          "name": "Raja Chronos ditewaskan",
+          "before": "Tewaskan Raja Chronos pada Tahap 100.",
+          "after": "Kamu berjaya menewaskan Raja Chronos!"
+        },
+        "vi": {
+          "name": "Đã thắng Vua Chronos",
+          "before": "Thắng Vua Chronos ở màn 100.",
+          "after": "Bạn đã thắng Vua Chronos!"
+        },
+        "id": {
+          "name": "Raja Kronos dikalahkan",
+          "before": "Kalahkan Raja Kronos di level 100.",
+          "after": "Kamu berhasil mengalahkan Raja Kronos!"
+        },
+        "th": {
+          "name": "ชนะราชาโครนอส",
+          "before": "เอาชนะราชาโครนอสในด่าน 100",
+          "after": "คุณเอาชนะราชาโครนอสแล้ว!"
+        },
+        "ko": {
+          "name": "크로노스 왕 도전 성공",
+          "before": "100단계에서 크로노스 왕의 도전을 이겨요.",
+          "after": "크로노스 왕의 도전에서 이겼어요!"
+        },
+        "te-IN": {
+          "name": "రాజు క్రోనోస్పై విజయం",
+          "before": "100వ స్థాయిలో రాజు క్రోనోస్ను ఓడించు.",
+          "after": "నువ్వు రాజు క్రోనోస్ను ఓడించావు!"
+        },
+        "ta-IN": {
+          "name": "க்ரோனோஸ் சவாலில் வெற்றி",
+          "before": "நிலை 100ல் மன்னர் க்ரோனோஸை வெல்.",
+          "after": "நீ மன்னர் க்ரோனோஸை வென்றுவிட்டாய்!"
+        },
+        "pa-IN": {
+          "name": "ਰਾਜਾ ਕ੍ਰੋਨੋਸ ’ਤੇ ਜਿੱਤ",
+          "before": "ਪੱਧਰ 100 ਵਿੱਚ ਰਾਜਾ ਕ੍ਰੋਨੋਸ ਨੂੰ ਹਰਾਓ।",
+          "after": "ਤੂੰ ਰਾਜਾ ਕ੍ਰੋਨੋਸ ਨੂੰ ਹਰਾ ਦਿੱਤਾ!"
+        },
+        "mr-IN": {
+          "name": "राजा क्रोनोसवर विजय",
+          "before": "पातळी १०० मध्ये राजा क्रोनोसला हरव.",
+          "after": "तू राजा क्रोनोसला हरवलंस!"
+        },
+        "ml-IN": {
+          "name": "ക്രോണോസ് രാജാവ് തോറ്റു",
+          "before": "ലെവൽ 100-ൽ ക്രോണോസ് രാജാവിനെ തോൽപ്പിക്കൂ.",
+          "after": "നീ ക്രോണോസ് രാജാവിനെ തോൽപ്പിച്ചു!"
+        },
+        "gu-IN": {
+          "name": "રાજા ક્રોનોસ સામે જીત",
+          "before": "સ્તર ૧૦૦માં રાજા ક્રોનોસને હરાવો.",
+          "after": "તમે રાજા ક્રોનોસને હરાવ્યા!"
+        },
+        "kn-IN": {
+          "name": "ರಾಜ ಕ್ರೋನೋಸ್ ವಿರುದ್ಧ ಗೆಲುವು",
+          "before": "೧೦೦ನೇ ಹಂತದಲ್ಲಿ ರಾಜ ಕ್ರೋನೋಸ್ ವಿರುದ್ಧ ಗೆಲ್ಲು.",
+          "after": "ನೀನು ರಾಜ ಕ್ರೋನೋಸ್ ವಿರುದ್ಧ ಗೆದ್ದೆ!"
+        },
+        "bn-BD": {
+          "name": "রাজা ক্রোনোসকে হারালে",
+          "before": "১০০ নম্বর লেভেলে রাজা ক্রোনোসকে হারাও।",
+          "after": "তুমি রাজা ক্রোনোসকে হারিয়েছ!"
+        },
+        "uk": {
+          "name": "Перемога · Король Хронос",
+          "before": "Переможи короля Хроноса на 100-му рівні.",
+          "after": "Перемога! Рівень 100 пройдено."
+        },
+        "hi": {
+          "name": "राजा क्रोनोस को हराया",
+          "before": "स्तर 100 में राजा क्रोनोस को हराओ।",
+          "after": "तुमने राजा क्रोनोस को हरा दिया!"
+        },
+        "ro": {
+          "name": "Victorie: Regele Cronos",
+          "before": "Învinge-l pe regele Cronos la nivelul 100.",
+          "after": "L-ai învins pe regele Cronos!"
+        },
+        "ru": {
+          "name": "Победа · Король Хронос",
+          "before": "Победи короля Хроноса на уровне 100.",
+          "after": "Твоя победа над боссом «Король Хронос»!"
+        },
+        "hu": {
+          "name": "Az Idővár bajnoka",
+          "before": "Győzd le Kronosz királyt a 100. pályán.",
+          "after": "Legyőzted Kronosz királyt!"
+        },
+        "it": {
+          "name": "Re Cronos KO",
+          "before": "Sconfiggi Re Cronos al livello 100.",
+          "after": "Hai sconfitto Re Cronos!"
+        },
+        "el": {
+          "name": "Νίκη · Βασιλιάς Χρόνος",
+          "before": "Κέρδισε τον Βασιλιά Χρόνο στο επίπεδο 100.",
+          "after": "Κέρδισες τον Βασιλιά Χρόνο!"
+        },
+        "hr": {
+          "name": "Pobjeda · Kralj Kronos",
+          "before": "Pobijedi kralja Kronosa na 100. razini.",
+          "after": "Pobjeda na 100. razini!"
+        },
+        "pl": {
+          "name": "Król Chronos pokonany",
+          "before": "Pokonaj króla Chronosa na poziomie 100.",
+          "after": "Król Chronos pokonany!"
+        },
+        "tr": {
+          "name": "Kral Kronos yenildi",
+          "before": "100. seviyede Kral Kronos’u yen.",
+          "after": "Kral Kronos’u yendin!"
+        },
         "en-GB": {
           "name": "King Chronos defeated",
           "before": "Defeat King Chronos in level 100.",
@@ -1395,6 +3910,51 @@
           "name": "Rei Cronos: vitória",
           "before": "Vença o Rei Cronos no nível 100.",
           "after": "Você venceu o Rei Cronos!"
+        },
+        "ca": {
+          "name": "Victòria · El rei Cronos",
+          "before": "Venç el rei Cronos al nivell 100.",
+          "after": "Has vençut el rei Cronos!"
+        },
+        "cs": {
+          "name": "Výhra · Král Chronos",
+          "before": "Poraz krále Chronose v úrovni 100.",
+          "after": "Vítězství! Král Chronos je poražen."
+        },
+        "sk": {
+          "name": "Výhra · Kráľ Chronos",
+          "before": "Poraz kráľa Chronosa v úrovni 100.",
+          "after": "Zvládnuté! Úroveň 100 je za tebou."
+        },
+        "no": {
+          "name": "Kong Chronos er slått",
+          "before": "Slå kong Chronos på bane 100.",
+          "after": "Du slo kong Chronos!"
+        },
+        "sv": {
+          "name": "Kung Chronos besegrad",
+          "before": "Besegra kung Chronos på bana 100.",
+          "after": "Du har besegrat kung Chronos!"
+        },
+        "da": {
+          "name": "Kong Chronos besejret",
+          "before": "Besejr kong Chronos på bane 100.",
+          "after": "Du har besejret kong Chronos!"
+        },
+        "sl-SI": {
+          "name": "Kralj Kronos je premagan",
+          "before": "Na 10. stopnji premagaj kralja Kronosa.",
+          "after": "Zmaga na 10. stopnji! Kralj Kronos je premagan."
+        },
+        "fi": {
+          "name": "Voitit kuningas Kronoksen",
+          "before": "Päihitä tason 100 loppuvastus: kuningas Kronos.",
+          "after": "Päihitit kuningas Kronoksen!"
+        },
+        "or-IN": {
+          "name": "ରାଜା କ୍ରୋନୋସ୍ ହାରିଗଲା",
+          "before": "ପର୍ଯ୍ୟାୟ ୧୦୦ରେ ରାଜା କ୍ରୋନୋସ୍ଙ୍କୁ ହରାଅ।",
+          "after": "ତୁମେ ରାଜା କ୍ରୋନୋସ୍ଙ୍କୁ ହରାଇଲ!"
         }
       }
     }

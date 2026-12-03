@@ -23,6 +23,10 @@ final class DinoAnswerFeedback {
         audio.playSelect()
     }
 
+    #if DEBUG && targetEnvironment(simulator)
+    static var previewSuccessSound: Data { DinoAnswerAudio.correctTone }
+    #endif
+
     func playLevelComplete() {
         audio.playLevelComplete()
     }
@@ -136,7 +140,7 @@ private final class DinoAnswerAudio: @unchecked Sendable {
     private var impactGeneration = 0
     private var journeyGeneration = 0
     private var lastSelect = Date.distantPast
-    private lazy var correctTone = Self.tone(frequencies: [659.25, 880])
+    static let correctTone = tone(frequencies: [659.25, 880])
     private lazy var incorrectTone = Self.tone(frequencies: [330, 261.63])
 
     func setEnabled(_ enabled: Bool) {
@@ -269,7 +273,7 @@ private final class DinoAnswerAudio: @unchecked Sendable {
         let session = AVAudioSession.sharedInstance()
         try? session.setCategory(.ambient, mode: .default, options: [.mixWithOthers])
         try? session.setActive(true)
-        if correctPlayer == nil { correctPlayer = try? makePlayer(data: correctTone, volume: 0.45) }
+        if correctPlayer == nil { correctPlayer = try? makePlayer(data: Self.correctTone, volume: 0.45) }
         if incorrectPlayer == nil { incorrectPlayer = try? makePlayer(data: incorrectTone, volume: 0.45) }
         if selectPlayer == nil { selectPlayer = try? makePlayer(resource: "select-menu", volume: 0.85) }
         if levelCompletePlayer == nil { levelCompletePlayer = try? makePlayer(resource: "end-of-level", volume: 0.85) }

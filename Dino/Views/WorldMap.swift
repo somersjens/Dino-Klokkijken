@@ -501,7 +501,7 @@ struct WorldMap: View {
                                 }
                                     .allowsHitTesting(false)
                                     .accessibilityElement(children: .ignore)
-                                    .accessibilityLabel(Text(verbatim: "Dino"))
+                                    .accessibilityLabel(Text("dino.character"))
                                     .accessibilityIdentifier("map.dino.\(id)")
                                     .accessibilityHidden(standingLevel != id || !showsMapDino)
                                     .offset(x: point.x - g.size.width / 2,
@@ -618,7 +618,7 @@ private struct MapWorldJumpDino: View {
             .transaction { $0.animation = nil }
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(Text(verbatim: "Dino"))
+        .accessibilityLabel(Text("dino.character"))
         .accessibilityIdentifier("map.worldJump")
     }
 
@@ -1625,7 +1625,7 @@ private struct WorldChapter: View, Equatable {
                                 }
                                     .offset(y: -dinoSize / 2 + 12).allowsHitTesting(false)
                                     .accessibilityElement(children: .ignore)
-                                    .accessibilityLabel(Text(verbatim: "Dino"))
+                                    .accessibilityLabel(Text("dino.character"))
                                     .accessibilityIdentifier("map.dino.\(id)")
                                     .accessibilityHidden(standingLevel != id || !showsDino)
                             }

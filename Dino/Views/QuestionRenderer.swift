@@ -331,6 +331,7 @@ struct QuestionRenderer: View {
                                               compactOutset: 5))
                 .shadow(color: DinoStyle.ink.opacity(0.06), radius: 7, y: 4)
         }.buttonStyle(DinoAnswerButtonStyle(playsSelectSound: false)).disabled(!session.responseIsEnabled(response)).accessibilityIdentifier("question.option.\(index)")
+            .appPreviewAnswerTarget(index)
     }
 }
 
@@ -698,6 +699,7 @@ struct ClockMatchingBoard: View {
     @Environment(\.dinoClockReadingAssistance) private var readingAssistance
     @Environment(\.dinoHighContrast) private var highContrast
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.locale) private var locale
     let times: [ClockTime]
     let options: [ClockTime]
     @Binding var selections: [Int: ClockTime]
@@ -890,7 +892,7 @@ struct ClockMatchingBoard: View {
     }
     private func tapCue(_ number: Int) -> some View {
         HStack(spacing: 3) {
-            Text(verbatim: "\(number)")
+            Text(verbatim: DinoTimeWords.number(number, locale: locale, minimumDigits: 1))
             Image(systemName: "hand.tap.fill")
         }.font(.system(size: 15, weight: .heavy, design: .rounded)).foregroundStyle(DinoStyle.ink)
             .padding(6).background(DinoStyle.green, in: Capsule()).offset(x: 5, y: -8)

@@ -173,6 +173,61 @@ struct DinoTimeZoneJourney: Equatable, Sendable {
         .init(id: "canberra", dutchName: "Canberra", englishName: "Canberra", countryCode: "AUS", timeZoneID: "Australia/Sydney", latitude: -35.28, longitude: 149.13)
     ]
 
+    static let catalanCities: [DinoCapital] = [
+        .init(id: "barcelona", dutchName: "Barcelona", englishName: "Barcelona", countryCode: "ESP",
+              timeZoneID: "Europe/Madrid", latitude: 41.39, longitude: 2.17)
+    ]
+
+    static let czechCapitals: [DinoCapital] = [
+        .init(id: "prague", dutchName: "Praag", englishName: "Prague", countryCode: "CZE",
+              timeZoneID: "Europe/Prague", latitude: 50.08, longitude: 14.44)
+    ]
+
+    static let slovakCapitals: [DinoCapital] = [
+        .init(id: "bratislava", dutchName: "Bratislava", englishName: "Bratislava", countryCode: "SVK",
+              timeZoneID: "Europe/Bratislava", latitude: 48.15, longitude: 17.11)
+    ]
+
+    static let danishCapitals: [DinoCapital] = [
+        .init(id: "copenhagen", dutchName: "Kopenhagen", englishName: "Copenhagen", countryCode: "DNK",
+              timeZoneID: "Europe/Copenhagen", latitude: 55.68, longitude: 12.57)
+    ]
+
+    static let slovenianCapitals: [DinoCapital] = [
+        .init(id: "ljubljana", dutchName: "Ljubljana", englishName: "Ljubljana", countryCode: "SVN",
+              timeZoneID: "Europe/Ljubljana", latitude: 46.05, longitude: 14.51)
+    ]
+
+    static let hungarianCapitals: [DinoCapital] = [
+        .init(id: "budapest", dutchName: "Boedapest", englishName: "Budapest", countryCode: "HUN",
+              timeZoneID: "Europe/Budapest", latitude: 47.50, longitude: 19.04)
+    ]
+
+    static let romanianCapitals: [DinoCapital] = [
+        .init(id: "bucharest", dutchName: "Boekarest", englishName: "Bucharest", countryCode: "ROU",
+              timeZoneID: "Europe/Bucharest", latitude: 44.43, longitude: 26.10)
+    ]
+
+    static let ukrainianCapitals: [DinoCapital] = [
+        .init(id: "kyiv", dutchName: "Kyiv", englishName: "Kyiv", countryCode: "UKR",
+              timeZoneID: "Europe/Kyiv", latitude: 50.45, longitude: 30.52)
+    ]
+
+    static let norwegianCapitals: [DinoCapital] = [
+        .init(id: "oslo", dutchName: "Oslo", englishName: "Oslo", countryCode: "NOR",
+              timeZoneID: "Europe/Oslo", latitude: 59.91, longitude: 10.75)
+    ]
+
+    static let swedishCapitals: [DinoCapital] = [
+        .init(id: "stockholm", dutchName: "Stockholm", englishName: "Stockholm", countryCode: "SWE",
+              timeZoneID: "Europe/Stockholm", latitude: 59.33, longitude: 18.07)
+    ]
+
+    static let croatianCapitals: [DinoCapital] = [
+        .init(id: "zagreb", dutchName: "Zagreb", englishName: "Zagreb", countryCode: "HRV",
+              timeZoneID: "Europe/Zagreb", latitude: 45.81, longitude: 15.98)
+    ]
+
     // Provincial capitals offer nearby examples and Newfoundland's half-hour offset from Ottawa.
     static let canadianCapitals: [DinoCapital] = [
         .init(id: "halifax", dutchName: "Halifax", englishName: "Halifax", countryCode: "CAN", timeZoneID: "America/Halifax", latitude: 44.65, longitude: -63.58),
@@ -195,6 +250,16 @@ struct DinoTimeZoneJourney: Equatable, Sendable {
         .init(id: "rioBranco", dutchName: "Rio Branco", englishName: "Rio Branco", countryCode: "BRA", timeZoneID: "America/Rio_Branco", latitude: -9.97, longitude: -67.81)
     ]
 
+    static let thiruvananthapuram = DinoCapital(id: "thiruvananthapuram", dutchName: "Thiruvananthapuram",
+        englishName: "Thiruvananthapuram", countryCode: "IND", timeZoneID: "Asia/Kolkata", latitude: 8.52, longitude: 76.94)
+
+    static let bhubaneswar = DinoCapital(id: "bhubaneswar", dutchName: "Bhubaneswar", englishName: "Bhubaneswar",
+        countryCode: "IND", timeZoneID: "Asia/Kolkata", latitude: 20.30, longitude: 85.82)
+    static let chennai = DinoCapital(id: "chennai", dutchName: "Chennai", englishName: "Chennai",
+        countryCode: "IND", timeZoneID: "Asia/Kolkata", latitude: 13.08, longitude: 80.27)
+    static let hyderabad = DinoCapital(id: "hyderabad", dutchName: "Hyderabad", englishName: "Hyderabad",
+        countryCode: "IND", timeZoneID: "Asia/Kolkata", latitude: 17.39, longitude: 78.49)
+
     // State and territory capitals demonstrate the half-hour zones and differences in daylight saving.
     static let australianCapitals: [DinoCapital] = [
         .init(id: "brisbane", dutchName: "Brisbane", englishName: "Brisbane", countryCode: "AUS", timeZoneID: "Australia/Brisbane", latitude: -27.47, longitude: 153.03),
@@ -211,6 +276,18 @@ struct DinoTimeZoneJourney: Equatable, Sendable {
         .init(id: "tehran", dutchName: "Teheran", englishName: "Tehran", countryCode: "IRN", timeZoneID: "Asia/Tehran", latitude: 35.69, longitude: 51.39),
         .init(id: "islamabad", dutchName: "Islamabad", englishName: "Islamabad", countryCode: "PAK", timeZoneID: "Asia/Karachi", latitude: 33.69, longitude: 73.06)
     ]
+
+    static let indonesianCities: [DinoCapital] = [
+        .init(id: "jakarta", dutchName: "Jakarta", englishName: "Jakarta", countryCode: "IDN",
+              timeZoneID: "Asia/Jakarta", latitude: -6.21, longitude: 106.85),
+        .init(id: "makassar", dutchName: "Makassar", englishName: "Makassar", countryCode: "IDN",
+              timeZoneID: "Asia/Makassar", latitude: -5.15, longitude: 119.43),
+        .init(id: "jayapura", dutchName: "Jayapura", englishName: "Jayapura", countryCode: "IDN",
+              timeZoneID: "Asia/Jayapura", latitude: -2.53, longitude: 140.72)
+    ]
+
+    static let kualaLumpur = DinoCapital(id: "kualaLumpur", dutchName: "Kuala Lumpur", englishName: "Kuala Lumpur",
+        countryCode: "MYS", timeZoneID: "Asia/Kuala_Lumpur", latitude: 3.14, longitude: 101.69)
 
     static let asiaPacificCapitals: [DinoCapital] = [
         .init(id: "manila", dutchName: "Manilla", englishName: "Manila", countryCode: "PHL", timeZoneID: "Asia/Manila", latitude: 14.60, longitude: 120.98),
