@@ -1,0 +1,41 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "comment" : "Short app name shown below the app icon on the Home Screen.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino lär sig klockan"
+          }
+        }
+      }
+    },
+    "CFBundleName" : {
+      "comment" : "Localized short bundle name.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino lär sig klockan"
+          }
+        }
+      }
+    },
+    "NSGKFriendListUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visa framsteg och stjärnor för vänner som har gett spelet åtkomst via Game Center."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

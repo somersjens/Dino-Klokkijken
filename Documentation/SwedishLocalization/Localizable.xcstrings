@@ -1,0 +1,6659 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    ", " : {
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ", "
+          }
+        }
+      }
+    },
+    "?" : {
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "?"
+          }
+        }
+      }
+    },
+    "%@, %@–%@" : {
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@–%3$@"
+          }
+        }
+      }
+    },
+    "dino.activity.breakfast" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frukost"
+          }
+        }
+      }
+    },
+    "dino.activity.fruit" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fruktstund"
+          }
+        }
+      }
+    },
+    "dino.activity.lunch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lunch"
+          }
+        }
+      }
+    },
+    "dino.activity.nest" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Till boet"
+          }
+        }
+      }
+    },
+    "dino.activity.play" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lekstund"
+          }
+        }
+      }
+    },
+    "dino.adventure" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DITT TIDSÄVENTYR"
+          }
+        }
+      }
+    },
+    "dino.afterHundred" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fler äventyr är på väg."
+          }
+        }
+      }
+    },
+    "dino.analog" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analog klocka"
+          }
+        }
+      }
+    },
+    "dino.analog.sameColors" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oj, nu syns inte tiden!"
+          }
+        }
+      }
+    },
+    "dino.analogNumerals" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siffror"
+          }
+        }
+      }
+    },
+    "dino.analogNumerals.normal" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vanliga"
+          }
+        }
+      }
+    },
+    "dino.analogNumerals.roman" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Romerska"
+          }
+        }
+      }
+    },
+    "dino.answer.changeTime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ändra tiden för att fortsätta"
+          }
+        }
+      }
+    },
+    "dino.answer.chooseTile" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tryck på minst ett kort för att fortsätta"
+          }
+        }
+      }
+    },
+    "dino.answer.connectClocks" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koppla ihop alla klockor först"
+          }
+        }
+      }
+    },
+    "dino.answer.selectClocks" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj alla klockor först"
+          }
+        }
+      }
+    },
+    "dino.appearance.bandana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bandana"
+          }
+        }
+      }
+    },
+    "dino.appearance.belly" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mage och tår"
+          }
+        }
+      }
+    },
+    "dino.appearance.body" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kropp"
+          }
+        }
+      }
+    },
+    "dino.appearance.castle.bandana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Krona och smycken"
+          }
+        }
+      }
+    },
+    "dino.appearance.castle.belly" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mage och hermelinpäls"
+          }
+        }
+      }
+    },
+    "dino.appearance.castle.body" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hud och fläckar"
+          }
+        }
+      }
+    },
+    "dino.appearance.castle.spikes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kunglig mantel"
+          }
+        }
+      }
+    },
+    "dino.appearance.cave.bandana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klockans ram"
+          }
+        }
+      }
+    },
+    "dino.appearance.cave.belly" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haka och mage"
+          }
+        }
+      }
+    },
+    "dino.appearance.cave.body" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hud och fläckar"
+          }
+        }
+      }
+    },
+    "dino.appearance.cave.spikes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kristaller"
+          }
+        }
+      }
+    },
+    "dino.appearance.choose" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj färger till din Dino"
+          }
+        }
+      }
+    },
+    "dino.appearance.city.bandana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klockans metall"
+          }
+        }
+      }
+    },
+    "dino.appearance.city.belly" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näbb, mage och tår"
+          }
+        }
+      }
+    },
+    "dino.appearance.city.body" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hud och fläckar"
+          }
+        }
+      }
+    },
+    "dino.appearance.city.spikes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vingarnas hinnor"
+          }
+        }
+      }
+    },
+    "dino.appearance.color.blue" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blå"
+          }
+        }
+      }
+    },
+    "dino.appearance.color.darkGreen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mörkgrön"
+          }
+        }
+      }
+    },
+    "dino.appearance.color.green" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grön"
+          }
+        }
+      }
+    },
+    "dino.appearance.color.orange" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orange"
+          }
+        }
+      }
+    },
+    "dino.appearance.color.pink" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rosa"
+          }
+        }
+      }
+    },
+    "dino.appearance.color.purple" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lila"
+          }
+        }
+      }
+    },
+    "dino.appearance.color.red" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Röd"
+          }
+        }
+      }
+    },
+    "dino.appearance.color.yellow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gul"
+          }
+        }
+      }
+    },
+    "dino.appearance.desert.bandana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Halsduk och läder"
+          }
+        }
+      }
+    },
+    "dino.appearance.desert.belly" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haka, mage och tår"
+          }
+        }
+      }
+    },
+    "dino.appearance.desert.body" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hud och fläckar"
+          }
+        }
+      }
+    },
+    "dino.appearance.desert.spikes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Horn och stentaggar"
+          }
+        }
+      }
+    },
+    "dino.appearance.open" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gör din dino och dina klockor personliga"
+          }
+        }
+      }
+    },
+    "dino.appearance.preview" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Förhandsvisning av din Dino"
+          }
+        }
+      }
+    },
+    "dino.appearance.machine.bandana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hatt, kläder och mässing"
+          }
+        }
+      }
+    },
+    "dino.appearance.machine.belly" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haka, mage och klor"
+          }
+        }
+      }
+    },
+    "dino.appearance.machine.body" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hud och fläckar"
+          }
+        }
+      }
+    },
+    "dino.appearance.machine.spikes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vingarnas hinnor"
+          }
+        }
+      }
+    },
+    "dino.appearance.reset" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Återställ färgerna"
+          }
+        }
+      }
+    },
+    "dino.appearance.spikes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taggar"
+          }
+        }
+      }
+    },
+    "dino.appearance.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Min Dino"
+          }
+        }
+      }
+    },
+    "dino.appearance.pirates.bandana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hatt, väst och segel"
+          }
+        }
+      }
+    },
+    "dino.appearance.pirates.belly" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haka, mage och klor"
+          }
+        }
+      }
+    },
+    "dino.appearance.pirates.body" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hud och fläckar"
+          }
+        }
+      }
+    },
+    "dino.appearance.pirates.spikes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guldkant och klockans metall"
+          }
+        }
+      }
+    },
+    "dino.appearance.valley.bandana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nattmössa och täcke"
+          }
+        }
+      }
+    },
+    "dino.appearance.valley.belly" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mage, kant och klor"
+          }
+        }
+      }
+    },
+    "dino.appearance.valley.body" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hud och fläckar"
+          }
+        }
+      }
+    },
+    "dino.appearance.valley.spikes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Broderi och klockans metall"
+          }
+        }
+      }
+    },
+    "dino.appearance.village.bandana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hatt, väst och guldkant"
+          }
+        }
+      }
+    },
+    "dino.appearance.village.belly" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haka, mage och klor"
+          }
+        }
+      }
+    },
+    "dino.appearance.village.body" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hud och fläckar"
+          }
+        }
+      }
+    },
+    "dino.appearance.village.spikes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taggar och stavens trä"
+          }
+        }
+      }
+    },
+    "dino.appearance.volcano.bandana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skärp och klockans metall"
+          }
+        }
+      }
+    },
+    "dino.appearance.volcano.belly" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mage, horn och klor"
+          }
+        }
+      }
+    },
+    "dino.appearance.volcano.body" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hud och fläckar"
+          }
+        }
+      }
+    },
+    "dino.appearance.volcano.spikes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nackkrage"
+          }
+        }
+      }
+    },
+    "dino.appearance.welcome" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skapa din egen dino"
+          }
+        }
+      }
+    },
+    "dino.back" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tillbaka"
+          }
+        }
+      }
+    },
+    "dino.boss" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BOSS"
+          }
+        }
+      }
+    },
+    "dino.bossName" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiko, djungelns väktare"
+          }
+        }
+      }
+    },
+    "dino.bossNormalRule" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En stjärna på alla 9 banor + 5/10 → seger"
+          }
+        }
+      }
+    },
+    "dino.bossPerfectRule" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "10/10 → klara världen direkt"
+          }
+        }
+      }
+    },
+    "dino.bossShortcut" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prova nu · 10 utmaningar"
+          }
+        }
+      }
+    },
+    "dino.bossWon" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Porten är öppen!"
+          }
+        }
+      }
+    },
+    "dino.cancel" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avbryt"
+          }
+        }
+      }
+    },
+    "dino.character" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino"
+          }
+        }
+      }
+    },
+    "dino.characters.available" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upplåsta"
+          }
+        }
+      }
+    },
+    "dino.characters.level %lld" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bana %lld"
+          }
+        }
+      }
+    },
+    "dino.characters.locked" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Låsta"
+          }
+        }
+      }
+    },
+    "dino.characters.main" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start"
+          }
+        }
+      }
+    },
+    "dino.characters.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj din dino"
+          }
+        }
+      }
+    },
+    "dino.check.answer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontrollera mitt svar"
+          }
+        }
+      }
+    },
+    "dino.check.connections" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontrollera mina kopplingar"
+          }
+        }
+      }
+    },
+    "dino.check.order" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontrollera min ordning"
+          }
+        }
+      }
+    },
+    "dino.clock.arrowControls" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Använd pilarna ovanför och under siffrorna för att ändra timmar och minuter."
+          }
+        }
+      }
+    },
+    "dino.clock.check" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontrollera min klocka"
+          }
+        }
+      }
+    },
+    "dino.clock.colors" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Färger"
+          }
+        }
+      }
+    },
+    "dino.clock.design" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Design"
+          }
+        }
+      }
+    },
+    "dino.clock.resetAnalog" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Återställ den analoga klockan"
+          }
+        }
+      }
+    },
+    "dino.clock.resetDigital" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Återställ den digitala klockan"
+          }
+        }
+      }
+    },
+    "dino.clock.restoreStyle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Återställ stilen"
+          }
+        }
+      }
+    },
+    "dino.clockCase" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Urtavla och ram"
+          }
+        }
+      }
+    },
+    "dino.color.beige" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beige"
+          }
+        }
+      }
+    },
+    "dino.color.black" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Svart"
+          }
+        }
+      }
+    },
+    "dino.color.blue" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ljusblå"
+          }
+        }
+      }
+    },
+    "dino.color.charcoal" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mörkgrå"
+          }
+        }
+      }
+    },
+    "dino.color.green" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grön"
+          }
+        }
+      }
+    },
+    "dino.color.navy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mörkblå"
+          }
+        }
+      }
+    },
+    "dino.color.orange" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orange"
+          }
+        }
+      }
+    },
+    "dino.color.purple" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lila"
+          }
+        }
+      }
+    },
+    "dino.color.red" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Röd"
+          }
+        }
+      }
+    },
+    "dino.color.teal" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turkos"
+          }
+        }
+      }
+    },
+    "dino.color.white" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vit"
+          }
+        }
+      }
+    },
+    "dino.color.yellow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Varmgul"
+          }
+        }
+      }
+    },
+    "dino.comingSoon" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kommer snart"
+          }
+        }
+      }
+    },
+    "dino.confirm" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Svara"
+          }
+        }
+      }
+    },
+    "dino.correctAnswers" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rätt svar"
+          }
+        }
+      }
+    },
+    "dino.correctTime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rätt svar"
+          }
+        }
+      }
+    },
+    "dino.customColor" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj en egen färg"
+          }
+        }
+      }
+    },
+    "dino.dayPart.afternoon" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eftermiddag"
+          }
+        }
+      }
+    },
+    "dino.dayPart.changeSettings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ändra inställningar"
+          }
+        }
+      }
+    },
+    "dino.dayPart.evening" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kväll"
+          }
+        }
+      }
+    },
+    "dino.dayPart.morning" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Morgon"
+          }
+        }
+      }
+    },
+    "dino.dayPart.night" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Natt"
+          }
+        }
+      }
+    },
+    "dino.demoSet" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prova här. Tryck sedan på ✓ i spelet."
+          }
+        }
+      }
+    },
+    "dino.demoTap" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klockorna visar samma tid. Tryck för att välja."
+          }
+        }
+      }
+    },
+    "dino.digital" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Digital klocka"
+          }
+        }
+      }
+    },
+    "dino.digital.differentNotation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiden visas på ett annat sätt än på din enhet"
+          }
+        }
+      }
+    },
+    "dino.digital.sameColors" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oj, nu syns inte tiden!"
+          }
+        }
+      }
+    },
+    "dino.digitColor" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sifferfärg"
+          }
+        }
+      }
+    },
+    "dino.display" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bakgrund"
+          }
+        }
+      }
+    },
+    "dino.done" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klar"
+          }
+        }
+      }
+    },
+    "dino.example" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exempel"
+          }
+        }
+      }
+    },
+    "dino.example.another" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visa ett annat exempel"
+          }
+        }
+      }
+    },
+    "dino.example.hours" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 · Timmar"
+          }
+        }
+      }
+    },
+    "dino.example.minutes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2 · Minuter"
+          }
+        }
+      }
+    },
+    "dino.example.rule.addTime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lägg tiden som gått till starttiden. 60 minuter blir en timme. Efter 23:59 kommer 00:00."
+          }
+        }
+      }
+    },
+    "dino.example.rule.advanceAnalog" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Börja vid klockans tid. Flytta timvisaren och minutvisaren så långt fram som uppgiften säger. Bekräfta sedan svaret."
+          }
+        }
+      }
+    },
+    "dino.example.rule.dayPart" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Natt 00:00–05:59, morgon 06:00–11:59, eftermiddag 12:00–17:59 och kväll 18:00–23:59."
+          }
+        }
+      }
+    },
+    "dino.example.rule.flightArrival" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lägg flygtiden till avgångstiden. Båda tiderna är i samma tidszon."
+          }
+        }
+      }
+    },
+    "dino.example.rule.read24Hour" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Läs hela timtalet och sedan minuterna. 17:05 läses ”sjutton noll fem”. Vid midnatt visar klockan 00:00."
+          }
+        }
+      }
+    },
+    "dino.example.rule.readDigital" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Läs av visarna och säg vad klockan är. Samma färg visar tider som sägs på samma sätt."
+          }
+        }
+      }
+    },
+    "dino.example.rule.sortTimes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jämför timmarna först och sedan minuterna. Tryck på alla fyra tider från tidigast till senast och bekräfta."
+          }
+        }
+      }
+    },
+    "dino.example.rule.spokenTime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vid kvart över säger du timmen som nyss började. Vid halv och kvart i säger du nästa timme. Halv åtta är 07:30."
+          }
+        }
+      }
+    },
+    "dino.example.rule.subtractTime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dra bort tiden från starttiden. Om du går bakåt förbi 00:00 hamnar du på dagen före."
+          }
+        }
+      }
+    },
+    "dino.example.rule.timeSequence" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hitta steget mellan tiderna. Lägg samma steg till den sista tiden."
+          }
+        }
+      }
+    },
+    "dino.example.rule.timeZone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lägg till tidsskillnaden om tiden i stad B är senare. Dra av tidsskillnaden om tiden där är tidigare."
+          }
+        }
+      }
+    },
+    "dino.example.rule.trueFalse" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Läs av den korta timvisaren och den långa minutvisaren. Välj Sant om meningen och klockan visar samma tid."
+          }
+        }
+      }
+    },
+    "dino.exit" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lämna banan"
+          }
+        }
+      }
+    },
+    "dino.exitMessage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Det här försöket räknas inte. Ditt bästa resultat finns kvar."
+          }
+        }
+      }
+    },
+    "dino.exitTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tillbaka till kartan?"
+          }
+        }
+      }
+    },
+    "dino.expanded.arithmetic.hours" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Timmar"
+          }
+        }
+      }
+    },
+    "dino.expanded.arithmetic.minutes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minuter"
+          }
+        }
+      }
+    },
+    "dino.expanded.arithmetic.newTime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ny tid"
+          }
+        }
+      }
+    },
+    "dino.expanded.arithmetic.split" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dela upp"
+          }
+        }
+      }
+    },
+    "dino.expanded.arrival" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ankomst"
+          }
+        }
+      }
+    },
+    "dino.expanded.choose" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj en tid"
+          }
+        }
+      }
+    },
+    "dino.expanded.cityA" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stad A"
+          }
+        }
+      }
+    },
+    "dino.expanded.cityB" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stad B"
+          }
+        }
+      }
+    },
+    "dino.expanded.correctOrder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rätt ordning"
+          }
+        }
+      }
+    },
+    "dino.expanded.departure" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avgång"
+          }
+        }
+      }
+    },
+    "dino.expanded.earlier" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tidigare"
+          }
+        }
+      }
+    },
+    "dino.expanded.end" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sluttid"
+          }
+        }
+      }
+    },
+    "dino.expanded.false" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Falskt"
+          }
+        }
+      }
+    },
+    "dino.expanded.flight" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Så lång tid tar flyget:"
+          }
+        }
+      }
+    },
+    "dino.expanded.flightDuration" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flygtid"
+          }
+        }
+      }
+    },
+    "dino.expanded.flightTicket" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flygbiljett"
+          }
+        }
+      }
+    },
+    "dino.expanded.flightTotalAdded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Totalt"
+          }
+        }
+      }
+    },
+    "dino.expanded.flightTotalRemoved" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Total tid att dra bort"
+          }
+        }
+      }
+    },
+    "dino.expanded.flightZone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avgången och ankomsten är i samma tidszon."
+          }
+        }
+      }
+    },
+    "dino.expanded.flightZoneDifference" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidsskillnad"
+          }
+        }
+      }
+    },
+    "dino.expanded.givenOffset" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Använd tidsskillnaden mellan städerna."
+          }
+        }
+      }
+    },
+    "dino.expanded.later" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "senare"
+          }
+        }
+      }
+    },
+    "dino.expanded.playground" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leken börjar klockan:"
+          }
+        }
+      }
+    },
+    "dino.expanded.sameDay" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alla klockor visar tider samma dag. Tryck på den tidigaste först. Tryck igen för att ta bort ett val."
+          }
+        }
+      }
+    },
+    "dino.expanded.sameZone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klockan är lika mycket i stad B som i stad A."
+          }
+        }
+      }
+    },
+    "dino.expanded.start" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starttid"
+          }
+        }
+      }
+    },
+    "dino.expanded.statement" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I meningen står det:"
+          }
+        }
+      }
+    },
+    "dino.expanded.true" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sant"
+          }
+        }
+      }
+    },
+    "dino.expanded.unknownArrival" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ankomsttid: okänd"
+          }
+        }
+      }
+    },
+    "dino.face" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Urtavla"
+          }
+        }
+      }
+    },
+    "dino.friends.accountConflict" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De sparade uppgifterna på enheten är kopplade till ett annat Game Center-konto. Delningen är pausad för att skydda den spelaren. Byt tillbaka till det kontot eller nollställ dina framsteg på enheten innan du kopplar ett nytt konto."
+          }
+        }
+      }
+    },
+    "dino.friends.allowSharing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dela resultat via Apple"
+          }
+        }
+      }
+    },
+    "dino.friends.appleProfile" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öppna Apple-profilen"
+          }
+        }
+      }
+    },
+    "dino.friends.beFirstHere" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bli först bland dina vänner att klara banan!"
+          }
+        }
+      }
+    },
+    "dino.friends.completed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klarad"
+          }
+        }
+      }
+    },
+    "dino.friends.completedHere" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vänner som klarat banan"
+          }
+        }
+      }
+    },
+    "dino.friends.connect" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Använd Game Center"
+          }
+        }
+      }
+    },
+    "dino.friends.connectDisclosure" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Då aktiveras Game Center, åtkomst till dina vänner och delning av resultat samtidigt. Apple visar vänner som också har gett spelet åtkomst. Dina bästa resultat på banorna, uppmätta speltider, stjärnor, framsteg och prestationer publiceras under ditt Apple-visningsnamn. Apple kan visa uppgifterna för andra spelare utöver dina vänner. Om du stänger av Visa mina poäng döljs stjärnor och tider i den här spelversionen. Nya poäng och stjärnprestationer slutar skickas, men prestationer för banor och bossar uppdateras fortfarande. Apple behåller tidigare publicerade resultat och prestationer. Om du kopplar från Game Center stoppas alla uppdateringar från enheten. Om du slår på delningen igen visas frågan på nytt. Du kan bjuda in vänner via Meddelanden. Apples kontobegränsningar gäller fortfarande. Frågan till en vuxen ersätter inte juridiskt samtycke. Dina valda Dino-färger delas också medan Game Center är anslutet."
+          }
+        }
+      }
+    },
+    "dino.friends.contact" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontakta utvecklaren"
+          }
+        }
+      }
+    },
+    "dino.friends.contactMissing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontaktuppgifter för spelet finns inte ännu. Du kan anmäla Game Center-profiler direkt till Apple."
+          }
+        }
+      }
+    },
+    "dino.friends.disconnect" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koppla från"
+          }
+        }
+      }
+    },
+    "dino.friends.empty" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lägg till din första vän"
+          }
+        }
+      }
+    },
+    "dino.friends.emptyMessage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bjud in en vän via Apple. Ni behöver båda ge spelet tillgång till era vänlistor för att synas här."
+          }
+        }
+      }
+    },
+    "dino.friends.externalContact" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En vuxen kan öppna spelets kontaktsida i webbläsaren."
+          }
+        }
+      }
+    },
+    "dino.friends.externalPolicy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En vuxen kan öppna spelets integritetspolicy i webbläsaren."
+          }
+        }
+      }
+    },
+    "dino.friends.firstHere" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du är först bland dina vänner att klara banan!"
+          }
+        }
+      }
+    },
+    "dino.friends.fullPrivacy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Läs hela integritetspolicyn"
+          }
+        }
+      }
+    },
+    "dino.friends.highestKnown" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Högsta klarade bana"
+          }
+        }
+      }
+    },
+    "dino.friends.incomplete" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inte klarad än"
+          }
+        }
+      }
+    },
+    "dino.friends.invite" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bjud in en vän"
+          }
+        }
+      }
+    },
+    "dino.friends.inviteFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple kunde inte öppna väninbjudan. Försök igen senare."
+          }
+        }
+      }
+    },
+    "dino.friends.inviteRestricted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontot kan inte skicka vänförfrågningar."
+          }
+        }
+      }
+    },
+    "dino.friends.levelResults" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resultat"
+          }
+        }
+      }
+    },
+    "dino.friends.levels" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Banöversikt"
+          }
+        }
+      }
+    },
+    "dino.friends.load" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visa vänner"
+          }
+        }
+      }
+    },
+    "dino.friends.loading" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hämtar vänner"
+          }
+        }
+      }
+    },
+    "dino.friends.manage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hantera Game Center"
+          }
+        }
+      }
+    },
+    "dino.friends.maximum" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Max på klarade banor"
+          }
+        }
+      }
+    },
+    "dino.friends.more %lld" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld vän till"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld vänner till"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "dino.friends.next" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nästa bana att klara"
+          }
+        }
+      }
+    },
+    "dino.friends.nextLevel %lld" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nästa bana: %lld"
+          }
+        }
+      }
+    },
+    "dino.friends.noResultsHere" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dina vänner har inga tillgängliga resultat för den här banan ännu."
+          }
+        }
+      }
+    },
+    "dino.friends.notAvailable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inte tillgängligt"
+          }
+        }
+      }
+    },
+    "dino.friends.notPlayed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inte spelad än"
+          }
+        }
+      }
+    },
+    "dino.friends.openProfile" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visa framsteg"
+          }
+        }
+      }
+    },
+    "dino.friends.parentAnswer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ditt svar"
+          }
+        }
+      }
+    },
+    "dino.friends.parentMessage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Här öppnas Apples sociala funktioner eller en fråga om åtkomst till vänlistan. En vuxen kan fortsätta nedan. Apples kontobegränsningar gäller fortfarande."
+          }
+        }
+      }
+    },
+    "dino.friends.parentTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "För en förälder eller vårdnadshavare"
+          }
+        }
+      }
+    },
+    "dino.friends.percentage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intjänade stjärnor"
+          }
+        }
+      }
+    },
+    "dino.friends.privacy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Integritet och säkerhet"
+          }
+        }
+      }
+    },
+    "dino.friends.privacyBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dina klockor och framsteg sparas på den här enheten. Ditt namn kommer från ditt Game Center-konto. Du väljer själv om du vill använda vänfunktionen. Apple hanterar inloggning, vänskap, visningsnamn och profilbilder. Första gången en vuxen slår på Game Center aktiveras åtkomst till vänlistan och delning av resultat samtidigt. Bara vänner som Apple ger spelet tillgång till visas. Du kan stänga av poängdelningen utan att svara på frågan igen. Om du slår på den visas frågan på nytt. Uppgifter om vänner hålls tillfälligt i minnet och tas bort när appen hamnar i bakgrunden, åtkomsten ändras eller du stänger av vänfunktionen.\n\nOm du slår på iCloud-synkronisering delas bara resultat på banorna, uppmätta speltider, stjärnor och framsteg mellan dina enheter via ditt eget iCloud-konto. Färgerna på din dino, dina klockor och inställningar stannar på enheten. Om du stänger av synkroniseringen stoppas nya uppdateringar till iCloud från enheten. Dina redan sparade framsteg finns kvar i iCloud.\n\nNär Visa mina poäng är på skickar spelet dina bästa resultat på banorna, uppmätta speltider, stjärnor, framsteg och prestationer till Apple Game Center. Andra Game Center-spelare kan se resultaten beroende på Apples inställningar. Appen erbjuder ingen privat lagring enbart för vänner. Spelet laddar aldrig upp ditt födelsedatum, din plats, din e-postadress eller ditt telefonnummer. Spelet har ingen chatt, inga egna meddelanden, ingen reklam, ingen analys och ingen spårning.\n\nOm du stänger av Visa mina poäng döljs stjärnor och tider i den här spelversionen. Nya poäng och stjärnprestationer slutar skickas. Dina prestationer för banor och bossar uppdateras fortfarande medan Game Center är anslutet. Om du kopplar från Game Center stoppas alla uppdateringar från enheten. Apple sparar publicerade poäng och prestationer även om du stänger av delningen eller nollställer spelet på enheten. Äldre spelversioner kan fortfarande visa tidigare publicerade poäng. Synlighet, anmälningar, vänskap och begäran om uppgifter från Apple hanteras via Apple Games, Game Center och Apples integritetsinställningar. Om du publicerar igen kan tidigare bästa resultat komma tillbaka.\n\nBegränsade konton och konton för minderåriga kan inte publicera framsteg via spelet. Frågan till en vuxen ersätter inte det samtycke från vårdnadshavare som lagen kräver.\n\nNär Game Center är anslutet publiceras dina valda Dino-färger så att vännerna kan se din egen dino. Färgerna uppdateras även när Visa mina poäng är av. Spelet skickar färgvärden utan att ladda upp foton eller egen text."
+          }
+        }
+      }
+    },
+    "dino.friends.profile" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vänprofil"
+          }
+        }
+      }
+    },
+    "dino.friends.profileUnavailable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Åtkomsten till vänner, vänskapen eller resultaten kan ha ändrats. Uppdatera vänlistan för att se vilka uppgifter som finns."
+          }
+        }
+      }
+    },
+    "dino.friends.reportHelp" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öppna profilen i Apple Games och välj Anmäl användare eller Ta bort vän för att anmäla ett olämpligt namn eller en olämplig profilbild, eller för att ta bort en vän. Fler alternativ för att blockera finns i inställningarna för Apple-kontot och Skärmtid."
+          }
+        }
+      }
+    },
+    "dino.friends.resetMessage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anslutning och delning stängs av på den här enheten. Apple behåller publicerade poäng i Game Center."
+          }
+        }
+      }
+    },
+    "dino.friends.resultsUnavailable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vissa resultat är inte tillgängliga. Spelet visar bara bekräftade poäng."
+          }
+        }
+      }
+    },
+    "dino.friends.scoreHidden" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Din vän delar bara vilken bana hen är på."
+          }
+        }
+      }
+    },
+    "dino.friends.scoreInfo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Om att dela dina poäng"
+          }
+        }
+      }
+    },
+    "dino.friends.scoreInfoMessage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stäng av detta om du vill att dina vänner bara ska se vilken bana du är på. Dina stjärnor och tider döljs. Apple behåller resultat som redan publicerats i Game Center. Äldre spelversioner kan fortfarande visa dem."
+          }
+        }
+      }
+    },
+    "dino.friends.share" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visa mina poäng"
+          }
+        }
+      }
+    },
+    "dino.friends.shareGame" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dela spelet med vänner"
+          }
+        }
+      }
+    },
+    "dino.friends.shareGame.message" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vill du spela ”Dino lär sig klockan” med mig?"
+          }
+        }
+      }
+    },
+    "dino.friends.sharingDisclosure" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du kan välja att publicera enhetens bästa resultat på banorna, uppmätta speltider, stjärnor och prestationer i Game Center under ditt Apple-visningsnamn. Apple kan visa uppgifterna för andra spelare utöver dina vänner. När resultat slås ihop sparas det bästa resultatet för varje bana. När Visa mina poäng är av uppdateras bara dina prestationer för banor och bossar. Apple behåller tidigare publicerade resultat och prestationer. Äldre spelversioner kan fortfarande visa poäng. Frågan till en vuxen ersätter inte juridiskt samtycke. Dina valda Dino-färger delas också medan Game Center är anslutet."
+          }
+        }
+      }
+    },
+    "dino.friends.sharingOff" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poängdelning är av. Dina prestationer för banor och bossar uppdateras fortfarande medan Game Center är anslutet."
+          }
+        }
+      }
+    },
+    "dino.friends.sharingRestricted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontot kan inte dela resultat."
+          }
+        }
+      }
+    },
+    "dino.friends.sharingTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dela dina framsteg"
+          }
+        }
+      }
+    },
+    "dino.friends.showAllScores" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alla poäng"
+          }
+        }
+      }
+    },
+    "dino.friends.showFewerScores" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Färre poäng"
+          }
+        }
+      }
+    },
+    "dino.friends.signIn" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Logga in med Apple"
+          }
+        }
+      }
+    },
+    "dino.friends.signOut" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Logga ut från Game Center"
+          }
+        }
+      }
+    },
+    "dino.friends.signOutMessage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koppla från Game Center i Dino lär sig klockan. För att logga ut på enheten går du till Inställningar → Game Center → Logga ut."
+          }
+        }
+      }
+    },
+    "dino.friends.state.authenticating" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ansluter till Game Center …"
+          }
+        }
+      }
+    },
+    "dino.friends.state.denied" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ge spelet tillgång till vänner i Game Center-inställningarna."
+          }
+        }
+      }
+    },
+    "dino.friends.state.inactive" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Här visas vänner som också ger spelet tillgång till sina Game Center-vänner. Du kan alltid spela utan Game Center."
+          }
+        }
+      }
+    },
+    "dino.friends.state.loading" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hämtar tillgängliga vänner …"
+          }
+        }
+      }
+    },
+    "dino.friends.state.needsPermission" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ge åtkomst för att se dina vänner här."
+          }
+        }
+      }
+    },
+    "dino.friends.state.ready" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Här visas de vänner Apple ger spelet tillgång till. Resultaten visas när vännerna har valt att dela dem."
+          }
+        }
+      }
+    },
+    "dino.friends.state.restricted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontot har begränsad åtkomst till vänner."
+          }
+        }
+      }
+    },
+    "dino.friends.state.signedOut" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Logga in på Game Center i Inställningar."
+          }
+        }
+      }
+    },
+    "dino.friends.state.unavailable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Center är tillfälligt otillgängligt."
+          }
+        }
+      }
+    },
+    "dino.friends.stopSharing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sluta skicka resultat"
+          }
+        }
+      }
+    },
+    "dino.friends.stopSharingMessage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dina stjärnor och tider döljs i spelet och nya poäng slutar skickas. Prestationer för banor och bossar uppdateras fortfarande. Apple behåller tidigare publicerade resultat och prestationer. Äldre spelversioner kan fortfarande visa poängen."
+          }
+        }
+      }
+    },
+    "dino.friends.syncDone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dina tillgängliga resultat har synkroniserats."
+          }
+        }
+      }
+    },
+    "dino.friends.syncing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sparar resultat hos Apple …"
+          }
+        }
+      }
+    },
+    "dino.friends.syncPending" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resultaten sparas på enheten och synkroniseras när Game Center blir tillgängligt."
+          }
+        }
+      }
+    },
+    "dino.friends.time" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tid"
+          }
+        }
+      }
+    },
+    "dino.friends.timeUnavailable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingen tid tillgänglig"
+          }
+        }
+      }
+    },
+    "dino.friends.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vänner"
+          }
+        }
+      }
+    },
+    "dino.friends.totalStars" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Totalt antal stjärnor"
+          }
+        }
+      }
+    },
+    "dino.friends.turnOn" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slå på allt"
+          }
+        }
+      }
+    },
+    "dino.friends.visibilityPending" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dina vänner ser ändringen när den har synkroniserats med Game Center."
+          }
+        }
+      }
+    },
+    "dino.friends.visibilityUnavailable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spelet väntar på Game Center-inställningarna för poängsynlighet. Till dess döljs vännernas poäng i den här spelversionen."
+          }
+        }
+      }
+    },
+    "dino.friends.you" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du"
+          }
+        }
+      }
+    },
+    "dino.friends.yourFriends" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dina vänner"
+          }
+        }
+      }
+    },
+    "dino.hands" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visare"
+          }
+        }
+      }
+    },
+    "dino.hands.playful" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lekfulla"
+          }
+        }
+      }
+    },
+    "dino.hands.rounded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rundade"
+          }
+        }
+      }
+    },
+    "dino.hands.straight" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raka"
+          }
+        }
+      }
+    },
+    "dino.hello %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hej, %@!"
+          }
+        }
+      }
+    },
+    "dino.hourHand" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Korta timvisaren"
+          }
+        }
+      }
+    },
+    "dino.hourLess" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En timme bakåt"
+          }
+        }
+      }
+    },
+    "dino.hourMore" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En timme framåt"
+          }
+        }
+      }
+    },
+    "dino.hourNotation.twelve" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "12-timmarsformat"
+          }
+        }
+      }
+    },
+    "dino.hourNotation.twentyFour" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "24-timmarsformat"
+          }
+        }
+      }
+    },
+    "dino.hours" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Timmar"
+          }
+        }
+      }
+    },
+    "dino.jungle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Djungeln"
+          }
+        }
+      }
+    },
+    "dino.keepPlaying" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spela vidare"
+          }
+        }
+      }
+    },
+    "dino.keepPracticing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ett äventyr till?"
+          }
+        }
+      }
+    },
+    "dino.language.search" : {
+      "comment" : "Search field in the in-game language picker. Matches both the language name and its code.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sök språk"
+          }
+        }
+      }
+    },
+    "dino.language.system" : {
+      "comment" : "Clears a saved in-game language and follows the system or per-app language.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systemspråk"
+          }
+        }
+      }
+    },
+    "dino.language" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Språk"
+          }
+        }
+      }
+    },
+    "dino.launch.title.firstLine" : {
+      "comment" : "First of exactly two lines of the game title on the opening wooden sign. Translate the name freely across these two keys; text automatically fits the sign. No lettering is baked into an image.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino"
+          }
+        }
+      }
+    },
+    "dino.launch.title.secondLine" : {
+      "comment" : "Second of exactly two lines of the localized game title, below dino.launch.title.firstLine. Keep the title on one line here; long translations automatically shrink to fit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lär sig klockan"
+          }
+        }
+      }
+    },
+    "dino.level.1" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hitta klockan"
+          }
+        }
+      }
+    },
+    "dino.level.2" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klockutforskaren"
+          }
+        }
+      }
+    },
+    "dino.level.3" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Läs av visarna"
+          }
+        }
+      }
+    },
+    "dino.level.4" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidsdetektiven"
+          }
+        }
+      }
+    },
+    "dino.level.5" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En dag med Dino"
+          }
+        }
+      }
+    },
+    "dino.level.6" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vrid visaren"
+          }
+        }
+      }
+    },
+    "dino.level.7" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ställ klockan"
+          }
+        }
+      }
+    },
+    "dino.level.8" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Para ihop"
+          }
+        }
+      }
+    },
+    "dino.level.9" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redo för porten"
+          }
+        }
+      }
+    },
+    "dino.level.10" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiko, djungelns väktare"
+          }
+        }
+      }
+    },
+    "dino.level.details" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "På den här banan"
+          }
+        }
+      }
+    },
+    "dino.level.detailsClosed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stängd"
+          }
+        }
+      }
+    },
+    "dino.level.detailsOpen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öppen"
+          }
+        }
+      }
+    },
+    "dino.level.time.minute" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minut"
+          }
+        }
+      }
+    },
+    "dino.levelLabel" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bana"
+          }
+        }
+      }
+    },
+    "dino.levelNumber %lld" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bana %lld"
+          }
+        }
+      }
+    },
+    "dino.locked" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Låst"
+          }
+        }
+      }
+    },
+    "dino.makeAnalogClock" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skapa din analoga klocka"
+          }
+        }
+      }
+    },
+    "dino.makeClock" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gör klockan till din"
+          }
+        }
+      }
+    },
+    "dino.makeDigitalClock" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skapa din digitala klocka"
+          }
+        }
+      }
+    },
+    "dino.map" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karta över banorna"
+          }
+        }
+      }
+    },
+    "dino.match.demo.clock" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Tryck på en klocka."
+          }
+        }
+      }
+    },
+    "dino.match.demo.connected" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Linjerna kopplar varje klocka till rätt tid. Prova själv!"
+          }
+        }
+      }
+    },
+    "dino.match.demo.time" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. Tryck på tiden som passar för att dra en linje."
+          }
+        }
+      }
+    },
+    "dino.match.hint" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tryck på en klocka och sedan på tiden som passar. Du kan också börja med tiden."
+          }
+        }
+      }
+    },
+    "dino.minuteHand" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Långa minutvisaren"
+          }
+        }
+      }
+    },
+    "dino.minuteLess" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En minut bakåt"
+          }
+        }
+      }
+    },
+    "dino.minuteMore" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En minut framåt"
+          }
+        }
+      }
+    },
+    "dino.minutes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minuter"
+          }
+        }
+      }
+    },
+    "dino.minutesBetween.borrow.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Låna 1 timme: %1$lld h %2$lld min = %3$lld h %4$lld min"
+          }
+        }
+      }
+    },
+    "dino.minutesBetween.from" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Från"
+          }
+        }
+      }
+    },
+    "dino.minutesBetween.until" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Till"
+          }
+        }
+      }
+    },
+    "dino.myClocks" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mina klockor"
+          }
+        }
+      }
+    },
+    "dino.needFive" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Få 6 av 10 rätt för att få en stjärna."
+          }
+        }
+      }
+    },
+    "dino.needPerfectOrRoute" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Få 10 av 10 rätt eller samla först en stjärna på alla 9 banor."
+          }
+        }
+      }
+    },
+    "dino.needThree" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Få 3 av 5 rätt för att få en stjärna."
+          }
+        }
+      }
+    },
+    "dino.next" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nästa"
+          }
+        }
+      }
+    },
+    "dino.nextAdventure" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ett nytt äventyr väntar"
+          }
+        }
+      }
+    },
+    "dino.nextWorld" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Till nästa värld"
+          }
+        }
+      }
+    },
+    "dino.numerals" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sifferstil"
+          }
+        }
+      }
+    },
+    "dino.numerals.classic" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klassisk"
+          }
+        }
+      }
+    },
+    "dino.numerals.digital" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Digital"
+          }
+        }
+      }
+    },
+    "dino.numerals.modern" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modern"
+          }
+        }
+      }
+    },
+    "dino.numerals.rounded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lekfull"
+          }
+        }
+      }
+    },
+    "dino.pause" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paus"
+          }
+        }
+      }
+    },
+    "dino.paused" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En liten paus!"
+          }
+        }
+      }
+    },
+    "dino.perfectBoss" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du besegrade bossen med alla rätt!"
+          }
+        }
+      }
+    },
+    "dino.personalize.analog" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analog"
+          }
+        }
+      }
+    },
+    "dino.personalize.digital" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Digital"
+          }
+        }
+      }
+    },
+    "dino.personalize.dino" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino"
+          }
+        }
+      }
+    },
+    "dino.play" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spela"
+          }
+        }
+      }
+    },
+    "dino.playAgain" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spela igen"
+          }
+        }
+      }
+    },
+    "dino.practice.ascending" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stegrande svårighet"
+          }
+        }
+      }
+    },
+    "dino.practice.backToLevels" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tillbaka till banöversikten"
+          }
+        }
+      }
+    },
+    "dino.practice.bestStreak" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flest rätt i rad"
+          }
+        }
+      }
+    },
+    "dino.practice.correct" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rätt svar"
+          }
+        }
+      }
+    },
+    "dino.practice.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öva så länge du vill. Dina stjärnor och framsteg på banorna påverkas inte."
+          }
+        }
+      }
+    },
+    "dino.practice.easyToHard" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Från lätt till svårt"
+          }
+        }
+      }
+    },
+    "dino.practice.exitMessage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tillbaka till övningsvalen? Du kan börja om när du vill."
+          }
+        }
+      }
+    },
+    "dino.practice.hand" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj en visare"
+          }
+        }
+      }
+    },
+    "dino.practice.mix" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blanda alla frågetyper"
+          }
+        }
+      }
+    },
+    "dino.practice.question.activity" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj klockan för aktiviteten"
+          }
+        }
+      }
+    },
+    "dino.practice.question.addTime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Räkna ut en senare tid"
+          }
+        }
+      }
+    },
+    "dino.practice.question.advanceAnalog" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ställ fram klockan"
+          }
+        }
+      }
+    },
+    "dino.practice.question.analogFour" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj en analog klocka · 4 val"
+          }
+        }
+      }
+    },
+    "dino.practice.question.analogTwo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj en analog klocka · 2 val"
+          }
+        }
+      }
+    },
+    "dino.practice.question.chooseAnalog" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj den analoga klockan"
+          }
+        }
+      }
+    },
+    "dino.practice.question.chooseDigital" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj den digitala klockan"
+          }
+        }
+      }
+    },
+    "dino.practice.question.dayPart" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj en del av dygnet"
+          }
+        }
+      }
+    },
+    "dino.practice.question.daySchedule" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "När kommer tåget fram?"
+          }
+        }
+      }
+    },
+    "dino.practice.question.digitalFour" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj en digital tid · 4 val"
+          }
+        }
+      }
+    },
+    "dino.practice.question.digitalTwo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj en digital tid · 2 val"
+          }
+        }
+      }
+    },
+    "dino.practice.question.flightArrival" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "När landar flyget?"
+          }
+        }
+      }
+    },
+    "dino.practice.question.match" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koppla ihop klockor och tider"
+          }
+        }
+      }
+    },
+    "dino.practice.question.minutesBetween" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Räkna ut skillnaden i minuter"
+          }
+        }
+      }
+    },
+    "dino.practice.question.read24Hour" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Läs klockan i 24-timmarsformat"
+          }
+        }
+      }
+    },
+    "dino.practice.question.readDigital" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hur säger du vad klockan är?"
+          }
+        }
+      }
+    },
+    "dino.practice.question.sayTime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sätt ihop tiden med ord"
+          }
+        }
+      }
+    },
+    "dino.practice.question.setAnalog" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ställ den analoga klockan"
+          }
+        }
+      }
+    },
+    "dino.practice.question.setDigital" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ställ den digitala klockan"
+          }
+        }
+      }
+    },
+    "dino.practice.question.sortTimes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lägg tiderna i ordning"
+          }
+        }
+      }
+    },
+    "dino.practice.question.spokenTime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj klockan som passar orden"
+          }
+        }
+      }
+    },
+    "dino.practice.question.subtractTime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Räkna ut en tidigare tid"
+          }
+        }
+      }
+    },
+    "dino.practice.question.timeSequence" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fyll i tidsmönstret"
+          }
+        }
+      }
+    },
+    "dino.practice.question.timeZone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Räkna ut tiden i en annan tidszon"
+          }
+        }
+      }
+    },
+    "dino.practice.question.trueFalse" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stämmer tiden med klockan?"
+          }
+        }
+      }
+    },
+    "dino.practice.questionNumber" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fråga"
+          }
+        }
+      }
+    },
+    "dino.practice.questionType" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typ av övningsfråga"
+          }
+        }
+      }
+    },
+    "dino.practice.setAnalog" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ställ båda klockorna på samma tid"
+          }
+        }
+      }
+    },
+    "dino.practice.setDigital" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ställ samma tid på den digitala klockan"
+          }
+        }
+      }
+    },
+    "dino.practice.settingsDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj tider och frågetyper"
+          }
+        }
+      }
+    },
+    "dino.practice.shortTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öva"
+          }
+        }
+      }
+    },
+    "dino.practice.start" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Börja öva"
+          }
+        }
+      }
+    },
+    "dino.practice.streak" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rätt i rad"
+          }
+        }
+      }
+    },
+    "dino.practice.time" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tider att öva på"
+          }
+        }
+      }
+    },
+    "dino.practice.time.fiveMinutes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5 minuter"
+          }
+        }
+      }
+    },
+    "dino.practice.time.half" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Halvtimmar"
+          }
+        }
+      }
+    },
+    "dino.practice.time.minutes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enstaka minuter"
+          }
+        }
+      }
+    },
+    "dino.practice.time.quarter" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kvartar"
+          }
+        }
+      }
+    },
+    "dino.practice.time.tenMinutes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "10 minuter"
+          }
+        }
+      }
+    },
+    "dino.practice.time.whole" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hela timmar"
+          }
+        }
+      }
+    },
+    "dino.practice.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Övningsbanor"
+          }
+        }
+      }
+    },
+    "dino.question.activity" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vilken klocka visar tiden?"
+          }
+        }
+      }
+    },
+    "dino.question.addTime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vad blir klockan?"
+          }
+        }
+      }
+    },
+    "dino.question.addTime.format" : {
+      "comment" : "Question title and speech. Arguments in source order are %1$@ start time, %2$@ highlighted direction, %3$@ duration. Reorder using numbered placeholders.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klockan är %1$@. Vad är klockan %2$@ %3$@?"
+          }
+        }
+      }
+    },
+    "dino.question.advanceAnalog" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flytta visarna framåt"
+          }
+        }
+      }
+    },
+    "dino.question.advanceAnalog.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flytta visarna %1$@ %2$@."
+          }
+        }
+      }
+    },
+    "dino.question.chooseAnalog" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vilken klocka visar tiden?"
+          }
+        }
+      }
+    },
+    "dino.question.chooseClock.short" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vilken klocka visar %@?"
+          }
+        }
+      }
+    },
+    "dino.question.chooseDigital" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vad är klockan?"
+          }
+        }
+      }
+    },
+    "dino.question.dayPart" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vilken del av dygnet är det?"
+          }
+        }
+      }
+    },
+    "dino.question.daySchedule" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titta på tidtabellen. När kommer tåget fram?"
+          }
+        }
+      }
+    },
+    "dino.question.daySchedule.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tåget går klockan %@. Lägg till %@, %@ och %@. När kommer tåget fram?"
+          }
+        }
+      }
+    },
+    "dino.question.flightArrival" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "När landar flyget?"
+          }
+        }
+      }
+    },
+    "dino.question.direction.ahead" : {
+      "comment" : "Direction word highlighted for a destination whose local time is later.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "före"
+          }
+        }
+      }
+    },
+    "dino.question.direction.ago" : {
+      "comment" : "Direction word highlighted when a question subtracts time.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "sedan"
+          }
+        }
+      }
+    },
+    "dino.question.direction.behind" : {
+      "comment" : "Direction word highlighted for a destination whose local time is earlier.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "efter"
+          }
+        }
+      }
+    },
+    "dino.question.direction.forward" : {
+      "comment" : "Direction word highlighted when a question moves the clock hands forward.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "framåt"
+          }
+        }
+      }
+    },
+    "dino.question.direction.later" : {
+      "comment" : "Direction word highlighted in an addition question. Use the form that fits dino.question.addTime.format.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "senare"
+          }
+        }
+      }
+    },
+    "dino.question.flightArrival.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flyget lyfter klockan %@. När landar det?"
+          }
+        }
+      }
+    },
+    "dino.question.match" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koppla ihop klockorna med tiderna"
+          }
+        }
+      }
+    },
+    "dino.question.minutesBetween" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hur många minuter är det mellan tiderna?"
+          }
+        }
+      }
+    },
+    "dino.question.minutesBetween.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hur många minuter är det mellan %@ och %@?"
+          }
+        }
+      }
+    },
+    "dino.question.read24Hour" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vad är klockan?"
+          }
+        }
+      }
+    },
+    "dino.question.readDigital" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hur säger du tiden?"
+          }
+        }
+      }
+    },
+    "dino.question.sayTime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sätt ihop tiden som klockan visar"
+          }
+        }
+      }
+    },
+    "dino.question.sayTime.ar.past" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Börja med timmen. Lägg sedan till minuterna eller välj prick."
+          }
+        }
+      }
+    },
+    "dino.question.sayTime.ar.to" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Säg nästa timme och välj sedan hur lång tid det är kvar."
+          }
+        }
+      }
+    },
+    "dino.question.sayTime.aroundHalf" : {
+      "comment" : "Spoken time exercise instruction. Prompts a construction without revealing the hour or minutes.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bygg tiden med ordet halv."
+          }
+        }
+      }
+    },
+    "dino.question.sayTime.aroundHour" : {
+      "comment" : "Spoken time exercise instruction. Prompts a construction without revealing the hour or minutes.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sätt ihop tiden med minuter före eller efter en hel timme."
+          }
+        }
+      }
+    },
+    "dino.question.sayTime.digitalWords" : {
+      "comment" : "Spoken time exercise instruction. Prompts a construction without revealing the hour or minutes.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bygg tiden som du läser den på den digitala klockan."
+          }
+        }
+      }
+    },
+    "dino.question.setAnalog" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ställ båda klockorna på samma tid"
+          }
+        }
+      }
+    },
+    "dino.question.setDigital" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ställ samma tid på den digitala klockan"
+          }
+        }
+      }
+    },
+    "dino.question.sortTimes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tryck på klockorna från tidigast till senast"
+          }
+        }
+      }
+    },
+    "dino.question.spokenClock.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vilken av de %@ klockorna visar %@?"
+          }
+        }
+      }
+    },
+    "dino.question.spokenTime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vilken klocka visar tiden?"
+          }
+        }
+      }
+    },
+    "dino.question.spokenTime.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vilken klocka visar\n%@?"
+          }
+        }
+      }
+    },
+    "dino.question.subtractTime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vad var klockan tidigare?"
+          }
+        }
+      }
+    },
+    "dino.question.subtractTime.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klockan är %1$@. Vad var klockan för %2$@ %3$@?"
+          }
+        }
+      }
+    },
+    "dino.question.timeSequence" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vilken tid fortsätter mönstret?"
+          }
+        }
+      }
+    },
+    "dino.question.timeSequence.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titta på mönstret. Vilken tid kommer efter %@?"
+          }
+        }
+      }
+    },
+    "dino.question.timeZone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vad är klockan i den andra staden?"
+          }
+        }
+      }
+    },
+    "dino.question.timeZone.ahead.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klockan är %1$@ i %2$@. %3$@ ligger %4$@ %5$@. Vad är klockan där?"
+          }
+        }
+      }
+    },
+    "dino.question.timeZone.behind.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klockan är %1$@ i %2$@. %3$@ ligger %4$@ %5$@. Vad är klockan där?"
+          }
+        }
+      }
+    },
+    "dino.question.timeZone.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vad är klockan i %@?"
+          }
+        }
+      }
+    },
+    "dino.question.timeZone.same.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klockan är %@ i %@. Vad är klockan i %@?"
+          }
+        }
+      }
+    },
+    "dino.question.trueFalse" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stämmer tiden med klockan?"
+          }
+        }
+      }
+    },
+    "dino.question.trueFalse.correction" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klockan är %@."
+          }
+        }
+      }
+    },
+    "dino.question.trueFalse.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stämmer tiden med klockan?\n%@"
+          }
+        }
+      }
+    },
+    "dino.questionProgress" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ditt äventyr"
+          }
+        }
+      }
+    },
+    "dino.questionsLabel" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fråga"
+          }
+        }
+      }
+    },
+    "dino.ready" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nu spelar vi"
+          }
+        }
+      }
+    },
+    "dino.resetAnswer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Svar"
+          }
+        }
+      }
+    },
+    "dino.resetMessage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Framsteg, färger, klockor, språk och inställningar raderas från den här enheten. Sparade framsteg i iCloud raderas också. Bästa resultat och intjänade prestationer i Game Center finns kvar hos Apple. Om du delar igen kan tidigare bästa resultat komma tillbaka."
+          }
+        }
+      }
+    },
+    "dino.resetProgress" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nollställ framstegen"
+          }
+        }
+      }
+    },
+    "dino.resetTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Börja om?"
+          }
+        }
+      }
+    },
+    "dino.retry" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Försök igen"
+          }
+        }
+      }
+    },
+    "dino.rim" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klockans ram"
+          }
+        }
+      }
+    },
+    "dino.schedule.activity.building" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bygga"
+          }
+        }
+      }
+    },
+    "dino.schedule.activity.drawing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rita"
+          }
+        }
+      }
+    },
+    "dino.schedule.activity.music" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spela musik"
+          }
+        }
+      }
+    },
+    "dino.schedule.activity.puzzles" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pussla"
+          }
+        }
+      }
+    },
+    "dino.schedule.activity.reading" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Läsa"
+          }
+        }
+      }
+    },
+    "dino.schedule.activity.sports" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idrotta"
+          }
+        }
+      }
+    },
+    "dino.schedule.break" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rast"
+          }
+        }
+      }
+    },
+    "dino.schedule.finish" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klart"
+          }
+        }
+      }
+    },
+    "dino.schedule.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dagens schema"
+          }
+        }
+      }
+    },
+    "dino.settings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inställningar"
+          }
+        }
+      }
+    },
+    "dino.settings.dayParts" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delar av dygnet"
+          }
+        }
+      }
+    },
+    "dino.settings.dayParts.backToGame" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tillbaka till spelet"
+          }
+        }
+      }
+    },
+    "dino.settings.dayParts.column" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Del av dygnet"
+          }
+        }
+      }
+    },
+    "dino.settings.dayParts.from" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Från"
+          }
+        }
+      }
+    },
+    "dino.settings.dayParts.help" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ställ in när varje del av dygnet börjar och slutar. När en del slutar börjar nästa. Tiderna avgör vad som räknas som rätt svar."
+          }
+        }
+      }
+    },
+    "dino.settings.dayParts.standard" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standardtider"
+          }
+        }
+      }
+    },
+    "dino.settings.dayParts.to" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Till"
+          }
+        }
+      }
+    },
+    "dino.settings.gameCenter" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Center"
+          }
+        }
+      }
+    },
+    "dino.settings.gameCenter.nameSource" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ditt namn kommer från Game Center. Du kan ändra det där."
+          }
+        }
+      }
+    },
+    "dino.settings.gameCenter.noAccount" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inte inloggad på Game Center"
+          }
+        }
+      }
+    },
+    "dino.settings.gameCenter.open" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Center och vänner"
+          }
+        }
+      }
+    },
+    "dino.settings.haptics" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vibration vid svar"
+          }
+        }
+      }
+    },
+    "dino.settings.highContrast" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hög kontrast"
+          }
+        }
+      }
+    },
+    "dino.settings.icloud.active" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "På. Samma iCloud-konto på båda enheterna."
+          }
+        }
+      }
+    },
+    "dino.settings.icloud.off" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Av. Sparas på den här enheten."
+          }
+        }
+      }
+    },
+    "dino.settings.icloud.unavailable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inte tillgängligt just nu. Sparas på den här enheten."
+          }
+        }
+      }
+    },
+    "dino.settings.icloudDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slå på synkronisering för att spara dina framsteg i iCloud och fortsätta spela på andra enheter. Om den är av sparas framstegen bara på den här enheten. Om du tappar bort enheten kan framstegen gå förlorade."
+          }
+        }
+      }
+    },
+    "dino.settings.icloudSync" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud-synkronisering"
+          }
+        }
+      }
+    },
+    "dino.settings.languageEmpty" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inga språk hittades"
+          }
+        }
+      }
+    },
+    "dino.settings.languageSearch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sök språk"
+          }
+        }
+      }
+    },
+    "dino.settings.play" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spel och visning"
+          }
+        }
+      }
+    },
+    "dino.settings.soundEffects" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ljudeffekter"
+          }
+        }
+      }
+    },
+    "dino.settings.speakQuestionTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Läs upp frågans rubrik"
+          }
+        }
+      }
+    },
+    "dino.shape" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Form"
+          }
+        }
+      }
+    },
+    "dino.shape.circle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rund"
+          }
+        }
+      }
+    },
+    "dino.shape.octagon" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Åttakantig"
+          }
+        }
+      }
+    },
+    "dino.shape.oval" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oval"
+          }
+        }
+      }
+    },
+    "dino.shape.rectangle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raka hörn"
+          }
+        }
+      }
+    },
+    "dino.shape.roundedRectangle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rundade hörn"
+          }
+        }
+      }
+    },
+    "dino.shape.square" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fyrkantig"
+          }
+        }
+      }
+    },
+    "dino.showAnswer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visa svaret"
+          }
+        }
+      }
+    },
+    "dino.smallAdventure" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redo för ett äventyr?"
+          }
+        }
+      }
+    },
+    "dino.spoken.hint" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tryck på rätt kort nedan"
+          }
+        }
+      }
+    },
+    "dino.standardClock" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Återställ standardklockan"
+          }
+        }
+      }
+    },
+    "dino.stars %lld" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld stjärna"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld stjärnor"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "dino.stars.total" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Totalt"
+          }
+        }
+      }
+    },
+    "dino.starsLabel" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stjärnor"
+          }
+        }
+      }
+    },
+    "dino.start" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starta"
+          }
+        }
+      }
+    },
+    "dino.startPoint" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startpunkt"
+          }
+        }
+      }
+    },
+    "dino.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lär dig klockan med Dino"
+          }
+        }
+      }
+    },
+    "dino.timeZone.atlas" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TIDSZONER"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.adelaide" : {
+      "comment" : "City name for the offline time zone map and its spoken questions.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adelaide"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.amsterdam" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Amsterdam"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.ankara" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ankara"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.athens" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aten"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.barcelona" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barcelona"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.beijing" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peking"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.berlin" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berlin"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.brasilia" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brasília"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.bratislava" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bratislava"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.copenhagen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Köpenhamn"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.brisbane" : {
+      "comment" : "City name for the offline time zone map and its spoken questions.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brisbane"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.brussels" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bryssel"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.cairo" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kairo"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.canberra" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canberra"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.darwin" : {
+      "comment" : "City name for the offline time zone map and its spoken questions.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Darwin"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.dhaka" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dhaka"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.dublin" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dublin"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.helsinki" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Helsingfors"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.jerusalem" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jerusalem"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.kabul" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kabul"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.lisbon" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lissabon"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.london" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "London"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.madrid" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Madrid"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.moscow" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moskva"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.newDelhi" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New Delhi"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.noumea" : {
+      "comment" : "City name for the offline time zone map and its spoken questions.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouméa"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.oslo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oslo"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.ottawa" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ottawa"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.paris" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paris"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.perth" : {
+      "comment" : "City name for the offline time zone map and its spoken questions.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perth"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.riyadh" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riyadh"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.abuDhabi" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abu Dhabi"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.muscat" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muskat"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.taipei" : {
+      "comment" : "City name for the offline time zone map and its spoken questions.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taipei"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.tehran" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teheran"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.islamabad" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Islamabad"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.rome" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rom"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.seoul" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seoul"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.tokyo" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tokyo"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.washington" : {
+      "comment" : "Capital name for the offline time zone map and its spoken questions. Use the name children know locally.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Washington"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.halifax" : {
+      "comment" : "Canadian provincial capital on the time zone map.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Halifax"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.regina" : {
+      "comment" : "Canadian provincial capital on the time zone map.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regina"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.stJohns" : {
+      "comment" : "Canadian provincial capital on the time zone map.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "St. John’s"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.bangkok" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bangkok"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.hanoi" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hanoi"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.manila" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manila"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.wellington" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wellington"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.mexicoCity" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mexico City"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.cancun" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancún"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.hermosillo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hermosillo"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.tijuana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tijuana"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.panamaCity" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panama City"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.rioBranco" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rio Branco"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.portoVelho" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Porto Velho"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.manaus" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manaus"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.cuiaba" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuiabá"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.stockholm" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stockholm"
+          }
+        }
+      }
+    },
+    "dino.timeZone.city.prague" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prag"
+          }
+        }
+      }
+    },
+    "dino.timeZone.earlier" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ h tidigare"
+          }
+        }
+      }
+    },
+    "dino.timeZone.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "24-timmarsklocka"
+          }
+        }
+      }
+    },
+    "dino.timeZone.later" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ h senare"
+          }
+        }
+      }
+    },
+    "dino.timeZone.legend" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Förenklade tidszoner"
+          }
+        }
+      }
+    },
+    "dino.timeZone.reference" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angiven tid"
+          }
+        }
+      }
+    },
+    "dino.timeZone.replay" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spela upp tidsskillnaden igen"
+          }
+        }
+      }
+    },
+    "dino.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lär dig klockan med Dino"
+          }
+        }
+      }
+    },
+    "dino.train.arrival" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ankomst"
+          }
+        }
+      }
+    },
+    "dino.train.departure" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avgång"
+          }
+        }
+      }
+    },
+    "dino.train.one" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tåg 1"
+          }
+        }
+      }
+    },
+    "dino.train.transfer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Byte"
+          }
+        }
+      }
+    },
+    "dino.train.two" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tåg 2"
+          }
+        }
+      }
+    },
+    "dino.tryAgainLater" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fortsätt utforska!"
+          }
+        }
+      }
+    },
+    "dino.unlocked" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tillgänglig"
+          }
+        }
+      }
+    },
+    "dino.useMyClock" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Använd mina klockor"
+          }
+        }
+      }
+    },
+    "dino.useStandard" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Använd standardklockan"
+          }
+        }
+      }
+    },
+    "dino.wellDone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vilket äventyr!"
+          }
+        }
+      }
+    },
+    "dino.wholeHours" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hela timmar"
+          }
+        }
+      }
+    },
+    "dino.world.2.boss" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tuss, drömsaurien"
+          }
+        }
+      }
+    },
+    "dino.world.2.name" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sömnens dal"
+          }
+        }
+      }
+    },
+    "dino.world.2.skill" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Halvtimmar"
+          }
+        }
+      }
+    },
+    "dino.world.3.boss" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Magma, eldtriceratopsen"
+          }
+        }
+      }
+    },
+    "dino.world.3.name" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vulkanlandet"
+          }
+        }
+      }
+    },
+    "dino.world.3.skill" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kvartar"
+          }
+        }
+      }
+    },
+    "dino.world.4.boss" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Borgmästare Tick-Tack"
+          }
+        }
+      }
+    },
+    "dino.world.4.name" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klockbyn"
+          }
+        }
+      }
+    },
+    "dino.world.4.skill" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Steg om 10 minuter"
+          }
+        }
+      }
+    },
+    "dino.world.5.boss" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prisma, kristallväktaren"
+          }
+        }
+      }
+    },
+    "dino.world.5.name" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kristallgrottan"
+          }
+        }
+      }
+    },
+    "dino.world.5.skill" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Steg om 5 minuter"
+          }
+        }
+      }
+    },
+    "dino.world.6.boss" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neon, klockroboten"
+          }
+        }
+      }
+    },
+    "dino.world.6.name" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klockstaden"
+          }
+        }
+      }
+    },
+    "dino.world.6.skill" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enstaka minuter"
+          }
+        }
+      }
+    },
+    "dino.world.7.boss" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sandsvans, öknens väktare"
+          }
+        }
+      }
+    },
+    "dino.world.7.name" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öknen"
+          }
+        }
+      }
+    },
+    "dino.world.7.skill" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Läs av klockan och räkna med tid"
+          }
+        }
+      }
+    },
+    "dino.world.8.boss" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Professor Pendel"
+          }
+        }
+      }
+    },
+    "dino.world.8.name" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidsmaskinen"
+          }
+        }
+      }
+    },
+    "dino.world.8.skill" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombinera det du lärt dig om klockan"
+          }
+        }
+      }
+    },
+    "dino.world.9.boss" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kapten Timglas"
+          }
+        }
+      }
+    },
+    "dino.world.9.name" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidspiraterna"
+          }
+        }
+      }
+    },
+    "dino.world.9.skill" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Svårare tidsberäkningar"
+          }
+        }
+      }
+    },
+    "dino.world.10.boss" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kung Chronos"
+          }
+        }
+      }
+    },
+    "dino.world.10.name" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidsslottet"
+          }
+        }
+      }
+    },
+    "dino.world.10.skill" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allt om klockan"
+          }
+        }
+      }
+    },
+    "dino.worldComplete" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Världen klar!"
+          }
+        }
+      }
+    },
+    "dino.worldNumber %lld" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Värld %lld"
+          }
+        }
+      }
+    },
+    "dino.worldOne" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VÄRLD 1"
+          }
+        }
+      }
+    },
+    "dino.worldTwo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Värld 2"
+          }
+        }
+      }
+    },
+    "dino.worldTwoSoon" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Värld 2 · Kommer snart"
+          }
+        }
+      }
+    },
+    "dino.yourAnswer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ditt svar"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
