@@ -10,13 +10,36 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 ENTRY = re.compile(r'^    ("(?:[^"\\]|\\.)*") : \{\n.*?^    \},?$', re.M | re.S)
-REGIONS = ("en-CA", "en-AU")
+REGIONS = ("en-CA", "en-AU", "en-US")
 REGIONAL_ENTRY = re.compile(r'^        "(?:' + "|".join(REGIONS) + r')" : \{\n.*?^        \},?\n', re.M | re.S)
 SPELLINGS = {"color": "colour", "colors": "colours", "gray": "grey"}
 PRACTICE_VERBS = {
     "dino.practice.description": ("Keep practicing", "Keep practising"),
     "dino.practice.start": ("Start practicing", "Start practising"),
     "dino.practice.time": ("Times to practice", "Times to practise"),
+}
+AMERICAN_COPY = {
+    "dino.appearance.castle.bandana": "Crown and jewelry",
+    "dino.example.rule.addTime": (
+        "Add the duration to the start time. Every 60 minutes makes another hour. "
+        "At midnight, start a new day."
+    ),
+    "dino.example.rule.dayPart": (
+        "With the standard settings, night starts at midnight, morning at 6:00 AM, "
+        "afternoon at noon, and evening at 6:00 PM."
+    ),
+    "dino.example.rule.read24Hour": (
+        "For hours above 12, subtract 12 and use PM. For example, 17:05 is 5:05 PM. "
+        "12:00 is noon and 00:00 is midnight."
+    ),
+    "dino.example.rule.subtractTime": (
+        "Subtract the duration from the start time. If you go back past midnight, "
+        "continue on the previous day."
+    ),
+    "dino.expanded.flightTicket": "Plane ticket",
+    "dino.practice.backToLevels": "Back to the level list",
+    "dino.practice.question.read24Hour": "Read a 24-hour clock",
+    "dino.timeZone.city.washington": "Washington, DC",
 }
 AUSTRALIAN_COPY = {
     "dino.appearance.open": "Personalise your dino and clocks",
@@ -29,6 +52,8 @@ AUSTRALIAN_COPY = {
 
 
 def regional_text(region, key, text):
+    if region == "en-US":
+        return AMERICAN_COPY.get(key, text)
     if region == "en-AU" and key in AUSTRALIAN_COPY:
         return AUSTRALIAN_COPY[key]
 

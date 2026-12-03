@@ -5,6 +5,24 @@
       "comment" : "Short app name shown below the app icon on the Home Screen.",
       "extractionState" : "manual",
       "localizations" : {
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Time"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Time"
+          }
+        },
+        "en-US" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Time"
+          }
+        },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
@@ -191,18 +209,6 @@
             "value" : "Dino Rellotge"
           }
         },
-        "en-CA" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dino Time"
-          }
-        },
-        "en-AU" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dino Time"
-          }
-        },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
@@ -297,6 +303,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ଡିନୋ ଘଡ଼ି"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Orasan"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дино Сат"
           }
         }
       }
@@ -305,6 +323,24 @@
       "comment" : "Localized short bundle name.",
       "extractionState" : "manual",
       "localizations" : {
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Time"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Time"
+          }
+        },
+        "en-US" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Time"
+          }
+        },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
@@ -491,18 +527,6 @@
             "value" : "Dino Rellotge"
           }
         },
-        "en-CA" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dino Time"
-          }
-        },
-        "en-AU" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dino Time"
-          }
-        },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
@@ -598,12 +622,48 @@
             "state" : "translated",
             "value" : "ଡିନୋ ଘଡ଼ି"
           }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dino Orasan"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дино Сат"
+          }
         }
       }
     },
     "NSGKFriendListUsageDescription" : {
       "extractionState" : "manual",
       "localizations" : {
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show the progress and stars of friends who allow Game Center access."
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show the progress and stars of friends who allow Game Center access."
+          }
+        },
+        "en-US" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show the progress and stars of friends who allow Game Center access."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Makikita ang progreso at mga bituin ng mga kaibigang pumayag na magbigay ng access sa Game Center."
+          }
+        },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
@@ -790,18 +850,6 @@
             "value" : "Mostra el progrés i les estrelles dels amics que donen permís al Game Center."
           }
         },
-        "en-CA" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Show the progress and stars of friends who allow Game Center access."
-          }
-        },
-        "en-AU" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Show the progress and stars of friends who allow Game Center access."
-          }
-        },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
@@ -896,6 +944,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Game Center ପାଇଁ ଅନୁମତି ଦେଇଥିବା ସାଙ୍ଗମାନଙ୍କ ପ୍ରଗତି ଓ ତାରା ଦେଖାନ୍ତୁ।"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Прикажи напредак и звездице пријатеља који дозволе приступ преко Game Center-а."
           }
         }
       }

@@ -357,6 +357,54 @@ struct SpokenWordSlot: Sendable {
 }
 
 extension SpokenTimeLanguage {
+    static let filipino = Self(
+        code: "fil", hours: ["alas-dose", "ala-una", "alas-dos", "alas-tres", "alas-kuwatro", "alas-singko",
+                             "alas-seis", "alas-siyete", "alas-otso", "alas-nuwebe", "alas-diyes", "alas-onse"],
+        slots: [
+            .hour(title: "Oras"),
+            .words(.init(id: "minutes", title: "Minuto", choiceIDs: (1..<60).map { "m\($0)" },
+                         words: ["m15": "y kinse", "m30": "y medya"], minuteValues: ["m1": 1]))
+        ],
+        minuteWord: { "at \(filipinoCount($0, unit: "minuto"))" },
+        rule: { minute in
+            switch minute {
+            case 0:
+                .init(tokens: ["@", "-"], referenceMinute: 0, region: .whole)
+            case 15:
+                .init(tokens: ["@", "m15"], referenceMinute: 0, region: .past, relation: "y kinse", scaleLabel: "¼")
+            case 30:
+                .init(tokens: ["@", "m30"], referenceMinute: 0, region: .half, relation: "y medya", scaleLabel: "½")
+            default:
+                .init(tokens: ["@", "m\(minute)"], referenceMinute: 0, region: .past, relation: "pagkalipas")
+            }
+        },
+        tileStyle: .init(wrapsCompactWords: true),
+        omitsUnusedSlots: true
+    )
+
+    private static let filipinoNumbers = [
+        "sero", "isa", "dalawa", "tatlo", "apat", "lima", "anim", "pito", "walo", "siyam", "sampu",
+        "labing-isa", "labindalawa", "labintatlo", "labing-apat", "labinlima", "labing-anim",
+        "labimpito", "labingwalo", "labinsiyam"
+    ]
+    private static let filipinoTens = ["dalawampu", "tatlumpu", "apatnapu", "limampu", "animnapu",
+                                       "pitumpu", "walumpu", "siyamnapu"]
+
+    static func filipinoCount(_ number: Int, unit: String) -> String {
+        let word: String
+        switch number {
+        case 0..<20:
+            word = filipinoNumbers[number]
+        case 20..<100:
+            let tens = filipinoTens[number / 10 - 2]
+            word = number.isMultiple(of: 10) ? tens : "\(tens)’t \(filipinoNumbers[number % 10])"
+        default:
+            return "\(number) \(unit)"
+        }
+        let linker = word.hasSuffix("m") || word.hasSuffix("t") ? " na " : "ng "
+        return word + linker + unit
+    }
+
     static let malay = Self(
         code: "ms", hours: ([12] + Array(1...11)).map { "pukul \(malayNumber($0))" },
         slots: [
@@ -1747,6 +1795,77 @@ extension SpokenTimeLanguage {
     static func croatianDigitalTime(_ time: ClockTime) -> String {
         let hour = croatianHours(time.hour)
         return time.minute == 0 ? hour : "\(hour) i \(croatianMinutes(time.minute))"
+    }
+
+    static let serbian = Self(
+        code: "sr", hours: (0..<12).map { serbianNumber($0 == 0 ? 12 : $0) },
+        slots: [
+            .words(.init(id: "before", title: "Део сата", choiceIDs: ["half"] + (1...15).map { "m\($0)" },
+                         words: ["half": "пола"], minuteValues: ["half": 30])),
+            .hour(title: "Сати"),
+            .words(.init(id: "after", title: "Минути", choiceIDs: serbianPastMinutes.map { "m\($0)" },
+                         words: Dictionary(uniqueKeysWithValues: serbianPastMinutes.map {
+                             ("m\($0)", "и \(serbianMinutes($0))")
+                         }), minuteValues: ["m1": 1]))
+        ],
+        minuteWord: { "\(serbianMinutes($0)) до" },
+        rule: { minute in
+            switch minute {
+            case 0:
+                return .init(tokens: ["-", "@", "-"], referenceMinute: 0, region: .whole)
+            case 30:
+                return .init(tokens: ["half", "+", "-"], referenceMinute: 30, region: .half, scaleLabel: "пола")
+            case 45...59:
+                return .init(tokens: ["m\(60 - minute)", "+", "-"], referenceMinute: 60, region: .to, relation: "до")
+            default:
+                return .init(tokens: ["-", "@", "m\(minute)"], referenceMinute: 0, region: .past, relation: "и")
+            }
+        },
+        tileStyle: .init(wrapsCompactWords: true),
+        inflectHour: { hour, rule in
+            guard rule.namedHourOffset == 0, let index = serbianNumbers.firstIndex(of: hour) else { return hour }
+            return serbianHours(index)
+        },
+        omitsUnusedSlots: true,
+        instructionKey: { $0.region == .half ? "dino.question.sayTime.aroundHalf" : nil }
+    )
+
+    private static let serbianPastMinutes = (1..<45).filter { $0 != 30 }
+    private static let serbianNumbers = ["нула", "један", "два", "три", "четири", "пет", "шест", "седам", "осам", "девет",
+                                        "десет", "једанаест", "дванаест", "тринаест", "четрнаест", "петнаест",
+                                        "шеснаест", "седамнаест", "осамнаест", "деветнаест"]
+    private static let serbianTens = ["двадесет", "тридесет", "четрдесет", "педесет"]
+
+    private static func serbianNumber(_ value: Int, fallback: String? = nil) -> String {
+        switch value {
+        case 0..<20: return serbianNumbers[value]
+        case 20..<60:
+            let tens = serbianTens[value / 10 - 2]
+            let ones = value % 10
+            return ones == 0 ? tens : "\(tens) \(serbianNumbers[ones])"
+        default: return fallback ?? String(value)
+        }
+    }
+
+    static func serbianHours(_ value: Int, number: String? = nil) -> String {
+        let unit: String
+        switch (value % 100, value % 10) {
+        case (11...14, _): unit = "сати"
+        case (_, 1): unit = "сат"
+        case (_, 2...4): unit = "сата"
+        default: unit = "сати"
+        }
+        return "\(serbianNumber(value, fallback: number)) \(unit)"
+    }
+
+    static func serbianMinutes(_ value: Int, number: String? = nil) -> String {
+        let singular = value % 10 == 1 && value % 100 != 11
+        return "\(serbianNumber(value, fallback: number)) \(singular ? "минут" : "минута")"
+    }
+
+    static func serbianDigitalTime(_ time: ClockTime) -> String {
+        let hour = serbianHours(time.hour)
+        return time.minute == 0 ? hour : "\(hour) и \(serbianMinutes(time.minute))"
     }
 
     static let finnish = Self(

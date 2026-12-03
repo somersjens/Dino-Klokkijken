@@ -8173,6 +8173,11 @@ final class DinoUITests: XCTestCase {
                                   title: "Uredi svog Dina", settings: "Postavke")
     }
 
+    func testSerbianOnboardingAndStoredLanguage() {
+        assertLocalizedOnboarding("sr-Cyrl-RS", locale: "sr_Cyrl_RS", code: "sr",
+                                  title: "Уреди свог Дина", settings: "Подешавања", searchForLanguage: true)
+    }
+
     private func assertLocalizedOnboarding(_ deviceLanguage: String, locale: String, code: String,
                                          title: String, settings: String, searchForLanguage: Bool = false) {
         let settingsTitles = app.staticTexts.matching(identifier: "settings.title")
@@ -8421,6 +8426,17 @@ final class DinoUITests: XCTestCase {
     func testCroatianQuarterTilesAndFeedback() {
         assertLocalizedWordTiles("hr-HR", locale: "hr_HR", code: "hr", hourTitle: "Sati",
                                  title: "Složi rečenicu koja opisuje vrijeme na satu", time: .quarter)
+    }
+
+    func testSerbianQuarterTilesAndFeedback() throws {
+        let configuration = DinoPracticeConfiguration(time: .quarter, order: .specific(.sayTime))
+        let questionSeed = try XCTUnwrap((1...100).map(UInt64.init).first { seed in
+            var generator = DinoPracticeGenerator(configuration: configuration, seed: seed, language: "sr")
+            return generator.next(index: 0).target.minute == 45
+        })
+        assertLocalizedWordTiles("sr-Cyrl-RS", locale: "sr_Cyrl_RS", code: "sr", hourTitle: "Сати",
+                                 title: "Састави реченицу која описује време на сату", questionSeed: questionSeed,
+                                 firstSlotTitle: "Део сата", time: .quarter)
     }
 
     func testItalianQuarterTilesAndFeedback() {
@@ -9345,6 +9361,43 @@ final class DinoUITests: XCTestCase {
         tap("settings.language")
         tap("language.system")
         waitUntilLabel("settings.title", equals: "الإعدادات", timeout: 16)
+    }
+
+    func testAmericanEnglishFollowsSystemLanguage() {
+        app.launchEnvironment["DINO_TEST_COMPLETED_WORLDS"] = "0"
+        app.launchEnvironment["DINO_TEST_PRACTICE_TYPE"] = "timeZone"
+        app.launchEnvironment["DINO_TEST_PRACTICE_TIME"] = "whole"
+        launchUsingDeviceLanguage("en-US", locale: "en_US", force24Hours: false)
+        waitUntilLabel("question.timeZone.originName", equals: "Washington, DC", timeout: 10)
+        waitUntilLabel("question.timeZone.destinationName", equals: "Chicago", timeout: 10)
+        let time = app.staticTexts["question.timeZone.referenceTime"].label
+        XCTAssertTrue(time.hasSuffix("AM") || time.hasSuffix("PM"))
+    }
+
+    func testAmericanEnglishSelectionPersists() {
+        launchUsingDeviceLanguage("nl-NL", locale: "nl_NL")
+        onboard()
+        openSettings()
+        tap("settings.language")
+        XCTAssertEqual(app.buttons["language.option.en-US"].label, "English (U.S.)")
+        tap("language.option.en-US")
+        waitUntilLabel("settings.title", equals: "Settings", timeout: 15)
+        app.terminate()
+        app.launch()
+        openSettings()
+        XCTAssertTrue(app.buttons["settings.language"].label.contains("English (U.S.)"))
+    }
+
+    func testAmericanEnglishExplains24HourClock() {
+        app.launchEnvironment["DINO_TEST_COMPLETED_WORLDS"] = "0"
+        app.launchEnvironment["DINO_TEST_PRACTICE_TYPE"] = "read24Hour"
+        app.launchEnvironment["DINO_TEST_PRACTICE_TIME"] = "fiveMinutes"
+        launchUsingDeviceLanguage("en-US", locale: "en_US", force24Hours: false)
+        tap("question.example")
+        let explanation = app.staticTexts["demo.24Hour.conversion"]
+        XCTAssertTrue(explanation.waitForExistence(timeout: 5))
+        XCTAssertTrue(explanation.label.contains("17:05 is 5:05 PM"))
+        XCTAssertTrue(explanation.label.contains("12:00 is noon and 00:00 is midnight"))
     }
 
     func testCanadianEnglishShowsRegionalAndSharedCopy() {

@@ -228,6 +228,20 @@ struct DinoTimeZoneJourney: Equatable, Sendable {
               timeZoneID: "Europe/Zagreb", latitude: 45.81, longitude: 15.98)
     ]
 
+    static let belgrade = DinoCapital(id: "belgrade", dutchName: "Belgrado", englishName: "Belgrade",
+                                      countryCode: "SRB", timeZoneID: "Europe/Belgrade",
+                                      latitude: 44.82, longitude: 20.46)
+
+    // Familiar cities in the Central, Mountain and Pacific time zones.
+    static let americanCities: [DinoCapital] = [
+        .init(id: "chicago", dutchName: "Chicago", englishName: "Chicago", countryCode: "USA",
+              timeZoneID: "America/Chicago", latitude: 41.88, longitude: -87.63),
+        .init(id: "denver", dutchName: "Denver", englishName: "Denver", countryCode: "USA",
+              timeZoneID: "America/Denver", latitude: 39.74, longitude: -104.99),
+        .init(id: "losAngeles", dutchName: "Los Angeles", englishName: "Los Angeles", countryCode: "USA",
+              timeZoneID: "America/Los_Angeles", latitude: 34.05, longitude: -118.24)
+    ]
+
     // Provincial capitals offer nearby examples and Newfoundland's half-hour offset from Ottawa.
     static let canadianCapitals: [DinoCapital] = [
         .init(id: "halifax", dutchName: "Halifax", englishName: "Halifax", countryCode: "CAN", timeZoneID: "America/Halifax", latitude: 44.65, longitude: -63.58),

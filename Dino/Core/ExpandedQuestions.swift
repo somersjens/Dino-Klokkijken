@@ -745,6 +745,17 @@ struct DinoTimeVocabulary: Sendable {
         decimalZoneHours: true, digitalDurationSeparator: "."
     )
 
+    static let filipino = Self(
+        dayPartSuffixes: [.night: "ng madaling-araw", .morning: "ng umaga", .afternoon: "ng hapon", .evening: "ng gabi"],
+        spokenHours: { count, _ in SpokenTimeLanguage.filipinoCount(count, unit: "oras") },
+        spokenMinutes: { count, _ in SpokenTimeLanguage.filipinoCount(count, unit: "minuto") },
+        joinSpokenUnits: { "\($0) at \($1)" },
+        shortHours: { "\($0) h" }, shortMinutes: { "\($0) min" },
+        zoneUnit: "oras", atlasZoneUnit: "h",
+        digitalQuestionsIncludeDayPart: true, decimalZoneHours: true,
+        midnightSuffix: "ng hatinggabi", noonSuffix: "ng tanghali"
+    )
+
     static let malay = Self(
         dayPartSuffixes: [.night: "malam", .morning: "pagi", .afternoon: "tengah hari", .evening: "petang"],
         spokenHours: { "\($1) jam" }, spokenMinutes: { "\($1) minit" },
@@ -1018,6 +1029,16 @@ struct DinoTimeVocabulary: Sendable {
         shortHours: { "\($0)\u{00A0}h" }, shortMinutes: { "\($0)\u{00A0}min" },
         zoneUnit: "h", atlasZoneUnit: "h", shortHoursColumnWidth: 32,
         formalClockTime: { SpokenTimeLanguage.croatianDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
+    static let serbian = Self(
+        dayPartSuffixes: [.night: "ноћу", .morning: "ујутру", .afternoon: "поподне", .evening: "увече"],
+        spokenHours: { SpokenTimeLanguage.serbianHours($0, number: $1) },
+        spokenMinutes: { SpokenTimeLanguage.serbianMinutes($0, number: $1) },
+        joinSpokenUnits: { "\($0) и \($1)" },
+        shortHours: { "\($0)\u{00A0}h" }, shortMinutes: { "\($0)\u{00A0}min" },
+        zoneUnit: "h", atlasZoneUnit: "h", shortHoursColumnWidth: 32,
+        formalClockTime: { SpokenTimeLanguage.serbianDigitalTime($0) },
         decimalZoneHours: true, unitSpacing: "\u{00A0}"
     )
     static let finnish = Self(

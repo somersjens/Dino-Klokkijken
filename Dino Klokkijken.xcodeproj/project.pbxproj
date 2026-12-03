@@ -422,6 +422,7 @@
 				en,
 				nl,
 				de,
+				"en-US",
 				"en-CA",
 				"en-AU",
 				ar,
@@ -467,6 +468,9 @@
 				tr,
 				vi,
 				ms,
+				pl,
+				fil,
+				sr,
 			);
 			mainGroup = F951E627307BE01100FF04C4;
 			minimizedProjectReferenceProxies = 1;

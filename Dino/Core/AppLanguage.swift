@@ -60,6 +60,10 @@ struct AppLanguage: Identifiable, Hashable, Sendable {
         inheritedBundles: [], formatLocale: "en", dateLocale: "en-GB", voiceLocale: "en-GB",
         timeZoneOrigin: "london", privacyFragment: "en", spokenTime: .english, timeVocabulary: .english,
         localDigitalClock: false)
+    static let americanEnglish = AppLanguage(code: "en-US", displayName: "English (U.S.)", flag: "🇺🇸", bundleCode: "en-US",
+        inheritedBundles: [], formatLocale: "en-US", dateLocale: "en-US", voiceLocale: "en-US",
+        timeZoneOrigin: "washington", privacyFragment: "en", spokenTime: .english, timeVocabulary: .english,
+        regionalTimeZoneCapitals: DinoTimeZoneJourney.americanCities, teaches24HourConversion: true)
     static let dutch = AppLanguage(code: "nl", displayName: "Nederlands", flag: "🇳🇱", bundleCode: "nl",
         inheritedBundles: [], formatLocale: "nl", dateLocale: "nl-NL", voiceLocale: "nl-NL",
         timeZoneOrigin: "amsterdam", privacyFragment: "nl", spokenTime: .dutch, timeVocabulary: .dutch,
@@ -220,6 +224,10 @@ struct AppLanguage: Identifiable, Hashable, Sendable {
         inheritedBundles: [], formatLocale: "hr-HR", dateLocale: "hr-HR", voiceLocale: "hr-HR",
         timeZoneOrigin: "zagreb", privacyFragment: "en", spokenTime: .croatian, timeVocabulary: .croatian,
         regionalTimeZoneCapitals: DinoTimeZoneJourney.croatianCapitals)
+    static let serbian = AppLanguage(code: "sr", displayName: "Српски", flag: "🇷🇸", bundleCode: "sr",
+        inheritedBundles: [], formatLocale: "sr-Cyrl-RS", dateLocale: "sr-Cyrl-RS", voiceLocale: "sr-RS",
+        timeZoneOrigin: "belgrade", privacyFragment: "en", spokenTime: .serbian, timeVocabulary: .serbian,
+        regionalTimeZoneCapitals: [DinoTimeZoneJourney.belgrade], interfaceLocale: "sr-Cyrl-RS")
     static let finnish = AppLanguage(code: "fi", displayName: "Suomi", flag: "🇫🇮", bundleCode: "fi",
         inheritedBundles: [], formatLocale: "fi-FI", dateLocale: "fi-FI", voiceLocale: "fi-FI",
         timeZoneOrigin: "helsinki", privacyFragment: "en", spokenTime: .finnish, timeVocabulary: .finnish,
@@ -257,6 +265,11 @@ struct AppLanguage: Identifiable, Hashable, Sendable {
         regionalTimeZoneCapitals: [DinoTimeZoneJourney.kualaLumpur] + DinoTimeZoneJourney.asiaPacificCapitals
             + DinoTimeZoneJourney.australianCapitals,
         regionalTimeZoneMinimum: 30, defaultDayPartSchedule: .init(night: 19, morning: 1, afternoon: 12, evening: 14))
+    static let filipino = AppLanguage(code: "fil", displayName: "Filipino", flag: "🇵🇭", bundleCode: "fil",
+        inheritedBundles: [], formatLocale: "fil-PH", dateLocale: "fil-PH", voiceLocale: "fil-PH",
+        timeZoneOrigin: "manila", privacyFragment: "en", spokenTime: .filipino, timeVocabulary: .filipino,
+        regionalTimeZoneCapitals: DinoTimeZoneJourney.asiaPacificCapitals + DinoTimeZoneJourney.australianCapitals,
+        regionalTimeZoneMinimum: 30, interfaceLocale: "fil-PH")
     static let turkish = AppLanguage(code: "tr", displayName: "Türkçe", flag: "🇹🇷", bundleCode: "tr",
         inheritedBundles: [], formatLocale: "tr-TR", dateLocale: "tr-TR", voiceLocale: "tr-TR",
         timeZoneOrigin: "ankara", privacyFragment: "en", spokenTime: .turkish, timeVocabulary: .turkish)
@@ -270,12 +283,12 @@ struct AppLanguage: Identifiable, Hashable, Sendable {
         regionalTimeZoneCapitals: DinoTimeZoneJourney.indonesianCities + DinoTimeZoneJourney.asiaPacificCapitals
             + DinoTimeZoneJourney.pakistaniCapitals + DinoTimeZoneJourney.australianCapitals,
         regionalTimeZoneMinimum: 30)
-    static let all = [dutch, english, finnish, german, canadianEnglish, australianEnglish, saudiArabic, japanese, indonesian,
+    static let all = [dutch, english, americanEnglish, finnish, german, canadianEnglish, australianEnglish, saudiArabic, japanese, indonesian,
                       korean, thai, simplifiedChinese, traditionalChinese, hebrew, pakistaniUrdu, hindi, bangla, gujarati, malayalam,
                       kannada, marathi, odia, punjabi, tamil, telugu, french, canadianFrench, italian, spanish,
                       mexicanSpanish, europeanPortuguese, brazilianPortuguese, catalan, czech, slovak, danish,
-                      norwegianBokmal, swedish, croatian, slovenian, greek, hungarian, romanian, russian, ukrainian,
-                      turkish, vietnamese, malay]
+                      norwegianBokmal, swedish, croatian, serbian, slovenian, greek, hungarian, romanian, russian, ukrainian,
+                      turkish, vietnamese, malay, filipino]
     private static let byCode = Dictionary(uniqueKeysWithValues: all.map { ($0.code, $0) })
 
     static func named(_ identifier: String) -> Self? {

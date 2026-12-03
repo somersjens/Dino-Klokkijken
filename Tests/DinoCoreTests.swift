@@ -152,6 +152,11 @@ struct DinoCoreTests {
     }
 
     static func main() async {
+        if CommandLine.arguments.contains("--filipino-localization") {
+            testFilipinoLocalization()
+            print("PASS: \(checks) Filipino localization checks.")
+            return
+        }
         if CommandLine.arguments.contains("--malay-localization") {
             testMalayLocalization()
             print("PASS: \(checks) Malay localization checks.")
@@ -267,6 +272,11 @@ struct DinoCoreTests {
             print("PASS: \(checks) Croatian localization checks.")
             return
         }
+        if CommandLine.arguments.contains("--serbian-localization") {
+            testSerbianLocalization()
+            print("PASS: \(checks) Serbian localization checks.")
+            return
+        }
         if CommandLine.arguments.contains("--italian-localization") {
             testItalianLocalization()
             print("PASS: \(checks) Italian localization checks.")
@@ -372,6 +382,11 @@ struct DinoCoreTests {
             print("PASS: \(checks) Australian English localization checks.")
             return
         }
+        if CommandLine.arguments.contains("--american-localization") {
+            testAmericanEnglishLocalization()
+            print("PASS: \(checks) U.S. English localization checks.")
+            return
+        }
         if CommandLine.arguments.contains("--canadian-localization") {
             testCanadianLocalization()
             print("PASS: \(checks) Canadian English localization checks.")
@@ -385,6 +400,7 @@ struct DinoCoreTests {
         if CommandLine.arguments.contains("--localization") {
             testLocalizationBaseline()
             testLocalizationInfrastructure()
+            testAmericanEnglishLocalization()
             testSpokenTime()
             testIndonesianLocalization()
             print("PASS: \(checks) localization checks.")
@@ -577,6 +593,7 @@ struct DinoCoreTests {
         testSpokenTime()
         testLocalizationBaseline()
         testLocalizationInfrastructure()
+        testAmericanEnglishLocalization()
         testGermanLocalization()
         testCanadianLocalization()
         testAustralianLocalization()
@@ -607,6 +624,7 @@ struct DinoCoreTests {
         testBanglaLocalization()
         testMalayalamLocalization()
         testMalayLocalization()
+        testFilipinoLocalization()
         testTamilLocalization()
         testTeluguLocalization()
         testThaiLocalization()
@@ -621,6 +639,7 @@ struct DinoCoreTests {
         testVietnameseLocalization()
         testUkrainianLocalization()
         testCroatianLocalization()
+        testSerbianLocalization()
         testItalianLocalization()
         testFinnishLocalization()
         testFlightArrivals()
@@ -3013,6 +3032,90 @@ struct DinoCoreTests {
         return SpokenTimeCatalog.language(code: code).prompt(for: ClockTime(hour: hour, minute: minute), using: &rng).phrase
     }
 
+    static func testFilipinoLocalization() {
+        let profile = AppLanguage.filipino
+        let code = profile.code
+        expect(AppLanguage.named("fil-PH") == profile && AppLanguage.named("fil_Latn_PH") == profile
+               && profile.resourceCodes == ["fil", "en"] && !profile.runsRightToLeft,
+               "Filipino resolves to its own app resources")
+        let voice = DinoSpeechVoice(identifier: "fil", name: "Filipino", language: "fil-PH", quality: 1)
+        let english = DinoSpeechVoice(identifier: "en-PH", name: "English", language: "en-PH", quality: 3)
+        expect(DinoSpeechVoicePicker.preferredLanguageIdentifier(for: code) == "fil-PH"
+               && DinoSpeechVoicePicker.bestVoice(for: code, among: [english, voice]) == voice
+               && DinoSpeechVoicePicker.bestVoice(for: code, among: [english]) == nil,
+               "Filipino speech uses a matching voice when available")
+        for (hour, minute, words) in [
+            (1, 0, "ala-una"), (2, 1, "alas-dos at isang minuto"), (12, 15, "alas-dose y kinse"),
+            (14, 30, "alas-dos y medya"), (23, 45, "alas-onse at apatnapu’t limang minuto"),
+            (0, 59, "alas-dose at limampu’t siyam na minuto")
+        ] {
+            expect(spokenPhrase(code, hour: hour, minute: minute) == words, "Filipino clock wording at \(hour):\(minute)")
+        }
+        let midnight = ClockTime(hour: 0, minute: 0)
+        let noon = ClockTime(hour: 12, minute: 0)
+        expect(DinoTimeWords.digitalTimeInWords(midnight, language: code, dayPart: true) == "alas-dose ng hatinggabi"
+               && DinoTimeWords.digitalTimeInWords(noon, language: code, dayPart: true) == "alas-dose ng tanghali"
+               && DinoTimeWords.spokenDuration(65, language: code) == "isang oras at limang minuto"
+               && DinoTimeWords.zoneDifference(90, language: code) == "+1.5 oras",
+               "Filipino distinguishes midnight from noon and localizes time units")
+
+        var rng = SeededGenerator(seed: 42)
+        for hour in 0..<24 {
+            var phrases: Set<String> = []
+            for minute in 0..<60 {
+                let time = ClockTime(hour: hour, minute: minute)
+                let prompt = profile.spokenTime.prompt(for: time, using: &rng)
+                let hint = SpokenClockReadingHint(minute: minute, language: code)
+                expect(prompt.phrase == DinoTimeWords.time(time, language: code) && phrases.insert(prompt.phrase).inserted
+                       && prompt.accepts(prompt.correct) && hint.count == minute && hint.referenceMinute == 0
+                       && hint.spokenHour(for: hour) == (hour.isMultiple(of: 12) ? 12 : hour % 12),
+                       "Filipino tiles, speech and clock hints agree at \(time.digitalText)")
+            }
+        }
+        for date in [DinoTimeZoneJourney.atlasDate, DinoTimeZoneJourney.atlasDate.addingTimeInterval(181 * 86_400)] {
+            for difficulty in DinoTimeZoneDifficulty.allCases {
+                for step in [60, 30, 15, 10, 5, 1] {
+                    let journey = DinoTimeZoneJourney.generate(language: code, difficulty: difficulty,
+                                                               minuteStep: step, date: date, using: &rng)
+                    expect(journey.origin.id == "manila" && journey.origin.utcMinutes == 480
+                           && journey.offsetMinutes != 0 && journey.offsetMinutes.isMultiple(of: step),
+                           "Filipino time-zone questions start in Manila at every difficulty")
+                }
+            }
+        }
+
+        let root = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
+        func localizedStrings(_ filename: String) throws -> [String: String] {
+            let data = try Data(contentsOf: root.appendingPathComponent(filename))
+            let catalog = try JSONSerialization.jsonObject(with: data) as! [String: Any]
+            let entries = catalog["strings"] as! [String: [String: Any]]
+            return entries.compactMapValues { entry in
+                let languages = entry["localizations"] as? [String: [String: Any]]
+                let unit = languages?[code]?["stringUnit"] as? [String: String]
+                expect(unit?["state"] == "translated" && unit?["value"] != nil, "\(filename) has complete Filipino resources")
+                return unit?["value"]
+            }
+        }
+        let strings = try! localizedStrings("Localizable.xcstrings")
+        expect(try! localizedStrings("InfoPlist.xcstrings")["CFBundleDisplayName"] == "Dino Orasan",
+               "iOS uses the Filipino app name")
+        for kind in DinoPracticeQuestion.allCases {
+            for time in DinoPracticeTime.allCases {
+                var generator = DinoPracticeGenerator(configuration: .init(time: time, order: .specific(kind)),
+                                                      seed: 71, language: code, dayPartSchedule: profile.defaultDayPartSchedule)
+                let question = generator.next(index: 0)
+                let prompt = DinoQuestionPrompt.make(question: question, language: code, instructionKey: question.kind.instructionKey)
+                let spoken = prompt.spoken { strings[$0] ?? $0 }
+                expect(!spoken.contains("dino.") && !spoken.contains("$@") && !spoken.contains("%@"),
+                       "the Filipino prompt resolves for \(kind) and \(time)")
+                if let key = prompt.formatKey {
+                    expect(DinoQuestionPrompt.interpolated(strings[key] ?? key, arguments: prompt.arguments) != nil,
+                           "the Filipino prompt retains the arguments for \(key)")
+                }
+            }
+        }
+    }
+
     static func testMalayLocalization() {
         let profile = AppLanguage.malay
         let code = profile.code
@@ -3175,6 +3278,50 @@ struct DinoCoreTests {
                 }
             }
         }
+    }
+
+    static func testAmericanEnglishLocalization() {
+        let profile = AppLanguage.americanEnglish
+        let code = profile.code
+        expect(["en-US", "en_US", "en-Latn-US"].allSatisfy { AppLanguage.named($0) == profile }
+               && profile.resourceCodes == ["en-US", "en"]
+               && AppLanguage.named("en") == .english && AppLanguage.named("en-GB") == .english
+               && AppLanguage.named("en-CA") == .canadianEnglish && AppLanguage.named("en-AU") == .australianEnglish,
+               "U.S. English resolves independently of the other English profiles")
+
+        let american = DinoSpeechVoice(identifier: "us", name: "American", language: "en-US", quality: 1)
+        let british = DinoSpeechVoice(identifier: "gb", name: "British", language: "en-GB", quality: 3)
+        expect(DinoSpeechVoicePicker.bestVoice(for: code, among: [british, american]) == american,
+               "the preferred voice is American English")
+        for (hour, clockHour, period) in [(0, "12", "AM"), (12, "12", "PM"), (17, "5", "PM")] {
+            let time = ClockTime(hour: hour, minute: 5)
+            let reading = time.digitalReading(notation: .twelve, languageCode: code)
+            expect(reading.hour == clockHour && reading.minute == "05" && reading.period == period
+                   && time.digitalReading(notation: .twentyFour, languageCode: code).text == time.digitalText,
+                   "the U.S. clock distinguishes noon, midnight and the 24-hour notation")
+        }
+        expect(profile.teaches24HourConversion, "the U.S. lesson explains conversion to the 12-hour clock")
+
+        let washington = DinoTimeZoneJourney.capitals.first { $0.id == "washington" }!
+        let utc = TimeZone(secondsFromGMT: 0)!
+        var rng = SeededGenerator(seed: 71)
+        for month in 1...12 {
+            let date = Calendar(identifier: .gregorian).date(from: .init(timeZone: utc, year: 2026, month: month, day: 15))!
+            for (city, offset) in zip(profile.regionalTimeZoneCapitals, [-60, -120, -180]) {
+                expect(DinoTimeZoneJourney(origin: washington, destination: city, date: date).offsetMinutes == offset,
+                       "Washington, DC and \(city.englishName) have the expected time difference in month \(month)")
+            }
+            for difficulty in DinoTimeZoneDifficulty.allCases {
+                for step in [1, 5, 10, 15, 30, 60] {
+                    let journey = DinoTimeZoneJourney.generate(language: code, difficulty: difficulty, minuteStep: step,
+                                                               date: date, using: &rng)
+                    expect(journey.origin == washington && journey.offsetMinutes != 0 && journey.offsetMinutes.isMultiple(of: step),
+                           "U.S. time-zone questions have a valid route from Washington, DC")
+                }
+            }
+        }
+        expect(DinoTimeZoneJourney.displayedDate(language: code, date: DinoTimeZoneJourney.atlasDate) == "January 15",
+               "the U.S. date places the month before the day")
     }
 
     static func testCanadianLocalization() {
@@ -6452,6 +6599,99 @@ struct DinoCoreTests {
                     expect(options.count >= 2 && options.allSatisfy { strings[$0.nameKey] != nil }
                            && journey.origin == origin && options.contains(journey.destination),
                            "Zagreb offers translated destinations for each difficulty and time family")
+                }
+            }
+        }
+    }
+
+    static func testSerbianLocalization() {
+        let profile = AppLanguage.serbian
+        let code = profile.code
+        expect(AppLanguage.named("sr_RS") == profile && AppLanguage.named("sr-Cyrl-RS") == profile
+               && profile.displayName == "Српски" && profile.resourceCodes == ["sr", "en"] && !profile.runsRightToLeft,
+               "Serbian Cyrillic resolves to its own left-to-right bundle")
+        expect((try? DinoNameValidator.validated("Ђорђе Његић").get()) == "Ђорђе Његић",
+               "Serbian Cyrillic letters are supported in names")
+
+        let serbian = DinoSpeechVoice(identifier: "sr", name: "Serbian", language: "sr-RS", quality: 1)
+        let croatian = DinoSpeechVoice(identifier: "hr", name: "Croatian", language: "hr-HR", quality: 2)
+        expect(DinoSpeechVoicePicker.bestVoice(for: code, among: [croatian, serbian]) == serbian
+               && DinoSpeechVoicePicker.bestVoice(for: code, among: [croatian]) == nil,
+               "Serbian questions require a matching speech voice")
+
+        let analog = [(0, "седам сати"), (1, "седам сати и један минут"), (2, "седам сати и два минута"),
+                      (15, "седам сати и петнаест минута"), (30, "пола осам"),
+                      (44, "седам сати и четрдесет четири минута"), (45, "петнаест минута до осам"),
+                      (59, "један минут до осам")]
+        for (minute, reading) in analog {
+            expect(DinoTimeWords.time(.init(hour: 7, minute: minute), language: code) == reading,
+                   "Serbian analog reading at 07:\(minute)")
+        }
+        expect(DinoTimeWords.time(.init(hour: 12, minute: 30), language: code) == "пола један"
+               && DinoTimeWords.time(.init(hour: 23, minute: 58), language: code) == "два минута до дванаест",
+               "Serbian relative readings wrap around the dial")
+
+        var rng = SeededGenerator(seed: 87)
+        for hour in 0..<24 {
+            for minute in 0..<60 {
+                let clock = ClockTime(hour: hour, minute: minute)
+                let hint = SpokenClockReadingHint(minute: minute, language: code)
+                let reference = minute == 30 ? 30 : minute >= 45 ? 60 : 0
+                let namedHour = (hour + (reference == 0 ? 11 : 12)) % 12 + 1
+                expect(hint.referenceMinute == reference && hint.spokenHour(for: hour) == namedHour
+                       && hint.count == abs(minute - reference), "Serbian clock hint agrees with the spoken reading")
+                let prompt = profile.spokenTime.prompt(for: clock, using: &rng)
+                expect(prompt.phrase == DinoTimeWords.time(clock, language: code) && prompt.accepts(prompt.correct)
+                       && prompt.slots.count == (minute == 0 ? 1 : 2), "Serbian answer tiles form the spoken reading")
+                for (index, slot) in prompt.slots.enumerated() {
+                    expect(Set(slot.choices.map(\.word)).count == 3, "Serbian answer tiles have distinct choices")
+                    for choice in slot.choices where choice.id != prompt.correct.choiceIDs[index] {
+                        var incorrect = prompt.correct.choiceIDs
+                        incorrect[index] = choice.id
+                        expect(!prompt.accepts(.init(choiceIDs: incorrect)), "Serbian tile distractors are incorrect")
+                    }
+                }
+            }
+        }
+
+        let digital = [(0, 0, "нула сати", "ноћу"), (6, 11, "шест сати и једанаест минута", "ујутру"),
+                       (17, 5, "седамнаест сати и пет минута", "поподне"), (21, 21, "двадесет један сат и двадесет један минут", "увече"),
+                       (22, 30, "двадесет два сата и тридесет минута", "увече")]
+        for (hour, minute, reading, dayPart) in digital {
+            let clock = ClockTime(hour: hour, minute: minute)
+            let full = clock.digitalReading(notation: .twentyFour, languageCode: code)
+            expect(full.text == clock.digitalText && full.period == nil
+                   && DinoTimeWords.digitalTimeInWords(clock, language: code) == reading
+                   && DinoTimeWords.dayPartSuffix(clock, language: code) == dayPart,
+                   "Serbian digital reading preserves the 24-hour time and local day part")
+        }
+        expect(DinoTimeWords.spokenDuration(62, language: code) == "један сат и два минута"
+               && DinoTimeWords.zoneDifference(-90, language: code) == "−1,5\u{00A0}h",
+               "Serbian elapsed times and decimal time-zone offsets")
+
+        let strings = localizedCatalog("Localizable.xcstrings", code: code)
+        let appStrings = localizedCatalog("InfoPlist.xcstrings", code: code)
+        expect(appStrings["CFBundleDisplayName"] == "Дино Сат" && appStrings["CFBundleName"] == "Дино Сат"
+               && appStrings["NSGKFriendListUsageDescription"]?.hasPrefix("Прикажи") == true
+               && strings["dino.settings"] == "Подешавања" && strings["dino.timeZone.city.belgrade"] == "Београд",
+               "Serbian system labels and game text load from the catalogs")
+        testLocalizedPracticeQuestions(code: code, strings: strings)
+
+        let origin = DinoTimeZoneJourney.belgrade
+        let winter = DinoTimeZoneJourney.atlasDate
+        let summer = Date(timeIntervalSince1970: 1_784_116_800) // 15 July 2026, 12:00 UTC
+        let newDelhi = DinoTimeZoneJourney.capitals.first { $0.id == "newDelhi" }!
+        expect(DinoTimeZoneJourney.displayedDate(language: code, date: winter) == "15. јануар"
+               && DinoTimeZoneJourney(origin: origin, destination: newDelhi, date: winter).offsetMinutes == 270
+               && DinoTimeZoneJourney(origin: origin, destination: newDelhi, date: summer).offsetMinutes == 210,
+               "Belgrade uses the Serbian date and the local seasonal offset")
+        for date in [winter, summer] {
+            for difficulty in DinoTimeZoneDifficulty.allCases {
+                for step in [1, 5, 10, 15, 30, 60] {
+                    let journey = DinoTimeZoneJourney.generate(language: code, difficulty: difficulty, minuteStep: step,
+                                                               date: date, using: &rng)
+                    expect(journey.origin == origin && strings[journey.destination.nameKey] != nil,
+                           "Serbian time-zone questions start in Belgrade and name a translated destination")
                 }
             }
         }
