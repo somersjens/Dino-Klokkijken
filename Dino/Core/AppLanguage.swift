@@ -208,6 +208,10 @@ struct AppLanguage: Identifiable, Hashable, Sendable {
         inheritedBundles: [], formatLocale: "sk-SK", dateLocale: "sk-SK", voiceLocale: "sk-SK",
         timeZoneOrigin: "bratislava", privacyFragment: "en", spokenTime: .slovak, timeVocabulary: .slovak,
         regionalTimeZoneCapitals: DinoTimeZoneJourney.slovakCapitals)
+    static let polish = AppLanguage(code: "pl", displayName: "Polski", flag: "🇵🇱", bundleCode: "pl",
+        inheritedBundles: [], formatLocale: "pl-PL", dateLocale: "pl-PL", voiceLocale: "pl-PL",
+        timeZoneOrigin: "warsaw", privacyFragment: "en", spokenTime: .polish, timeVocabulary: .polish,
+        regionalTimeZoneCapitals: DinoTimeZoneJourney.polishCapitals)
     static let danish = AppLanguage(code: "da", displayName: "Dansk", flag: "🇩🇰", bundleCode: "da",
         inheritedBundles: [], formatLocale: "da-DK", dateLocale: "da-DK", voiceLocale: "da-DK",
         timeZoneOrigin: "copenhagen", privacyFragment: "en", spokenTime: .danish, timeVocabulary: .danish,
@@ -286,7 +290,7 @@ struct AppLanguage: Identifiable, Hashable, Sendable {
     static let all = [dutch, english, americanEnglish, finnish, german, canadianEnglish, australianEnglish, saudiArabic, japanese, indonesian,
                       korean, thai, simplifiedChinese, traditionalChinese, hebrew, pakistaniUrdu, hindi, bangla, gujarati, malayalam,
                       kannada, marathi, odia, punjabi, tamil, telugu, french, canadianFrench, italian, spanish,
-                      mexicanSpanish, europeanPortuguese, brazilianPortuguese, catalan, czech, slovak, danish,
+                      mexicanSpanish, europeanPortuguese, brazilianPortuguese, catalan, czech, slovak, polish, danish,
                       norwegianBokmal, swedish, croatian, serbian, slovenian, greek, hungarian, romanian, russian, ukrainian,
                       turkish, vietnamese, malay, filipino]
     private static let byCode = Dictionary(uniqueKeysWithValues: all.map { ($0.code, $0) })

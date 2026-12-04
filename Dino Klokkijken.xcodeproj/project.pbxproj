@@ -47,9 +47,9 @@
 		CF65DC853F33210C13C32356 /* Dino/Core/LevelConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 349A7C34F9172244294A0CFE /* Dino/Core/LevelConfiguration.swift */; };
 		CF7F3ACA697DBE04D5B1165A /* Dino/Views/Friends.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA69CB435385B9A4C726D862 /* Dino/Views/Friends.swift */; };
 		DA011126AD01000000000002 /* Dino/Core/DinoGameLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA011126AD01000000000001 /* Dino/Core/DinoGameLayout.swift */; };
+		DA0220261202000000000002 /* Dino/Views/AppStorePreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0220261202000000000001 /* Dino/Views/AppStorePreview.swift */; };
 		DA1A20261011000000000002 /* Dino/Views/JungleLandscape.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1A20261011000000000001 /* Dino/Views/JungleLandscape.swift */; };
 		DA1A20261011000000000004 /* Dino/Views/AdventureHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1A20261011000000000003 /* Dino/Views/AdventureHeader.swift */; };
-		DA0220261202000000000002 /* Dino/Views/AppStorePreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0220261202000000000001 /* Dino/Views/AppStorePreview.swift */; };
 		DA202026BD02000000000002 /* Dino/Views/ResultWorldScenery.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA202026BD02000000000001 /* Dino/Views/ResultWorldScenery.swift */; };
 		DA202026BD03000000000002 /* Dino/Views/ResultWorldPodium.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA202026BD03000000000001 /* Dino/Views/ResultWorldPodium.swift */; };
 		DB121026AB12000000000001 /* Dino/Core/DinoAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA121026AB12000000000001 /* Dino/Core/DinoAppearance.swift */; };
@@ -149,6 +149,7 @@
 		BC133C676EDB22A21DC494C7 /* Documentation/Acceptance.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Documentation/Acceptance.md; sourceTree = SOURCE_ROOT; };
 		D133564D7720CB902ED7C582 /* Dino/Views/AnalogClock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/AnalogClock.swift; sourceTree = SOURCE_ROOT; };
 		DA011126AD01000000000001 /* Dino/Core/DinoGameLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Core/DinoGameLayout.swift; sourceTree = SOURCE_ROOT; };
+		DA0220261202000000000001 /* Dino/Views/AppStorePreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/AppStorePreview.swift; sourceTree = SOURCE_ROOT; };
 		DA121026AB12000000000001 /* Dino/Core/DinoAppearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Core/DinoAppearance.swift; sourceTree = SOURCE_ROOT; };
 		DA121026AB12000000000002 /* Dino/Views/DinoAvatar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/DinoAvatar.swift; sourceTree = SOURCE_ROOT; };
 		DA121026AB12000000000003 /* Dino/Views/DinoPersonalizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/DinoPersonalizer.swift; sourceTree = SOURCE_ROOT; };
@@ -172,7 +173,6 @@
 		DA192026BD01000000000003 /* Dino/Resources/TimeZoneMap.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Dino/Resources/TimeZoneMap.json; sourceTree = SOURCE_ROOT; };
 		DA1A20261011000000000001 /* Dino/Views/JungleLandscape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/JungleLandscape.swift; sourceTree = SOURCE_ROOT; };
 		DA1A20261011000000000003 /* Dino/Views/AdventureHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/AdventureHeader.swift; sourceTree = SOURCE_ROOT; };
-		DA0220261202000000000001 /* Dino/Views/AppStorePreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/AppStorePreview.swift; sourceTree = SOURCE_ROOT; };
 		DA202026BD01000000000001 /* Dino/Views/DinoDesert.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/DinoDesert.swift; sourceTree = SOURCE_ROOT; };
 		DA202026BD02000000000001 /* Dino/Views/ResultWorldScenery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/ResultWorldScenery.swift; sourceTree = SOURCE_ROOT; };
 		DA202026BD03000000000001 /* Dino/Views/ResultWorldPodium.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dino/Views/ResultWorldPodium.swift; sourceTree = SOURCE_ROOT; };

@@ -12,13 +12,12 @@ struct DinoTimeZoneMap: View {
     let answer: ClockTime
     let showsAnswer: Bool
     var isDemonstration = false
-    var compactLayout = false
     var theme = ClockTheme.standard
+    var height: CGFloat? = nil
     var animatedOffset: Int? = nil
     var replay: (() -> Void)? = nil
     var replayCompletion = 0
 
-    private var labelSize: CGSize { demonstrationLayout.spacious ? CGSize(width: 200, height: 108) : CGSize(width: 132, height: 80) }
     private let originColor = Color(dinoHex: 0x25674C)
     private var destinationColor: Color {
         DinoTimeDirection.color(later: journey.offsetMinutes > 0, highContrast: highContrast)
@@ -33,9 +32,12 @@ struct DinoTimeZoneMap: View {
                 let viewport = DinoTimeZoneViewport(journey: journey, size: size)
                 let origin = viewport.point(journey.origin, size: size)
                 let destination = viewport.point(journey.destination, size: size)
+                let labelScale = min(1.35, max(1, size.width / 440), max(1, size.height / 190))
+                let preferredLabelSize = demonstrationLayout.spacious ? CGSize(width: 200, height: 108)
+                    : CGSize(width: 132 * labelScale, height: 80 * labelScale)
                 let labels = DinoTimeZoneLabelLayout(origin: origin, destination: destination, size: size,
-                                                      offsetMinutes: journey.offsetMinutes, cardSize: labelSize)
-                let labelWidth = labels.width
+                                                      offsetMinutes: journey.offsetMinutes, cardSize: preferredLabelSize)
+                let labelSize = CGSize(width: labels.width, height: preferredLabelSize.height)
                 let originLabel = labels.origin
                 let destinationLabel = labels.destination
                 ZStack(alignment: .topLeading) {
@@ -43,14 +45,16 @@ struct DinoTimeZoneMap: View {
                                    startPoint: .topLeading, endPoint: .bottomTrailing)
                     Canvas { context, canvasSize in
                         drawAtlas(context: &context, size: canvasSize, viewport: viewport)
-                        drawLeader(context: &context, from: origin, to: originLabel, labelWidth: labelWidth, color: originColor)
-                        drawLeader(context: &context, from: destination, to: destinationLabel, labelWidth: labelWidth, color: destinationColor)
+                        drawLeader(context: &context, from: origin, to: originLabel, labelSize: labelSize, color: originColor)
+                        drawLeader(context: &context, from: destination, to: destinationLabel, labelSize: labelSize, color: destinationColor)
                     }.accessibilityHidden(true).allowsHitTesting(false)
 
-                    cityLabel(journey.origin, time: theme.digitalReading(referenceTime, languageCode: code), isOrigin: true, width: labelWidth)
+                    cityLabel(journey.origin, time: theme.digitalReading(referenceTime, languageCode: code),
+                              isOrigin: true, size: labelSize, scale: labelScale)
                         .position(originLabel)
                         .accessibilityIdentifier("\(prefix).timeZone.origin")
-                    cityLabel(journey.destination, time: showsAnswer ? theme.digitalReading(answer, languageCode: code) : L("?"), isOrigin: false, width: labelWidth)
+                    cityLabel(journey.destination, time: showsAnswer ? theme.digitalReading(answer, languageCode: code) : L("?"),
+                              isOrigin: false, size: labelSize, scale: labelScale)
                         .position(destinationLabel)
                         .accessibilityIdentifier("\(prefix).timeZone.destination")
                     marker(color: originColor, target: false).position(origin)
@@ -62,7 +66,7 @@ struct DinoTimeZoneMap: View {
                     .stroke(highContrast ? DinoStyle.ink : Color(dinoHex: 0x83ADB4).opacity(0.65), lineWidth: highContrast ? 2 : 1)
                     .allowsHitTesting(false))
             }
-            .frame(height: demonstrationLayout.spacious ? min(400, demonstrationLayout.lessonHeight - 110) : isDemonstration ? 224 : compactLayout ? 184 : 252)
+            .frame(height: height ?? (demonstrationLayout.spacious ? min(400, demonstrationLayout.lessonHeight - 110) : 224))
             .accessibilityElement(children: .contain)
             .accessibilityIdentifier("\(prefix).timeZone.map")
     }
@@ -97,7 +101,7 @@ struct DinoTimeZoneMap: View {
         }
     }
 
-    private func cityLabel(_ capital: DinoCapital, time: String, isOrigin: Bool, width: CGFloat) -> some View {
+    private func cityLabel(_ capital: DinoCapital, time: String, isOrigin: Bool, size: CGSize, scale: CGFloat) -> some View {
         let color = isOrigin ? originColor : destinationColor
         let later = journey.offsetMinutes > 0
         let direction = DinoTimeDirection.color(later: later, highContrast: highContrast)
@@ -106,20 +110,20 @@ struct DinoTimeZoneMap: View {
         let name = capital.name(language: code) { L(key: $0) }
         return VStack(spacing: 2) {
             Text(verbatim: name)
-                .font(.system(size: demonstrationLayout.spacious ? 20 : 13, weight: .heavy, design: .rounded))
+                .font(.system(size: demonstrationLayout.spacious ? 20 : 13 * scale, weight: .heavy, design: .rounded))
                 .lineLimit(1).minimumScaleFactor(0.7)
                 .frame(maxWidth: .infinity)
-                .frame(height: demonstrationLayout.spacious ? 26 : 18)
+                .frame(height: demonstrationLayout.spacious ? 26 : 18 * scale)
                 .foregroundStyle(isOrigin ? color : direction)
                 .accessibilityIdentifier("\(prefix).timeZone.\(isOrigin ? "originName" : "destinationName")")
             Text(verbatim: time)
-                .font(.system(size: demonstrationLayout.spacious ? 32 : 23, weight: .heavy, design: .rounded)).monospacedDigit()
+                .font(.system(size: demonstrationLayout.spacious ? 32 : 23 * scale, weight: .heavy, design: .rounded)).monospacedDigit()
                 .lineLimit(1).minimumScaleFactor(0.55)
                 .foregroundStyle(isOrigin ? color : direction)
                 .numericTextTransition()
                 .accessibilityIdentifier("\(prefix).timeZone.\(isOrigin ? "referenceTime" : "targetTime")")
             Text(verbatim: offset)
-                .font(.system(size: demonstrationLayout.spacious ? 15 : 10, weight: .bold, design: .rounded))
+                .font(.system(size: demonstrationLayout.spacious ? 15 : 10 * scale, weight: .bold, design: .rounded))
                 .lineLimit(1).minimumScaleFactor(0.75)
                 .foregroundStyle(isOrigin ? color : direction)
                 .padding(.horizontal, isOrigin ? 0 : 6)
@@ -131,7 +135,7 @@ struct DinoTimeZoneMap: View {
         }
         .padding(.horizontal, 6)
         .padding(.vertical, 6)
-        .frame(width: width, height: labelSize.height)
+        .frame(width: size.width, height: size.height)
         .background(.white.opacity(0.96), in: RoundedRectangle(cornerRadius: 13))
         .overlay(RoundedRectangle(cornerRadius: 13).stroke(color.opacity(0.5), lineWidth: 1).allowsHitTesting(false))
         .accessibilityElement(children: .contain)
@@ -148,11 +152,11 @@ struct DinoTimeZoneMap: View {
         return String(format: L(key: later ? "dino.timeZone.later" : "dino.timeZone.earlier"), DinoTimeWords.zoneHours(difference, language: code))
     }
 
-    private func drawLeader(context: inout GraphicsContext, from point: CGPoint, to label: CGPoint, labelWidth: CGFloat, color: Color) {
+    private func drawLeader(context: inout GraphicsContext, from point: CGPoint, to label: CGPoint, labelSize: CGSize, color: Color) {
         var path = Path()
         path.move(to: point)
-        let bounds = CGRect(x: label.x - labelWidth / 2, y: label.y - labelSize.height / 2,
-                            width: labelWidth, height: labelSize.height)
+        let bounds = CGRect(x: label.x - labelSize.width / 2, y: label.y - labelSize.height / 2,
+                            width: labelSize.width, height: labelSize.height)
         path.addLine(to: CGPoint(x: min(bounds.maxX, max(bounds.minX, point.x)),
                                 y: min(bounds.maxY, max(bounds.minY, point.y))))
         context.stroke(path, with: .color(color.opacity(0.85)), style: StrokeStyle(lineWidth: 1.3, lineCap: .round))
@@ -232,9 +236,8 @@ struct DinoTimeZoneLesson: View {
     let answer: ClockTime
     let showsAnswer: Bool
     let isDemonstration: Bool
-    var compactLayout = false
     let theme: ClockTheme
-    let width: CGFloat
+    var height: CGFloat? = nil
     var explainsLive = false
     @State private var applied = 0
     @State private var replayCount = 0
@@ -245,7 +248,7 @@ struct DinoTimeZoneLesson: View {
     var body: some View {
         DinoTimeZoneMap(journey: journey, referenceTime: referenceTime,
                         answer: playsWalk ? resultTime : answer, showsAnswer: playsWalk || showsAnswer,
-                        isDemonstration: isDemonstration, compactLayout: compactLayout, theme: theme,
+                        isDemonstration: isDemonstration, theme: theme, height: height,
                         animatedOffset: playsWalk ? applied : nil,
                         replay: playsWalk ? { restart() } : nil, replayCompletion: walkCompletion)
         .task(id: stepIdentity) { await play() }

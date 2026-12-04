@@ -2232,6 +2232,135 @@ extension SpokenTimeLanguage {
         return time.minute == 0 ? hour : "\(hour) a \(czechMinutes(time.minute))"
     }
 
+    static let polish = Self(
+        code: "pl", hours: polishClockHours,
+        slots: [
+            .words(.init(id: "expression", title: "Sposób", choiceIDs: polishExpressionIDs,
+                         words: polishExpressionWords, minuteValues: polishExpressionMinutes)),
+            .hour(title: "Godzina")
+        ],
+        minuteWord: { polishNumber($0, feminine: true) },
+        rule: { minute in
+            switch minute {
+            case 0:
+                return .init(tokens: ["-", "@"], referenceMinute: 0, region: .whole)
+            case 15:
+                return .init(tokens: ["quarterPast", "@"], referenceMinute: 0, region: .past,
+                             relation: "po", scaleLabel: "kwadrans")
+            case 30:
+                return .init(tokens: ["half", "+"], referenceMinute: 0, region: .half,
+                             relation: "wpół", scaleLabel: "wpół")
+            case 45:
+                return .init(tokens: ["quarterTo", "+"], referenceMinute: 60, region: .to,
+                             relation: "za", scaleLabel: "kwadrans")
+            case 1..<30:
+                return .init(tokens: ["p\(minute)", "@"], referenceMinute: 0, region: .past, relation: "po")
+            default:
+                return .init(tokens: ["z\(60 - minute)", "+"], referenceMinute: 60, region: .to, relation: "za")
+            }
+        },
+        tileStyle: .init(wrapsCompactWords: true),
+        inflectHour: { hour, rule in
+            guard let index = polishClockHours.firstIndex(of: hour) else { return hour }
+            switch rule.region {
+            case .past, .half: return polishObliqueHours[index]
+            case .whole, .beforeHalf, .afterHalf, .to: return hour
+            }
+        },
+        omitsUnusedSlots: true,
+        instructionKey: { rule in
+            switch rule.region {
+            case .half: "dino.question.sayTime.aroundHalf"
+            case .past, .to: "dino.question.sayTime.aroundHour"
+            case .whole, .beforeHalf, .afterHalf: nil
+            }
+        }
+    )
+
+    private static let polishClockHours = [
+        "dwunasta", "pierwsza", "druga", "trzecia", "czwarta", "piąta",
+        "szósta", "siódma", "ósma", "dziewiąta", "dziesiąta", "jedenasta"
+    ]
+    private static let polishObliqueHours = [
+        "dwunastej", "pierwszej", "drugiej", "trzeciej", "czwartej", "piątej",
+        "szóstej", "siódmej", "ósmej", "dziewiątej", "dziesiątej", "jedenastej"
+    ]
+
+    private static let polishExpressionWords: [String: String] = {
+        var words = ["quarterPast": "kwadrans po", "quarterTo": "za kwadrans", "half": "wpół do"]
+        for minute in 1...29 where minute != 15 {
+            let count = polishNumber(minute, feminine: true)
+            words["p\(minute)"] = minute == 1 ? "minuta po" : "\(count) po"
+            words["z\(minute)"] = minute == 1 ? "za minutę" : "za \(count)"
+        }
+        return words
+    }()
+
+    private static let polishExpressionMinutes: [String: Int] = {
+        var values = ["quarterPast": 15, "quarterTo": 45, "half": 30]
+        for minute in 1...29 where minute != 15 {
+            values["p\(minute)"] = minute
+            values["z\(minute)"] = 60 - minute
+        }
+        return values
+    }()
+
+    private static let polishExpressionIDs = polishExpressionWords.keys.sorted()
+
+    static func polishNumber(_ value: Int, feminine: Bool) -> String {
+        let small = ["zero", "jeden", feminine ? "dwie" : "dwa", "trzy", "cztery", "pięć", "sześć", "siedem",
+                     "osiem", "dziewięć", "dziesięć", "jedenaście", "dwanaście", "trzynaście", "czternaście",
+                     "piętnaście", "szesnaście", "siedemnaście", "osiemnaście", "dziewiętnaście"]
+        if value < small.count { return small[value] }
+        let tens = ["dwadzieścia", "trzydzieści", "czterdzieści", "pięćdziesiąt"][value / 10 - 2]
+        let ones = value % 10
+        return ones == 0 ? tens : "\(tens) \(polishNumber(ones, feminine: feminine))"
+    }
+
+    static func polishHours(_ count: Int, number: String) -> String {
+        polishQuantity(count, number: number, one: "godzina", few: "godziny", many: "godzin")
+    }
+
+    static func polishMinutes(_ count: Int, number: String) -> String {
+        polishQuantity(count, number: number, one: "minuta", few: "minuty", many: "minut")
+    }
+
+    private static func polishQuantity(_ count: Int, number: String, one: String, few: String, many: String) -> String {
+        if count == 1 { return "jedna \(one)" }
+        if count == 2 { return "dwie \(few)" }
+        let tens = count % 10
+        let hundreds = count % 100
+        let form = (2...4).contains(tens) && !(12...14).contains(hundreds) ? few : many
+        return "\(number) \(form)"
+    }
+
+    static func polishDigitalHour(_ hour: Int) -> String {
+        switch hour {
+        case 0: return "zerowa"
+        case 1...12: return polishClockHours[hour % 12]
+        case 13: return "trzynasta"
+        case 14: return "czternasta"
+        case 15: return "piętnasta"
+        case 16: return "szesnasta"
+        case 17: return "siedemnasta"
+        case 18: return "osiemnasta"
+        case 19: return "dziewiętnasta"
+        case 20: return "dwudziesta"
+        case 21: return "dwudziesta pierwsza"
+        case 22: return "dwudziesta druga"
+        default: return "dwudziesta trzecia"
+        }
+    }
+
+    static func polishDigitalTime(_ time: ClockTime) -> String {
+        if time.hour == 0, time.minute == 0 { return "północ" }
+        if time.hour == 12, time.minute == 0 { return "południe" }
+        let hour = polishDigitalHour(time.hour)
+        guard time.minute != 0 else { return hour }
+        let minutes = polishNumber(time.minute, feminine: false)
+        return time.minute < 10 ? "\(hour) zero \(minutes)" : "\(hour) \(minutes)"
+    }
+
     static let catalan = Self(
         code: "ca", hours: (0..<12).map { catalanNumber($0 == 0 ? 12 : $0, feminine: true) },
         slots: [

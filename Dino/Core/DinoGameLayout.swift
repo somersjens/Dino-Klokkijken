@@ -56,11 +56,25 @@ struct DinoGameLayout {
     var compact: Bool { height < 400 }
     var horizontal: Bool { width > height * 1.25 }
 
+    private var hasIllustratedPrompt: Bool {
+        switch kind {
+        case .addTime, .subtractTime, .flightArrival, .daySchedule, .timeZone, .minutesBetween, .timeSequence:
+            return true
+        default:
+            return false
+        }
+    }
+
+    func titleFont(compactViewport: Bool, spaciousViewport: Bool) -> CGFloat {
+        guard hasIllustratedPrompt else { return spaciousViewport ? 38 : compactViewport ? 21 : 23 }
+        return compactViewport ? 19 : min(30, 20 + max(0, width - 320) / 48)
+    }
+
     // A lesson always reads top to bottom, in either orientation.
     var hasSideContext: Bool { false }
     var contextWidth: CGFloat { width }
     var answerWidth: CGFloat {
-        guard spacious else { return width }
+        guard spacious else { return kind.usesOptions && !horizontal ? min(width, 420) : width }
         switch kind {
         case .chooseDigital:
             return min(width, optionCount <= 2 ? 660 : 840)
@@ -92,11 +106,18 @@ struct DinoGameLayout {
         }
     }
 
+    var timeZoneAnswerHeight: CGFloat { spacious ? 80 : compact ? 54 : 62 }
+
+    func timeZoneMapHeight(width: CGFloat, availableHeight: CGFloat?) -> CGFloat {
+        let preferred = min(380, max(220, width * 0.65))
+        return max(146, min(preferred, availableHeight ?? preferred))
+    }
+
     /// Printed boards share a larger type and symbol scale while keeping their internal geometry.
     var contextMagnification: CGFloat {
         guard spacious else { return 1 }
         switch kind {
-        case .read24Hour, .minutesBetween, .timeZone, .addTime, .subtractTime, .flightArrival, .daySchedule:
+        case .read24Hour, .minutesBetween, .addTime, .subtractTime, .flightArrival, .daySchedule:
             return min(1.5, max(1.25, width / 620))
         default:
             return 1

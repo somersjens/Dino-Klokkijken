@@ -123,8 +123,8 @@ struct DinoExpandedQuestionView: View {
     var body: some View {
         let _ = deviceHourFormat.notation
         DinoQuestionComposition(layout: gameLayout, hasContext: hasContext, fitsAvailableHeight: !isDemonstration,
-                                sideBySide: paired24HourExample) {
-            context
+                                sideBySide: paired24HourExample) { contextHeight in
+            context(availableHeight: contextHeight)
         } answers: {
             switch q.kind {
             case .readDigital:
@@ -155,7 +155,7 @@ struct DinoExpandedQuestionView: View {
                 if isDemonstration {
                     demonstrationAnswer
                 } else if gameLayout.spacious {
-                    VStack(spacing: 16) {
+                    VStack(spacing: searchResultsPreview ? 26 : 16) {
                         responses
                         // Keep the answer buttons in place while the worked timeline appears.
                         dayPartExplanation
@@ -194,7 +194,7 @@ struct DinoExpandedQuestionView: View {
             .animation(reduceMotion ? nil : .easeInOut(duration: 0.45), value: showsDayPartExplanation)
     }
 
-    @ViewBuilder private var context: some View {
+    @ViewBuilder private func context(availableHeight contextHeight: CGFloat?) -> some View {
         switch q.kind {
         case .readDigital:
                 DinoTimeReadingClock(time: q.target, theme: theme,
@@ -210,13 +210,14 @@ struct DinoExpandedQuestionView: View {
                                       teaches24HourConversion: teaches24HourConversion)
         case .dayPart:
             VStack(spacing: 12) {
-                DigitalClock(time: q.target, theme: theme, fontSize: gameLayout.spacious ? 58 : 38)
+                DigitalClock(time: q.target, theme: theme, fontSize: gameLayout.spacious ? (searchResultsPreview ? 51 : 58) : 38)
                     .accessibilityIdentifier(isDemonstration ? "demo.targetClock" : "question.targetClock")
                 if showsDayPartExplanation && !gameLayout.spacious {
                     dayPartExplanation
                         .transition(reduceMotion ? .identity : .opacity.combined(with: .offset(y: 8)))
                 }
             }
+            .padding(.vertical, searchResultsPreview ? 12 : 0)
         case .spokenTime:
             EmptyView()
         case .trueFalse:
@@ -240,11 +241,13 @@ struct DinoExpandedQuestionView: View {
             }
         case .timeZone:
             if let journey = q.timeZoneJourney, let referenceTime = q.relatedTimes.first {
+                let mapWidth = min(contextWidth, 740)
                 DinoTimeZoneLesson(journey: journey, referenceTime: referenceTime, answer: q.target,
                                    showsAnswer: isDemonstration || session.showsCorrectResponse,
-                                   isDemonstration: isDemonstration, compactLayout: compactLayout,
-                                   theme: theme, width: contextWidth,
+                                   isDemonstration: isDemonstration, theme: theme,
+                                   height: isDemonstration ? nil : gameLayout.timeZoneMapHeight(width: mapWidth, availableHeight: contextHeight),
                                    explainsLive: session.showsWorkedExplanation)
+                    .frame(width: mapWidth)
             }
         case .addTime, .subtractTime:
             if let start = q.relatedTimes.first {
@@ -303,7 +306,7 @@ struct DinoExpandedQuestionView: View {
                     .anchorPreference(key: SequenceClockAnchors.self, value: .bounds) { [index: $0] }
                     .frame(width: horizontal ? cellWidth : nil)
                     .accessibilityIdentifier("\(sequencePrefix).sequence.clock.\(index)")
-                Image(systemName: horizontal ? "arrow.right" : "arrow.down")
+                Image(systemName: horizontal ? "arrow.forward" : "arrow.down")
                     .font(.system(size: horizontal ? 22 : isDemonstration ? 17 : 15, weight: .bold))
                     .foregroundStyle(sequenceBlue)
                     .frame(width: horizontal ? 24 : nil)
@@ -331,6 +334,7 @@ struct DinoExpandedQuestionView: View {
                                         label: "\(q.durationMinutes < 0 ? "−" : "+")\(DinoTimeWords.duration(abs(q.durationMinutes), language: code))",
                                         prefix: sequencePrefix, width: geometry.size.width,
                                         horizontal: horizontal, later: q.durationMinutes >= 0)
+                        .environment(\.layoutDirection, .leftToRight)
                 }.allowsHitTesting(false)
             }
         }
@@ -396,11 +400,12 @@ struct DinoExpandedQuestionView: View {
         let sequence = q.kind == .timeSequence
         let readsTimeInWords = [.readDigital, .read24Hour].contains(q.kind)
         let fontSize: CGFloat = gameLayout.spacious ? (readsTimeInWords && !searchResultsPreview ? 27 : 32) : 17
-        let layout = DinoAnswerTextLayout(titles: q.responses.map(responseTitle), width: cellWidth - 24,
+        let sideInset: CGFloat = searchResultsPreview && q.kind == .readDigital ? 18 : 12
+        let layout = DinoAnswerTextLayout(titles: q.responses.map(responseTitle), width: cellWidth - 2 * sideInset,
                                          fontSize: fontSize)
         let titleLines = layout.titles.map { $0.components(separatedBy: "\n").count }.max() ?? 1
-        let minimumHeight: CGFloat = gameLayout.spacious ? 106
-            : sequence ? 80 : [.minutesBetween, .timeZone].contains(q.kind) && compactLayout ? 62 : 74
+        let minimumHeight: CGFloat = q.kind == .timeZone && !isDemonstration ? gameLayout.timeZoneAnswerHeight
+            : gameLayout.spacious ? 106 : sequence ? 80 : q.kind == .minutesBetween && compactLayout ? 62 : 74
         return LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: spacing), count: columns), spacing: spacing) {
             ForEach(Array(q.responses.enumerated()), id: \.offset) { index, response in
                 let correct = (isDemonstration || session.showsCorrectResponse) && response == q.expectedAnswer
@@ -434,7 +439,8 @@ struct DinoExpandedQuestionView: View {
                                 .fixedSize(horizontal: false, vertical: true)
                                 .accessibilityLabel(Text(verbatim: responseText(response)))
                         }
-                    }.padding(12)
+                    }.padding(.horizontal, sideInset)
+                        .padding(.vertical, 12)
                         .frame(maxWidth: .infinity, minHeight: minimumHeight)
                         .modifier(ClockAnswerOutline(visible: correct || wrong, correct: correct))
                         .background(.white, in: RoundedRectangle(cornerRadius: 22))
@@ -936,7 +942,8 @@ private struct SequencePatternArcs: View {
         let clockEdge = max(start.x, end.x)
         let outerX = clockEdge + min(22, max(10, (width - clockEdge) * 0.2))
         let labelX = outerX + 4
-        let textWidth = max(1, width - labelX - 12)
+        let labelWidth = max(1, width - labelX - 16)
+        let labelPadding: CGFloat = 8
         let baseX = end.x + (pointed ? 9 : 0)
         let lineEnd = CGPoint(x: baseX, y: end.y)
         return ZStack(alignment: .topLeading) {
@@ -956,16 +963,16 @@ private struct SequencePatternArcs: View {
                 }.fill(blue)
             }
             Text(verbatim: label)
-                .font(.system(size: min(12, max(9, textWidth * 0.15)), weight: .heavy, design: .rounded))
+                .font(.system(size: min(12, max(9, (labelWidth - 2 * labelPadding) * 0.15)), weight: .heavy, design: .rounded))
                 .foregroundStyle(differenceInk)
                 .lineLimit(1)
                 .minimumScaleFactor(0.5)
-                .frame(width: textWidth)
-                .padding(.horizontal, 5)
+                .padding(.horizontal, labelPadding)
                 .padding(.vertical, 3)
                 .background(DinoTimeDirection.background(later: later, highContrast: highContrast), in: Capsule())
                 .overlay(Capsule().stroke(differenceInk.opacity(highContrast ? 1 : 0.35), lineWidth: highContrast ? 2 : 1))
                 .fixedSize(horizontal: false, vertical: true)
+                .frame(width: labelWidth, alignment: .leading)
                 .offset(x: labelX, y: (start.y + end.y) / 2 - 12)
                 .accessibilityHidden(prefix == "demo")
                 .accessibilityIdentifier("\(prefix).sequence.step.\(index)")

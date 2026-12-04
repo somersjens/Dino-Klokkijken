@@ -139,6 +139,24 @@ struct DinoCoreTests {
         let journey = DinoGameLayout(width: 880, height: 950, kind: .daySchedule, optionCount: 4)
         expect(journey.contextMagnification > 1 && journey.contextMagnification <= 1.5,
                "illustrated lessons enlarge as a unit")
+        let folded = DinoGameLayout(width: 568, height: 550, kind: .timeZone, optionCount: 4)
+        let unfolded = DinoGameLayout(width: 620, height: 500, kind: .timeZone, optionCount: 4)
+        let shortMap = DinoGameLayout(width: 600, height: 190, kind: .timeZone, optionCount: 4)
+        let tabletMap = DinoGameLayout(width: 840, height: 800, kind: .timeZone, optionCount: 4)
+        for map in [folded, unfolded, shortMap, tabletMap] {
+            expect(map.answerActionWidth == map.answerWidth, "the time-zone footer aligns with the answer grid")
+            expect(map.timeZoneAnswerHeight >= 44 && map.contextMagnification == 1,
+                   "time-zone maps and answer targets use native sizes")
+        }
+        expect(unfolded.answerWidth == 420 && shortMap.answerColumns() == 4,
+               "intermediate portrait keeps a compact grid and landscape keeps four choices on one row")
+        expect(unfolded.titleFont(compactViewport: false, spaciousViewport: false) < 28
+               && tabletMap.titleFont(compactViewport: false, spaciousViewport: true) == 30,
+               "long illustrated prompts grow gradually from phone to tablet")
+        expect(folded.timeZoneMapHeight(width: folded.width, availableHeight: 236) == 236
+               && shortMap.timeZoneMapHeight(width: shortMap.width, availableHeight: 100) == 146
+               && tabletMap.timeZoneMapHeight(width: 740, availableHeight: 500) == 380,
+               "the map uses the leftover height within its readable range")
         expect(DinoQuestionFeedbackTiming.revealDelay >= DinoQuestionFeedbackTiming.layout,
                "new explanation waits for the existing content to finish moving")
         expect(DinoQuestionFeedbackTiming.replacementFadeOut < DinoQuestionFeedbackTiming.revealDelay,
@@ -305,6 +323,11 @@ struct DinoCoreTests {
         if CommandLine.arguments.contains("--czech-localization") {
             testCzechLocalization()
             print("PASS: \(checks) Czech localization checks.")
+            return
+        }
+        if CommandLine.arguments.contains("--polish-localization") {
+            testPolishLocalization()
+            print("PASS: \(checks) Polish localization checks.")
             return
         }
         if CommandLine.arguments.contains("--catalan-localization") {
@@ -7058,6 +7081,139 @@ struct DinoCoreTests {
                     expect(destinations.count >= 2 && destinations.allSatisfy { strings[$0.nameKey] != nil }
                            && journey.origin == origin && destinations.contains(journey.destination),
                            "Bratislava offers localized destinations on every difficulty and time grid")
+                }
+            }
+        }
+    }
+
+    static func testPolishLocalization() {
+        let profile = AppLanguage.polish
+        let code = profile.code
+        expect(AppLanguage.named("pl-PL") == profile && AppLanguage.named("pl_PL") == profile
+               && AppLanguage.all.contains(profile)
+               && profile.resourceCodes == ["pl", "en"] && !profile.runsRightToLeft,
+               "Polish is selectable and uses its own left-to-right bundle")
+        expect((try? DinoNameValidator.validated("Zofia Łukasik").get()) == "Zofia Łukasik", "Polish diacritics in names")
+        let polish = DinoSpeechVoice(identifier: "pl", name: "Zosia", language: "pl-PL", quality: 1)
+        let czech = DinoSpeechVoice(identifier: "cs", name: "Zuzana", language: "cs-CZ", quality: 3)
+        expect(DinoSpeechVoicePicker.preferredLanguageIdentifier(for: code) == "pl-PL"
+               && DinoSpeechVoicePicker.bestVoice(for: code, among: [czech, polish]) == polish
+               && DinoSpeechVoicePicker.bestVoice(for: code, among: [czech]) == nil,
+               "Polish voice is preferred and without it the question stays written")
+
+        let examples = [
+            (7, 0, "siódma"), (7, 1, "minuta po siódmej"), (7, 5, "pięć po siódmej"),
+            (7, 14, "czternaście po siódmej"), (7, 15, "kwadrans po siódmej"),
+            (7, 16, "szesnaście po siódmej"), (7, 20, "dwadzieścia po siódmej"),
+            (7, 22, "dwadzieścia dwie po siódmej"), (7, 25, "dwadzieścia pięć po siódmej"),
+            (7, 29, "dwadzieścia dziewięć po siódmej"), (7, 30, "wpół do ósmej"),
+            (7, 31, "za dwadzieścia dziewięć ósma"), (7, 35, "za dwadzieścia pięć ósma"),
+            (7, 40, "za dwadzieścia ósma"), (7, 44, "za szesnaście ósma"),
+            (7, 45, "za kwadrans ósma"), (7, 46, "za czternaście ósma"),
+            (7, 55, "za pięć ósma"), (7, 59, "za minutę ósma"), (8, 0, "ósma"),
+            (12, 15, "kwadrans po dwunastej"), (12, 30, "wpół do pierwszej"),
+            (12, 45, "za kwadrans pierwsza"), (1, 30, "wpół do drugiej"),
+            (0, 0, "dwunasta"), (0, 30, "wpół do pierwszej")
+        ]
+        for (hour, minute, words) in examples {
+            expect(spokenPhrase(code, hour: hour, minute: minute) == words
+                   && DinoTimeWords.time(.init(hour: hour, minute: minute), language: code) == words,
+                   "Polish reading of \(hour):\(minute)")
+        }
+
+        var rng = SeededGenerator(seed: 108)
+        for hour in 0..<24 {
+            for minute in 0..<60 {
+                let time = ClockTime(hour: hour, minute: minute)
+                let prompt = profile.spokenTime.prompt(for: time, using: &rng)
+                let hint = SpokenClockReadingHint(minute: minute, language: code)
+                let countsBack = minute > 30
+                let namedHour = (hour + (minute >= 30 ? 1 : 0) + 11) % 12 + 1
+                expect(prompt.phrase == DinoTimeWords.time(time, language: code)
+                       && hint.spokenHour(for: hour) == namedHour
+                       && hint.referenceMinute == (countsBack ? 60 : 0)
+                       && hint.count == (countsBack ? 60 - minute : minute),
+                       "Polish cards and the highlighted hour agree at \(time.digitalText)")
+                let combinations = prompt.slots.reduce([[] as [String]]) { prefix, slot in
+                    prefix.flatMap { ids in slot.choices.map { ids + [$0.id] } }
+                }.map { SpokenTimeAnswer(choiceIDs: $0) }
+                expect(combinations.filter(prompt.accepts) == [prompt.correct]
+                       && Set(combinations.map { prompt.phrase(for: $0) }).count == combinations.count,
+                       "Polish card combinations read differently and only one scores")
+            }
+        }
+
+        let digital = [
+            (0, 0, "północ", "w nocy"), (0, 5, "zerowa zero pięć", "w nocy"),
+            (7, 5, "siódma zero pięć", "rano"), (12, 0, "południe", "po południu"),
+            (12, 5, "dwunasta zero pięć", "po południu"), (17, 5, "siedemnasta zero pięć", "po południu"),
+            (23, 59, "dwudziesta trzecia pięćdziesiąt dziewięć", "wieczorem")
+        ]
+        for (hour, minute, words, part) in digital {
+            let clock = ClockTime(hour: hour, minute: minute)
+            let full = clock.digitalReading(notation: .twentyFour, languageCode: code)
+            let twelve = clock.digitalReading(notation: .twelve, languageCode: code)
+            expect(full.period == nil && full.minute == String(format: "%02d", minute)
+                   && Int(full.hour) == hour && twelve.minute == full.minute,
+                   "Polish digital display at \(clock.digitalText) is \(full.text)")
+            expect(DinoTimeWords.digitalTimeInWords(clock, language: code) == words
+                   && DinoTimeWords.dayPartSuffix(clock, language: code) == part,
+                   "Polish words \(DinoTimeWords.digitalTimeInWords(clock, language: code)) and day part \(DinoTimeWords.dayPartSuffix(clock, language: code)) at \(clock.digitalText)")
+        }
+        expect(DinoTimeWords.spokenDuration(61, language: code) == "jedna godzina i jedna minuta",
+               "61 minutes is \(DinoTimeWords.spokenDuration(61, language: code))")
+        expect(DinoTimeWords.spokenDuration(122, language: code) == "dwie godziny i dwie minuty",
+               "122 minutes is \(DinoTimeWords.spokenDuration(122, language: code))")
+        expect(DinoTimeWords.spokenDuration(305, language: code) == "5 godzin i 5 minut",
+               "305 minutes is \(DinoTimeWords.spokenDuration(305, language: code))")
+        expect(DinoTimeWords.spokenDuration(22, language: code) == "22 minuty",
+               "22 minutes is \(DinoTimeWords.spokenDuration(22, language: code))")
+        expect(DinoTimeWords.spokenDuration(12 * 60, language: code) == "12 godzin",
+               "12 hours is \(DinoTimeWords.spokenDuration(12 * 60, language: code))")
+        expect(DinoTimeWords.duration(125, language: code) == "2\u{00A0}godz.\u{00A0}5\u{00A0}min",
+               "compact duration is \(DinoTimeWords.duration(125, language: code))")
+        expect(DinoTimeWords.zoneDifference(-30, language: code) == "−0,5\u{00A0}godz.",
+               "zone offset is \(DinoTimeWords.zoneDifference(-30, language: code))")
+        expect(ClockTime(hour: 23, minute: 55).adding(minutes: 10) == .init(hour: 0, minute: 5)
+               && ClockTime(hour: 0, minute: 5).adding(minutes: -10) == .init(hour: 23, minute: 55),
+               "Polish arithmetic crosses midnight")
+
+        let strings = localizedCatalog("Localizable.xcstrings", code: code)
+        expect(localizedCatalog("InfoPlist.xcstrings", code: code)["CFBundleDisplayName"] == "Dino Zegar"
+               && strings["dino.settings"] == "Ustawienia" && strings["dino.timeZone.city.warsaw"] == "Warszawa"
+               && strings["dino.stars %lld"] == "%lld gwiazdki"
+               && strings["dino.question.sayTime.aroundHalf"] == "Ułóż godzinę, używając „wpół do”."
+               && strings["dino.question.sayTime.aroundHour"] == "Ułóż godzinę, używając „po” albo „za”.",
+               "Polish app name, settings, city and clock instructions")
+        testLocalizedPracticeQuestions(code: code, strings: strings)
+
+        let origin = profile.regionalTimeZoneCapitals.first!
+        let cities = Dictionary(uniqueKeysWithValues: (DinoTimeZoneJourney.capitals + profile.regionalTimeZoneCapitals).map { ($0.id, $0) })
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = TimeZone(secondsFromGMT: 0)!
+        let january = calendar.date(from: .init(year: 2026, month: 1, day: 15, hour: 12))!
+        let july = calendar.date(from: .init(year: 2026, month: 7, day: 15, hour: 12))!
+        expect(DinoTimeZoneJourney.displayedDate(language: code, date: january) == "15 stycznia", "Polish atlas date")
+        for (date, city, offset) in [(january, "london", -60), (july, "athens", 60), (july, "berlin", 0),
+                                     (january, "newDelhi", 270), (july, "newDelhi", 210)] {
+            let journey = DinoTimeZoneJourney(origin: origin, destination: cities[city]!, date: date)
+            let clock = ClockTime(hour: offset > 0 ? 23 : 0, minute: 5)
+            let steps = journey.steps(from: clock)
+            expect(journey.offsetMinutes == offset
+                   && (offset == 0 ? steps.isEmpty : steps.last?.time == clock.adding(minutes: offset)),
+                   "Warsaw time-zone offset and replay for \(city)")
+        }
+        for month in 0..<12 {
+            let date = calendar.date(byAdding: .month, value: month, to: january)!
+            for difficulty in DinoTimeZoneDifficulty.allCases {
+                for step in [1, 5, 10, 15, 30, 60] {
+                    let destinations = DinoTimeZoneJourney.destinations(from: origin, difficulty: difficulty, minuteStep: step,
+                        date: date, regionalCapitals: profile.regionalTimeZoneCapitals)
+                    let journey = DinoTimeZoneJourney.generate(language: code, difficulty: difficulty, minuteStep: step,
+                                                               date: date, using: &rng)
+                    expect(destinations.count >= 2 && destinations.allSatisfy { strings[$0.nameKey] != nil }
+                           && journey.origin == origin && destinations.contains(journey.destination),
+                           "Warsaw offers localized destinations on every difficulty and time grid")
                 }
             }
         }

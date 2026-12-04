@@ -290,6 +290,8 @@ struct AnalogClock: View {
                  ?? handHintBounds.map { size * (-$0.minY - 0.5) } ?? 0)
         .padding(.bottom, spokenVerticalBounds.map { size * ($0.upperBound - 0.5) }
                  ?? handHintBounds.map { size * ($0.maxY - 0.5) } ?? 0)
+        // The dial, hands, guides, and drag coordinates share one clockwise coordinate system.
+        .environment(\.layoutDirection, .leftToRight)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(DinoTimeWords.digitalDuration(time.minutesOfDay, language: locale.identifier))
         .accessibilityValue(Text(verbatim: spokenHintLanguage.map { DinoTimeWords.time(time, language: $0) } ?? ""))

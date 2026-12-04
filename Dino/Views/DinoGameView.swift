@@ -2,6 +2,7 @@ import SwiftUI
 import UIKit
 
 struct DinoGameView: View {
+    @Environment(\.dinoSearchResultsPreview) private var searchResultsPreview
     @Environment(\.dinoHighContrast) private var highContrast
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @EnvironmentObject private var player: DinoPlayer
@@ -55,10 +56,14 @@ struct DinoGameView: View {
                             let playHeight = max(1, panelHeight - footerHeight - previewHeadingHeight)
                             let widthBudget = previewTitle == nil ? playHeight : geometry.size.height
                             let width = DinoGameLayout.contentWidth(availableWidth: availableWidth, playHeight: widthBudget, spacious: spacious)
-                            let headingSpace = previewTitle == nil ? lessonHeadingHeight + (spacious ? 20 : 12) : 0
-                            let layout = DinoGameLayout(width: width, height: max(sideHUD ? 360 : 1, playHeight - headingSpace - 16),
-                                                        kind: session.question.kind,
+                            let headingGap: CGFloat = spacious ? 20 : sideHUD ? 8 : 12
+                            let headingSpace = previewTitle == nil ? lessonHeadingHeight + headingGap : 0
+                            let kind = session.question.kind
+                            let minimumLessonHeight: CGFloat = sideHUD && kind != .timeZone ? 360 : 1
+                            let layout = DinoGameLayout(width: width, height: max(minimumLessonHeight, playHeight - headingSpace - 16),
+                                                        kind: kind,
                                                         optionCount: max(session.question.options.count, session.question.responses.count))
+                            let promptClockScale: CGFloat = searchResultsPreview && !session.hasFeedback ? 0.92 : 1
                             VStack(spacing: 0) {
                                 if let previewTitle {
                                     Text(verbatim: previewTitle)
@@ -69,14 +74,16 @@ struct DinoGameView: View {
                                 }
                                 ScrollViewReader { proxy in
                                     ScrollView {
-                                        DinoQuestionContext(maxHeight: landscape && !spacious ? max(1, playHeight - 12) : nil) {
-                                            VStack(spacing: spacious ? 20 : sideHUD ? 8 : 12) {
+                                        // Keep map labels and choices at their own sizes, with scrolling in very short windows.
+                                        let lessonHeightLimit = landscape && !spacious && kind != .timeZone ? max(1, playHeight - 12) : nil
+                                        DinoQuestionContext(maxHeight: lessonHeightLimit) {
+                                            VStack(spacing: headingGap) {
                                                 if previewTitle == nil {
-                                                    lessonHeading(compact: compact, spacious: spacious)
+                                                    lessonHeading(fontSize: layout.titleFont(compactViewport: compact, spaciousViewport: spacious))
                                                         .readGeometry(for: CGFloat.self) { ceil($0.size.height) } action: { lessonHeadingHeight = $0 }
                                                 }
                                                 QuestionRenderer(session: session, theme: player.profile.clockTheme,
-                                                                 width: layout.width, clockSize: layout.clockSize,
+                                                                 width: layout.width, clockSize: layout.clockSize * promptClockScale,
                                                                  wideLayout: layout.horizontal, compactLayout: layout.compact,
                                                                  answerClockSize: layout.answerClockSize,
                                                                  availableHeight: layout.height,
@@ -134,8 +141,9 @@ struct DinoGameView: View {
                                 .id(session.question.id)
                                 .transition(.identity)
                                 if previewTitle == nil {
+                                    let preferredActionWidth = kind.usesOptions || spacious ? layout.answerActionWidth : nil
                                     answerFooter(height: footerHeight, width: availableWidth,
-                                                 answerWidth: layout.answerActionWidth, compact: compact,
+                                                 answerWidth: preferredActionWidth, compact: compact,
                                                  spacious: spacious, stackedDayPart: stackedDayPart)
                                         .fixedSize(horizontal: false, vertical: true)
                                 }
@@ -249,10 +257,10 @@ struct DinoGameView: View {
                         help: showExample, action: pause)
     }
 
-    private func lessonHeading(compact: Bool, spacious: Bool) -> some View {
+    private func lessonHeading(fontSize: CGFloat) -> some View {
         VStack(spacing: 8) {
             if session.level.isBoss { crystals }
-            questionTitle(fontSize: spacious ? 38 : compact ? 21 : 23)
+            questionTitle(fontSize: fontSize)
                 .frame(maxWidth: .infinity)
                 .fixedSize(horizontal: false, vertical: true)
                 .padding(.horizontal, 16)
@@ -278,10 +286,10 @@ struct DinoGameView: View {
         let showsNext = session.hasFeedback && !session.shouldAutoAdvance
         let check = showsNext ? nil : session.answerCheck
         let dayPart = session.question.kind == .dayPart
-        let rowWidth = min(spacious ? (answerWidth ?? 730) : 420, width)
+        let rowWidth = min(answerWidth ?? (spacious ? 730 : 420), width)
         let sideBySide = dayPart && !stackedDayPart
         let actionWidth = sideBySide && session.offersDayPartSettings
-            ? min(rowWidth, max(1, (spacious ? rowWidth - 12 : width - 12) / 2)) : rowWidth
+            ? max(1, (rowWidth - 12) / 2) : rowWidth
         return Color.clear.frame(height: height)
             .overlay(alignment: compact || stackedDayPart ? .bottom : .center) {
                 let actions = sideBySide ? AnyLayout(HStackLayout(spacing: 12)) : AnyLayout(VStackLayout(spacing: 8))

@@ -40,8 +40,6 @@ struct DinoAppPreviewScript {
         let title: String
         let question: ClockQuestion
         let wrongAnswer: ClockAnswer
-        var thinking = 2.45
-        var feedback = 2.55
         var heightFraction: CGFloat = 0.88
     }
 
@@ -49,41 +47,106 @@ struct DinoAppPreviewScript {
     let notation: DigitalHourNotation
     let scenes: [Scene]
 
-    static let english: Self = {
-        let quarterPastEleven = ClockTime(hour: 11, minute: 15)
-        let quarterPastTwelve = ClockTime(hour: 12, minute: 15)
-        let tenToTwo = ClockTime(hour: 1, minute: 50)
-        let tenToThree = ClockTime(hour: 2, minute: 50)
-        let quarterPastFour = ClockTime(hour: 4, minute: 15)
-        let halfPastFour = ClockTime(hour: 4, minute: 30)
-        let start = ClockTime(hour: 15, minute: 40)
-        let end = ClockTime(hour: 17)
-        return Self(language: .english, notation: .twentyFour, scenes: [
-            .init(title: "How do you say this time?", question: .init(id: 0, kind: .readDigital, target: quarterPastEleven,
-                                  options: [quarterPastEleven, quarterPastTwelve],
-                                  activity: nil, companionClocks: [], timeFamily: .quarter),
-                  wrongAnswer: .time(quarterPastTwelve), feedback: 2.85),
-            .init(title: "Which part of the day?", question: .init(id: 1, kind: .dayPart, target: ClockTime(hour: 16, minute: 25),
-                                  options: [], activity: nil, companionClocks: [],
-                                  answerChoices: [.dayPart(.afternoon), .dayPart(.evening)],
-                                  answer: .dayPart(.afternoon), timeFamily: .fiveMinutes),
-                  wrongAnswer: .dayPart(.evening), heightFraction: 0.60),
-            .init(title: "What time is it?", question: .init(id: 2, kind: .chooseDigital, target: tenToThree,
-                                  options: [tenToTwo, tenToThree],
-                                  activity: nil, companionClocks: [], timeFamily: .tenMinutes), wrongAnswer: .time(tenToTwo)),
-            .init(title: "Which clock shows this time?", question: .init(id: 3, kind: .chooseAnalog, target: quarterPastFour,
-                                  options: [quarterPastFour, halfPastFour],
-                                  activity: nil, companionClocks: [], timeFamily: .quarter),
-                  wrongAnswer: .time(halfPastFour), heightFraction: 0.82),
-            .init(title: "How many minutes in between?", question: .init(id: 4, kind: .minutesBetween, target: end, options: [],
-                                  activity: nil, companionClocks: [], relatedTimes: [start, end],
-                                  durationMinutes: end.minutesOfDay - start.minutesOfDay,
-                                  answerChoices: [.duration(80), .duration(100)],
-                                  answer: .duration(end.minutesOfDay - start.minutesOfDay),
-                                  timeFamily: .tenMinutes), wrongAnswer: .duration(100), thinking: 2.85, feedback: 3.75,
-                  heightFraction: 0.65),
-        ])
-    }()
+    static func load(locale: String, data: Data) throws -> Self {
+        guard let language = AppLanguage.all.first(where: { $0.code == locale }) else {
+            throw PreviewProfileError("Unknown game locale: \(locale).")
+        }
+        let profile = try JSONDecoder().decode(Profile.self, from: data)
+        guard profile.locale == locale, profile.scenes.count == 5 else {
+            throw PreviewProfileError("The profile must name the requested locale and contain five scenes.")
+        }
+        let scenes = try profile.scenes.enumerated().map { index, entry in
+            do {
+                return try entry.makeScene(index: index, language: language)
+            } catch {
+                throw PreviewProfileError("Scene \(index + 1): \(error.localizedDescription)")
+            }
+        }
+        return Self(language: language, notation: profile.notation, scenes: scenes)
+    }
+
+    private struct Profile: Decodable {
+        let locale: String
+        let notation: DigitalHourNotation
+        let scenes: [Entry]
+    }
+
+    private struct Entry: Decodable {
+        let kind: ClockQuestionKind
+        let title: String
+        let time: String
+        let endTime: String?
+        let wrong: String
+        let timeFamily: String
+
+        func makeScene(index: Int, language: AppLanguage) throws -> Scene {
+            guard title.count > 0, !title.contains(where: \.isNewline), title == title.trimmingCharacters(in: .whitespaces),
+                  let family = DinoPracticeTime(rawValue: timeFamily) else {
+                throw PreviewProfileError("Use a single-line title and a valid time family.")
+            }
+            let start = try clock(time)
+            let end = try endTime.map(clock)
+            guard (end != nil) == (kind == .minutesBetween) else {
+                throw PreviewProfileError("Only minutesBetween requires an endTime.")
+            }
+            var question = ClockQuestion(id: index, kind: kind, target: end ?? start, options: [],
+                                         activity: nil, companionClocks: [], timeFamily: family)
+            let wrongAnswer: ClockAnswer
+            let heightFraction: CGFloat
+            switch kind {
+            case .readDigital, .chooseDigital, .chooseAnalog:
+                let other = try clock(wrong)
+                guard kind == .chooseDigital || (start.hour % 12, start.minute) != (other.hour % 12, other.minute) else {
+                    throw PreviewProfileError("The two analogue readings must be visibly different.")
+                }
+                question.options = [start, other].sorted { $0.minutesOfDay < $1.minutesOfDay }
+                wrongAnswer = .time(other)
+                heightFraction = kind == .chooseAnalog ? 0.82 : 0.88
+            case .dayPart:
+                let correct = DinoDayPart(hour: start.hour, schedule: language.defaultDayPartSchedule)
+                guard let other = DinoDayPart(rawValue: wrong) else {
+                    throw PreviewProfileError("Use night, morning, afternoon or evening for the other choice.")
+                }
+                question.answer = .dayPart(correct)
+                question.answerChoices = DinoDayPart.allCases.filter { $0 == correct || $0 == other }.map(ClockAnswer.dayPart)
+                wrongAnswer = .dayPart(other)
+                heightFraction = 0.67
+            case .minutesBetween:
+                guard let end, end.minutesOfDay > start.minutesOfDay, let other = Int(wrong), other >= 0 else {
+                    throw PreviewProfileError("Use two increasing times on one day and a nonnegative minute distractor.")
+                }
+                let duration = end.minutesOfDay - start.minutesOfDay
+                question.relatedTimes = [start, end]
+                question.durationMinutes = duration
+                question.answer = .duration(duration)
+                question.answerChoices = [duration, other].sorted().map(ClockAnswer.duration)
+                wrongAnswer = .duration(other)
+                heightFraction = 0.65
+            default:
+                throw PreviewProfileError("Unsupported preview question kind: \(kind.rawValue).")
+            }
+            guard !AnswerValidator.isCorrect(wrongAnswer, for: question) else {
+                throw PreviewProfileError("The other choice must be a wrong answer.")
+            }
+            return Scene(title: title, question: question, wrongAnswer: wrongAnswer, heightFraction: heightFraction)
+        }
+
+        private func clock(_ value: String) throws -> ClockTime {
+            let parts = value.split(separator: ":", omittingEmptySubsequences: false)
+            guard parts.count == 2, parts.allSatisfy({ $0.count == 2 }),
+                  let hour = Int(parts[0]), let minute = Int(parts[1]),
+                  (0...23).contains(hour), (0...59).contains(minute) else {
+                throw PreviewProfileError("Expected a time in HH:mm format, got \(value).")
+            }
+            return ClockTime(hour: hour, minute: minute)
+        }
+    }
+
+    private struct PreviewProfileError: LocalizedError {
+        let errorDescription: String?
+
+        init(_ message: String) { errorDescription = message }
+    }
 }
 
 private struct DinoPreviewCard: Identifiable {
@@ -98,9 +161,15 @@ private struct DinoPreviewCard: Identifiable {
 struct DinoAppPreview: View {
     static let isSearchResults = ProcessInfo.processInfo.environment["DINO_APP_PREVIEW_FORMAT"] == "search-results"
     static let launchScript: DinoAppPreviewScript? = {
-        switch ProcessInfo.processInfo.environment["DINO_APP_PREVIEW"] {
-        case "en": return .english
-        default: return nil
+        let environment = ProcessInfo.processInfo.environment
+        guard let locale = environment["DINO_APP_PREVIEW"] else { return nil }
+        do {
+            let data = Data((environment["DINO_APP_PREVIEW_PROFILE"] ?? "").utf8)
+            return try DinoAppPreviewScript.load(locale: locale, data: data)
+        } catch {
+            let failure = FileManager.default.temporaryDirectory.appendingPathComponent("preview-error")
+            try? "Preview profile \(locale): \(error.localizedDescription)".write(to: failure, atomically: true, encoding: .utf8)
+            return nil
         }
     }()
 
@@ -115,8 +184,13 @@ struct DinoAppPreview: View {
     @State private var showsSlate = false
 
     private let slate = Color(dinoHex: 0xD70083)
-    private let tapLead = 0.13
-    private let liftTime = 0.52
+    private let sceneDuration = Duration.seconds(5.5)
+    private let thinkingTime = Duration.milliseconds(2500)
+    private let tapLead = Duration.milliseconds(133)
+    private let liftTime = Duration.milliseconds(533)
+    private let cardPreparationTime = Duration.milliseconds(67)
+    private let settledTime = Duration.milliseconds(100)
+    private let timingTolerance = Duration.milliseconds(2)
 
     var body: some View {
         GeometryReader { geometry in
@@ -171,12 +245,14 @@ struct DinoAppPreview: View {
         .clipped()
     }
 
-    private func liftCard(revealing next: DinoPreviewCard) async throws {
+    private func liftCard(revealing next: DinoPreviewCard, clock: ContinuousClock,
+                          settledAt: ContinuousClock.Instant) async throws {
         guard let top = cards.first else { return }
+        let liftAt = settledAt - liftTime
         cards = [next, top]
-        try await Task.sleep(for: .milliseconds(36))
-        withAnimation(.timingCurve(0.33, 0.04, 0.43, 1, duration: liftTime - 0.036)) { lift = 1 }
-        try await Task.sleep(for: .seconds(liftTime - 0.036))
+        try await clock.sleep(until: liftAt, tolerance: timingTolerance)
+        withAnimation(.timingCurve(0.33, 0.04, 0.43, 1, duration: seconds(liftTime))) { lift = 1 }
+        try await clock.sleep(until: settledAt, tolerance: timingTolerance)
         cards = [next]
         lift = 0
     }
@@ -190,7 +266,8 @@ struct DinoAppPreview: View {
             preconditionFailure("Preview scene must select an available wrong answer.")
         }
         let active = DinoSession(level: practice.level, player: player, practice: practice,
-                                 example: question, language: script.language.code)
+                                 example: question, language: script.language.code,
+                                 dayPartSchedule: script.language.defaultDayPartSchedule)
         return DinoPreviewCard(scene: scene, session: active, correctIndex: correctIndex)
     }
 
@@ -228,22 +305,27 @@ struct DinoAppPreview: View {
             showsSlate = false
 
             for (index, card) in questions.enumerated() {
-                let scene = card.scene
-                try await Task.sleep(for: .seconds(scene.thinking - tapLead))
+                // Use one clock for every question so rendering delays cannot accumulate across the clip.
+                let questionStart = start + sceneDuration * index
+                let feedbackAt = questionStart + thinkingTime
+                let nextStart = questionStart + sceneDuration
+                let settledAt = nextStart - settledTime
+                try await clock.sleep(until: feedbackAt - tapLead, tolerance: timingTolerance)
                 tapIndex = card.correctIndex
                 tapTimes.append(seconds(start.duration(to: clock.now)))
 
-                try await Task.sleep(for: .seconds(tapLead))
+                try await clock.sleep(until: feedbackAt, tolerance: timingTolerance)
                 feedbackTimes.append(seconds(start.duration(to: clock.now)))
-                withAnimation(.easeInOut(duration: 0.30)) { card.session.submit(scene.wrongAnswer) }
-                try await Task.sleep(for: .milliseconds(380))
+                withAnimation(.easeInOut(duration: 0.30)) { card.session.submit(card.scene.wrongAnswer) }
+                try await clock.sleep(until: feedbackAt + .milliseconds(380), tolerance: timingTolerance)
                 tapIndex = nil
                 let nextIndex = index + 1
-                try await Task.sleep(for: .seconds(scene.feedback - 0.38 - liftTime))
-                try await liftCard(revealing: questions.indices.contains(nextIndex) ? questions[nextIndex] : resetFirstCard)
+                try await clock.sleep(until: settledAt - liftTime - cardPreparationTime, tolerance: timingTolerance)
+                try await liftCard(revealing: questions.indices.contains(nextIndex) ? questions[nextIndex] : resetFirstCard,
+                                   clock: clock, settledAt: settledAt)
             }
             // End on the same settled, unanswered screen that opens the export.
-            try await Task.sleep(for: .milliseconds(150))
+            try await clock.sleep(until: start + sceneDuration * questions.count, tolerance: timingTolerance)
             let elapsed = seconds(start.duration(to: clock.now))
             showsSlate = true
             try DinoAnswerFeedback.previewSuccessSound.write(to: directory.appendingPathComponent("preview-success.wav"), options: .atomic)

@@ -7509,7 +7509,8 @@ final class DinoUITests: XCTestCase {
             XCTAssertTrue(rowCount == 1 || rowCount == 2, "Four choices use one or two rows")
         }
         for identifier in ["question.analogControl", "question.digitalControl", "question.targetClock", "question.correctClock",
-                           "question.flight.ticket", "question.schedule.card", "question.minutesBetween.card", "question.sequence.unknown"] {
+                           "question.flight.ticket", "question.schedule.card", "question.minutesBetween.card",
+                           "question.sequence.unknown", "question.timeZone.map"] {
             let display = app.descendants(matching: .any).matching(identifier: identifier).firstMatch
             if display.exists && !display.frame.isEmpty {
                 XCTAssertTrue(viewport.contains(display.frame), "\(type) \(name): \(identifier) \(display.frame) exceeds \(viewport)")
@@ -7536,7 +7537,7 @@ final class DinoUITests: XCTestCase {
                 XCTAssertTrue(action.isHittable)
                 XCTAssertGreaterThanOrEqual(action.frame.minY, viewport.maxY - 2)
                 XCTAssertLessThanOrEqual(action.frame.maxY, app.frame.maxY)
-                if app.frame.width >= 760, app.frame.height >= 700, options.count >= 2 {
+                if options.count >= 2, type == .timeZone || (app.frame.width >= 760 && app.frame.height >= 700) {
                     let tiles = options.reduce(CGRect.null) { $0.union($1.frame) }
                     let settings = app.buttons["question.dayPart.settings"]
                     let actions = settings.exists ? settings.frame.union(action.frame) : action.frame

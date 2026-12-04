@@ -126,7 +126,7 @@ Koreaans gebruikt `ko` voor de bundel en winkelpagina en `ko-KR` voor klok, datu
 
 Vietnamees gebruikt `vi` voor de bundel en winkelpagina en `vi-VN` voor klok, datum en voorkeursstem. De wijzerles gebruikt *rưỡi* op het halve uur en *kém* met het volgende uur vanaf :31. De tijdzonevragen vertrekken uit Hà Nội. [Vietnamees lesprofiel](VietnameseLocalization.md)
 
-Voor Pools (`pl`) staan de spelcatalogi, systeemteksten en winkelteksten klaar. De koppeling van de Poolse les met de taalkiezer staat open. [Pools vertaalprofiel](PolishLocalization.md)
+Pools (`pl`) staat in de taalkiezer. De wijzerles, de 24-uurslezing en de tijdzoneles vanuit Warszawa gebruiken de Poolse catalogus. [Pools vertaalprofiel](PolishLocalization.md)
 
 ### Kaartjes voor vraagtype 6
 

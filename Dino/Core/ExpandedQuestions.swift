@@ -1129,6 +1129,16 @@ struct DinoTimeVocabulary: Sendable {
         formalClockTime: { SpokenTimeLanguage.czechDigitalTime($0) },
         decimalZoneHours: true, unitSpacing: "\u{00A0}"
     )
+    static let polish = Self(
+        dayPartSuffixes: [.night: "w nocy", .morning: "rano", .afternoon: "po południu", .evening: "wieczorem"],
+        spokenHours: { SpokenTimeLanguage.polishHours($0, number: $1) },
+        spokenMinutes: { SpokenTimeLanguage.polishMinutes($0, number: $1) },
+        joinSpokenUnits: { "\($0) i \($1)" },
+        shortHours: { "\($0)\u{00A0}godz." }, shortMinutes: { "\($0)\u{00A0}min" },
+        zoneUnit: "godz.", atlasZoneUnit: "godz.", shortHoursColumnWidth: 42,
+        formalClockTime: { SpokenTimeLanguage.polishDigitalTime($0) },
+        decimalZoneHours: true, unitSpacing: "\u{00A0}"
+    )
     static let catalan = Self(
         dayPartSuffixes: [.night: "de la matinada", .morning: "del matí",
                           .afternoon: "de la tarda", .evening: "del vespre"],

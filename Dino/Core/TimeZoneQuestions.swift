@@ -228,6 +228,11 @@ struct DinoTimeZoneJourney: Equatable, Sendable {
               timeZoneID: "Europe/Zagreb", latitude: 45.81, longitude: 15.98)
     ]
 
+    static let polishCapitals: [DinoCapital] = [
+        .init(id: "warsaw", dutchName: "Warschau", englishName: "Warsaw", countryCode: "POL",
+              timeZoneID: "Europe/Warsaw", latitude: 52.23, longitude: 21.01)
+    ]
+
     static let belgrade = DinoCapital(id: "belgrade", dutchName: "Belgrado", englishName: "Belgrade",
                                       countryCode: "SRB", timeZoneID: "Europe/Belgrade",
                                       latitude: 44.82, longitude: 20.46)

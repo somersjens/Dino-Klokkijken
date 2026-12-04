@@ -5177,7 +5177,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stell eine andere Uhrzeit ein."
+            "value" : "Stell eine andere Uhrzeit ein, um weiterzumachen."
           }
         },
         "en" : {
@@ -5494,7 +5494,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tippe mindestens einen Stein an."
+            "value" : "Tippe mindestens einen Stein an, um weiterzumachen."
           }
         },
         "en" : {
@@ -53044,7 +53044,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zeitunterschied"
+            "value" : "Zeitzonenunterschied"
           }
         },
         "en" : {
@@ -69858,7 +69858,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Profil"
+            "value" : "Profil des Freundes"
           }
         },
         "en" : {
@@ -85708,7 +85708,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eine Stunde vor"
+            "value" : "Eine Stunde vorwärts"
           }
         },
         "en" : {
@@ -89833,7 +89833,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Auf Uhrenentdeckung"
+            "value" : "Uhrenentdecker"
           }
         },
         "en" : {
@@ -98075,7 +98075,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eine Minute vor"
+            "value" : "Eine Minute vorwärts"
           }
         },
         "en" : {
@@ -98709,7 +98709,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tausche 1 Stunde: %1$lld h %2$lld min = %3$lld h %4$lld min"
+            "value" : "Borge 1 Stunde: %1$lld h %2$lld min = %3$lld h %4$lld min"
           }
         },
         "en" : {
@@ -122293,7 +122293,7 @@
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sekarang %1$@. Pukul berapa %2$@ %3$@?"
+            "value" : "Sekarang %1$@. Pukul berapa %3$@ %2$@?"
           }
         },
         "th" : {
@@ -122407,79 +122407,79 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Είναι %1$@. Τι ώρα θα είναι %3$@ %2$@;"
+            "value" : "Είναι %1$@. Τι ώρα θα είναι %2$@ %3$@;"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’orologio segna %1$@. Che ore saranno %3$@ %2$@?"
+            "value" : "L’orologio segna %1$@. Che ore saranno %2$@ %3$@?"
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ura je %1$@. Premakni čas %2$@: %3$@. Koliko bo ura?"
+            "value" : "Ura je %1$@. Koliko bo ura %3$@ %2$@?"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kello on %1$@. Siirry %3$@ %2$@. Mitä kello on silloin?"
+            "value" : "Kello on %1$@. Mitä kello on %3$@ %2$@?"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Na satu piše %1$@. Razlika je %3$@. Koliko će sati biti %2$@?"
+            "value" : "Na satu piše %1$@. Koliko će sati biti %3$@ %2$@?"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jest %1$@. Czas oczekiwania to %3$@. Która będzie godzina %2$@?"
+            "value" : "Jest %1$@. Która będzie godzina %3$@ %2$@?"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klockan är %1$@. Vad är klockan %2$@ %3$@?"
+            "value" : "Klockan är %1$@. Vad blir klockan %3$@ %2$@?"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klokka er %1$@. Hva blir klokka %3$@ %2$@?"
+            "value" : "Klokka er %1$@. Hva blir klokka %2$@ %3$@?"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klokken er %1$@. Hvad bliver klokken %3$@ %2$@?"
+            "value" : "Klokken er %1$@. Hvad bliver klokken %2$@ %3$@?"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Teraz je %1$@. Čas posuň %2$@. Rozdiel je %3$@. Koľko bude hodín?"
+            "value" : "Teraz je %1$@. Koľko bude hodín %3$@ %2$@?"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aktuální čas: %1$@. Posun %2$@: %3$@. Kolik bude hodin?"
+            "value" : "Teď je %1$@. Kolik bude hodin %3$@ %2$@?"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ara el rellotge marca %1$@. Quina hora serà %3$@ %2$@?"
+            "value" : "Ara el rellotge marca %1$@. Quina hora serà %2$@ %3$@?"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "الوقت الآن %1$@. المدة: %3$@. كم ستكون الساعة %2$@؟"
+            "value" : "الوقت الآن %1$@. كم ستكون الساعة %2$@ %3$@؟"
           }
         },
         "de" : {
@@ -122533,13 +122533,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il est %1$@. Quelle heure sera-t-il %3$@ %2$@ ?"
+            "value" : "Il est %1$@. Quelle heure sera-t-il %2$@ %3$@ ?"
           }
         },
         "fr-CA" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il est %1$@. Quelle heure sera-t-il %3$@ %2$@?"
+            "value" : "Il est %1$@. Quelle heure sera-t-il %2$@ %3$@?"
           }
         },
         "es-MX" : {
@@ -122551,19 +122551,19 @@
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hora atual: %1$@. Que horas serão %3$@ %2$@?"
+            "value" : "Hora atual: %1$@. Que horas serão %2$@ %3$@?"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hora atual: %1$@. Que horas serão %3$@ %2$@?"
+            "value" : "Hora atual: %1$@. Que horas serão %2$@ %3$@?"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ahora el reloj marca %1$@. ¿Qué hora será %3$@ %2$@?"
+            "value" : "Ahora el reloj marca %1$@. ¿Qué hora será %2$@ %3$@?"
           }
         },
         "or" : {
@@ -122575,7 +122575,7 @@
         "sr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "На сату пише %1$@. Разлика је %3$@. Колико ће сати бити %2$@?"
+            "value" : "На сату пише %1$@. Колико ће сати бити %3$@ %2$@?"
           }
         }
       }
@@ -122802,7 +122802,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dreh die Zeiger vor."
+            "value" : "Dreh die Zeiger vorwärts."
           }
         },
         "en" : {
@@ -123113,7 +123113,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%2$@: حرّك عقارب الساعة. المدة: %1$@."
+            "value" : "حرّك عقارب الساعة %2$@ بمقدار %1$@."
           }
         },
         "de" : {
@@ -125566,7 +125566,7 @@
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "mai târzie"
+            "value" : "mai târziu"
           }
         },
         "hu" : {
@@ -125632,7 +125632,7 @@
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "dopredu"
+            "value" : "popredu"
           }
         },
         "cs" : {
@@ -125914,7 +125914,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "taaksepäin"
+            "value" : "sitten"
           }
         },
         "hr" : {
@@ -125962,13 +125962,13 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "abans"
+            "value" : "fa"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "قبل ذلك"
+            "value" : "قبل"
           }
         },
         "de" : {
@@ -126034,25 +126034,25 @@
         "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "antes"
+            "value" : "hace"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "antes"
+            "value" : "há"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "antes"
+            "value" : "há"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "antes"
+            "value" : "hace"
           }
         },
         "or" : {
@@ -126268,7 +126268,7 @@
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "dozadu"
+            "value" : "pozadu"
           }
         },
         "cs" : {
@@ -126610,7 +126610,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "vor"
+            "value" : "vorwärts"
           }
         },
         "en" : {
@@ -126850,13 +126850,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "αργότερα"
+            "value" : "σε"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "dopo"
+            "value" : "tra"
           }
         },
         "sl" : {
@@ -126868,7 +126868,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eteenpäin"
+            "value" : "myöhemmin"
           }
         },
         "hr" : {
@@ -126892,37 +126892,37 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "senere"
+            "value" : "om"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "senere"
+            "value" : "om"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "dopredu"
+            "value" : "neskôr"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "vpřed"
+            "value" : "později"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "després"
+            "value" : "d’aquí a"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "بعد ذلك"
+            "value" : "بعد"
           }
         },
         "de" : {
@@ -126976,37 +126976,37 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "plus tard"
+            "value" : "dans"
           }
         },
         "fr-CA" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "plus tard"
+            "value" : "dans"
           }
         },
         "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "después"
+            "value" : "dentro de"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "depois"
+            "value" : "daqui a"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "depois"
+            "value" : "daqui a"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "después"
+            "value" : "dentro de"
           }
         },
         "or" : {
@@ -133181,25 +133181,25 @@
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ura je %1$@. Premakni čas %3$@: %2$@. Koliko je bila ura?"
+            "value" : "Ura je %1$@. Koliko je bila ura %2$@ %3$@?"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kello on %@. Siirry %@ %@. Mitä kello oli silloin?"
+            "value" : "Kello on %1$@. Mitä kello oli %2$@ %3$@?"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Na satu piše %1$@. Razlika je %2$@. Koliko je sati bilo %3$@?"
+            "value" : "Na satu piše %1$@. Koliko je sati bilo %2$@ %3$@?"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jest %1$@. Cofnij czas. Różnica to %2$@. Która godzina była %3$@?"
+            "value" : "Jest %1$@. Która była godzina %2$@ %3$@?"
           }
         },
         "sv" : {
@@ -133223,25 +133223,25 @@
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Teraz je %1$@. Čas posuň %3$@. Rozdiel je %2$@. Koľko bolo hodín?"
+            "value" : "Teraz je %1$@. Koľko bolo hodín %2$@ %3$@?"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aktuální čas: %1$@. Posun %3$@: %2$@. Kolik bylo hodin?"
+            "value" : "Teď je %1$@. Kolik bylo hodin %2$@ %3$@?"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ara el rellotge marca %1$@. Quina hora era %2$@ %3$@?"
+            "value" : "Ara el rellotge marca %1$@. Quina hora era %3$@ %2$@?"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "الوقت الآن %1$@. المدة: %2$@. كم كانت الساعة %3$@؟"
+            "value" : "الوقت الآن %1$@. كم كانت الساعة %3$@ %2$@؟"
           }
         },
         "de" : {
@@ -133307,25 +133307,25 @@
         "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El reloj marca %1$@. ¿Qué hora era %2$@ %3$@?"
+            "value" : "El reloj marca %1$@. ¿Qué hora era %3$@ %2$@?"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hora atual: %@. Que horas eram %@ %@?"
+            "value" : "Hora atual: %1$@. Que horas eram %3$@ %2$@?"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hora atual: %@. Que horas eram %@ %@?"
+            "value" : "Hora atual: %1$@. Que horas eram %3$@ %2$@?"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ahora el reloj marca %1$@. ¿Qué hora era %2$@ %3$@?"
+            "value" : "Ahora el reloj marca %1$@. ¿Qué hora era %3$@ %2$@?"
           }
         },
         "or" : {
@@ -133337,7 +133337,7 @@
         "sr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "На сату пише %1$@. Разлика је %2$@. Колико је сати било %3$@?"
+            "value" : "На сату пише %1$@. Колико је сати било %2$@ %3$@?"
           }
         }
       }
@@ -134449,7 +134449,7 @@
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "V mestu %2$@ je ura %1$@. V mestu %3$@ je %5$@. Časovna razlika je %4$@. Koliko je ura tam?"
+            "value" : "V mestu %2$@ je ura %1$@. V mestu %3$@ je %4$@ %5$@. Koliko je ura tam?"
           }
         },
         "fi" : {
@@ -134467,7 +134467,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pierwsze miasto to %2$@, a godzina to %1$@. W drugim mieście (%3$@) jest %5$@. Różnica czasu to %4$@. Która jest tam godzina?"
+            "value" : "Miasto %2$@, godzina %1$@. Miasto %3$@ jest %4$@ %5$@. Która jest tam godzina?"
           }
         },
         "sv" : {
@@ -134491,13 +134491,13 @@
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Čas v prvom meste (%2$@) je %1$@. V druhom meste (%3$@) je čas posunutý %5$@. Rozdiel je %4$@. Koľko je tam hodín?"
+            "value" : "V %2$@ je %1$@. %3$@ je %4$@ %5$@. Koľko je tam hodín?"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Město %2$@: %1$@. Město %3$@ je %5$@. Rozdíl: %4$@. Kolik je tam hodin?"
+            "value" : "V %2$@ je %1$@. %3$@ je %4$@ %5$@. Kolik je tam hodin?"
           }
         },
         "ca" : {
@@ -134509,7 +134509,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "الوقت في %2$@ هو %1$@. وقت %3$@ %5$@. الفرق: %4$@. كم الساعة هناك؟"
+            "value" : "الوقت في %2$@ هو %1$@. %3$@ %5$@ بمقدار %4$@. كم الساعة هناك؟"
           }
         },
         "de" : {
@@ -134766,7 +134766,7 @@
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "V mestu %2$@ je ura %1$@. V mestu %3$@ je %5$@. Časovna razlika je %4$@. Koliko je ura tam?"
+            "value" : "V mestu %2$@ je ura %1$@. V mestu %3$@ je %4$@ %5$@. Koliko je ura tam?"
           }
         },
         "fi" : {
@@ -134784,7 +134784,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pierwsze miasto to %2$@, a godzina to %1$@. W drugim mieście (%3$@) jest %5$@. Różnica czasu to %4$@. Która jest tam godzina?"
+            "value" : "Miasto %2$@, godzina %1$@. Miasto %3$@ jest %4$@ %5$@. Która jest tam godzina?"
           }
         },
         "sv" : {
@@ -134808,13 +134808,13 @@
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Čas v prvom meste (%2$@) je %1$@. V druhom meste (%3$@) je čas posunutý %5$@. Rozdiel je %4$@. Koľko je tam hodín?"
+            "value" : "V %2$@ je %1$@. %3$@ je %4$@ %5$@. Koľko je tam hodín?"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Město %2$@: %1$@. Město %3$@ je %5$@. Rozdíl: %4$@. Kolik je tam hodin?"
+            "value" : "V %2$@ je %1$@. %3$@ je %4$@ %5$@. Kolik je tam hodin?"
           }
         },
         "ca" : {
@@ -134826,7 +134826,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "الوقت في %2$@ هو %1$@. وقت %3$@ %5$@. الفرق: %4$@. كم الساعة هناك؟"
+            "value" : "الوقت في %2$@ هو %1$@. %3$@ %5$@ بمقدار %4$@. كم الساعة هناك؟"
           }
         },
         "de" : {
@@ -139904,7 +139904,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Malen"
+            "value" : "Zeichnen"
           }
         },
         "en" : {
@@ -172417,6 +172417,24 @@
     "dino.timeZone.city.bangkok" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بانكوك"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bangkok"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bangkok"
+          }
+        },
         "en-CA" : {
           "stringUnit" : {
             "state" : "translated",
@@ -172716,6 +172734,24 @@
     "dino.timeZone.city.hanoi" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هانوي"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hanoi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hanoi"
+          }
+        },
         "en-CA" : {
           "stringUnit" : {
             "state" : "translated",
@@ -173015,6 +173051,24 @@
     "dino.timeZone.city.manila" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مانيلا"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manila"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manilla"
+          }
+        },
         "en-CA" : {
           "stringUnit" : {
             "state" : "translated",
@@ -173314,6 +173368,24 @@
     "dino.timeZone.city.wellington" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ويلينغتون"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wellington"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wellington"
+          }
+        },
         "en-CA" : {
           "stringUnit" : {
             "state" : "translated",
@@ -188413,7 +188485,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sand, der Wüstenwächter"
+            "value" : "Sandschweif, der Wüstenwächter"
           }
         },
         "en" : {
@@ -188461,13 +188533,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sable, le gardien du désert"
+            "value" : "Queue de sable, le gardien du désert"
           }
         },
         "fr-CA" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sable, le gardien du désert"
+            "value" : "Queue de sable, le gardien du désert"
           }
         },
         "es-MX" : {

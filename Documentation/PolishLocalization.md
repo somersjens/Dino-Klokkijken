@@ -1,6 +1,6 @@
 # Pools
 
-**Zegar z Dinem** is de Poolse appnaam. De spel- en systeemcatalogi bevatten vertalingen onder `pl`. Apple gebruikt dezelfde code voor de App Store. `pl-PL` is de beoogde locale voor cijfers, datums en de voorleesstem. De Poolse spelteksten wachten op de koppeling met een eigen klokles in de taalkiezer. [Apple over metadatacodes](https://developer.apple.com/documentation/appstoreconnectapi/managing-metadata-in-your-app-by-using-locale-shortcodes.md) · [CLDR voor Poolse tijden en datums](https://unicode.org/cldr/charts/50/verify/dates/pl.html)
+**Zegar z Dinem** is de Poolse appnaam. De spel- en systeemcatalogi bevatten vertalingen onder `pl`. Apple gebruikt dezelfde code voor de App Store. `pl-PL` is de locale voor cijfers, datums en de voorleesstem. Pools staat in de taalkiezer als **Polski**. De wijzerles gebruikt *po*, *wpół do* en *za*, zoals in de tabel hieronder. [Apple over metadatacodes](https://developer.apple.com/documentation/appstoreconnectapi/managing-metadata-in-your-app-by-using-locale-shortcodes.md) · [CLDR voor Poolse tijden en datums](https://unicode.org/cldr/charts/50/verify/dates/pl.html)
 
 ## Kloktaal voor de vertaalreview
 

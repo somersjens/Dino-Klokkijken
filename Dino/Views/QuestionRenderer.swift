@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct QuestionRenderer: View {
+    @Environment(\.dinoSearchResultsPreview) private var searchResultsPreview
     @Environment(\.dinoHighContrast) private var highContrast
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @ObservedObject private var language = LanguageManager.shared
@@ -31,7 +32,7 @@ struct QuestionRenderer: View {
         VStack(spacing: question.kind == .setAnalog ? 8 : compactLayout ? 14 : 22) {
             switch question.kind {
             case .chooseAnalog, .activity:
-                DinoQuestionComposition(layout: layout) {
+                DinoQuestionComposition(layout: layout) { _ in
                     targetCard
                 } answers: {
                     analogOptions
@@ -66,7 +67,7 @@ struct QuestionRenderer: View {
                     .questionAnswerFocus()
             default:
                 DinoExpandedQuestionView(session: session, theme: theme, width: width, clockSize: clockSize,
-                                         compactLayout: compactLayout || (wideLayout && question.kind == .timeZone),
+                                         compactLayout: compactLayout,
                                          answerClockSize: answerClockSize,
                                          wideLayout: wideLayout, availableHeight: availableHeight,
                                          horizontalSequence: horizontalSequence, reminderAttempt: clockReminderAttempt)
@@ -242,7 +243,7 @@ struct QuestionRenderer: View {
         let bounds = hints ? ClockHandHintGeometry.bounds(time: question.target, shape: theme.analogShape, faceSize: 150)
             : CGRect(x: -0.5, y: -0.5, width: 1, height: 1)
         let face = min(targetSize, (layout.contextWidth - 24) / bounds.width)
-        return DinoQuestionComposition(layout: layout) {
+        return DinoQuestionComposition(layout: layout) { _ in
             AnalogClock(time: question.target, theme: theme, size: face * bounds.height,
                         readingHintWidth: layout.contextWidth - 24,
                         readingHintBounds: hints ? bounds : nil)
@@ -262,6 +263,7 @@ struct QuestionRenderer: View {
         let available = min(answerClockSize, layout.answerCellWidth - 18)
         let cardHeight = max(84, available + 52)
         let size = max(32, available)
+        let previewInset: CGFloat = searchResultsPreview && question.kind == .chooseAnalog ? 10 : 0
         return LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: layout.spacing), count: columns), spacing: layout.spacious ? 16 : 14) {
             ForEach(Array(question.options.enumerated()), id: \.offset) { index, option in
                 let wrong = session.hasFeedback && session.rejectedResponses.contains(.time(option))
@@ -271,7 +273,7 @@ struct QuestionRenderer: View {
                             AnalogChoiceAnswer(time: option, theme: theme,
                                                showsMinuteScale: session.missedFirstAnswer && !wrong,
                                                showsExplanation: wrong, fontSize: layout.spacious ? layout.answerReadoutFont : min(24, max(18, available * 0.14)))
-                                .frame(height: cardHeight - 12)
+                                .frame(height: cardHeight - 12 - 2 * previewInset)
                         } else {
                             AnswerTimeExplanation(time: option, theme: theme, visible: wrong,
                                                   fontSize: layout.spacious ? layout.answerReadoutFont : min(24, size * 0.19),
@@ -279,15 +281,15 @@ struct QuestionRenderer: View {
                                                     .allowsHitTesting(false))
                         }
                     }
-                        .padding(.horizontal, 8)
-                        .padding(.vertical, question.kind == .chooseAnalog ? 6 : 8)
+                        .padding(.horizontal, 8 + previewInset)
+                        .padding(.vertical, question.kind == .chooseAnalog ? 6 + previewInset : 8)
                         .clipShape(RoundedRectangle(cornerRadius: 22))
                         .accessibilityElement(children: .ignore)
                         .accessibilityLabel(theme.digitalReading(option, languageCode: language.effective.code))
                 }
             }
         }
-        .frame(width: width)
+        .frame(width: layout.answerWidth)
         .id("question.answers").questionAnswerFocus()
     }
 

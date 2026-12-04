@@ -780,31 +780,30 @@ struct ClockHintBadgeArrow: View {
     let bounds: CGSize
 
     var body: some View {
-        ZStack {
-            Canvas { context, _ in
-                var arrow = Path()
-                // Starting inside the badge removes the gap and the seam at its edge.
-                arrow.move(to: badge); arrow.addLine(to: tip)
-                for wing in wings {
-                    arrow.move(to: tip); arrow.addLine(to: wing)
-                }
-                func disk(_ radius: CGFloat) -> Path {
-                    Path(ellipseIn: CGRect(x: badge.x - radius, y: badge.y - radius,
-                                           width: radius * 2, height: radius * 2))
-                }
-                // Each layer covers both parts, giving one continuous outline.
-                context.stroke(arrow, with: .color(.white), style: StrokeStyle(lineWidth: 7.5, lineCap: .round, lineJoin: .round))
-                context.fill(disk(14.5), with: .color(.white))
-                context.stroke(arrow, with: .color(.black), style: StrokeStyle(lineWidth: 5, lineCap: .round, lineJoin: .round))
-                context.fill(disk(13.25), with: .color(.black))
-                context.stroke(arrow, with: .color(Color(dinoHex: ink)), style: StrokeStyle(lineWidth: 2.5, lineCap: .round, lineJoin: .round))
-                context.fill(disk(12), with: .color(.white))
+        Canvas { context, _ in
+            var arrow = Path()
+            // Starting inside the badge removes the gap and the seam at its edge.
+            arrow.move(to: badge); arrow.addLine(to: tip)
+            for wing in wings {
+                arrow.move(to: tip); arrow.addLine(to: wing)
             }
-            Text(verbatim: "\(number)")
-                .font(.system(size: 16, weight: .heavy, design: .rounded)).foregroundStyle(.black)
-                .frame(width: 24, height: 24).position(badge)
-        }.frame(width: bounds.width, height: bounds.height)
-            .allowsHitTesting(false).accessibilityHidden(true)
+            func disk(_ radius: CGFloat) -> Path {
+                Path(ellipseIn: CGRect(x: badge.x - radius, y: badge.y - radius,
+                                       width: radius * 2, height: radius * 2))
+            }
+            // Each layer covers both parts, giving one continuous outline.
+            context.stroke(arrow, with: .color(.white), style: StrokeStyle(lineWidth: 7.5, lineCap: .round, lineJoin: .round))
+            context.fill(disk(14.5), with: .color(.white))
+            context.stroke(arrow, with: .color(.black), style: StrokeStyle(lineWidth: 5, lineCap: .round, lineJoin: .round))
+            context.fill(disk(13.25), with: .color(.black))
+            context.stroke(arrow, with: .color(Color(dinoHex: ink)), style: StrokeStyle(lineWidth: 2.5, lineCap: .round, lineJoin: .round))
+            context.fill(disk(12), with: .color(.white))
+            let label = Text(verbatim: "\(number)")
+                .font(.system(size: 16, weight: .heavy, design: .rounded)).canvasInk(.black)
+            context.draw(label, at: badge)
+        }
+        .frame(width: bounds.width, height: bounds.height)
+        .allowsHitTesting(false).accessibilityHidden(true)
     }
 }
 
@@ -1269,22 +1268,24 @@ struct DinoQuestionComposition<Context: View, Answers: View>: View {
     var hasContext = true
     var fitsAvailableHeight = true
     var sideBySide = false
-    @ViewBuilder var context: () -> Context
+    @ViewBuilder var context: (CGFloat?) -> Context
     @ViewBuilder var answers: () -> Answers
     @State private var answerHeight: CGFloat = 0
 
     var body: some View {
         let contextWidth = sideBySide ? (layout.width - layout.spacing) / 2 : layout.contextWidth
         let answerWidth = sideBySide ? contextWidth : layout.answerWidth
+        let contextHeight = fitsAvailableHeight ? max(24, layout.height - (layout.hasSideContext ? 0 : answerHeight + layout.spacing)) : nil
+        let resizesMap = layout.kind == .timeZone
         let arrangement = layout.hasSideContext || sideBySide
             ? AnyLayout(HStackLayout(alignment: .center, spacing: layout.spacing))
             : AnyLayout(VStackLayout(spacing: layout.spacing))
         arrangement {
             if hasContext {
-                DinoQuestionContext(maxHeight: fitsAvailableHeight ? max(24, layout.height - (layout.hasSideContext ? 0 : answerHeight + layout.spacing)) : nil,
+                DinoQuestionContext(maxHeight: resizesMap ? nil : contextHeight,
                                     animatesHeight: [.addTime, .subtractTime].contains(layout.kind),
                                     magnification: fitsAvailableHeight ? layout.contextMagnification : 1) {
-                    context().frame(width: fitsAvailableHeight ? contextWidth / layout.contextMagnification : contextWidth)
+                    context(contextHeight).frame(width: fitsAvailableHeight ? contextWidth / layout.contextMagnification : contextWidth)
                 }
                 .frame(width: contextWidth)
             }

@@ -23,11 +23,17 @@ case "$format" in
         ;;
     *) print -u2 "Unknown video format: $format"; exit 2 ;;
 esac
-output="${3:-Screenshots/AppPreviews/$locale/$filename}"
-if [[ "$locale" != en ]]; then
-    print -u2 "No App Store preview script for $locale. Add its scenes in DinoAppPreviewScript first."
+if [[ ! "$locale" =~ ^[A-Za-z0-9]+(-[A-Za-z0-9]+)*$ ]]; then
+    print -u2 "Invalid game locale: $locale"
     exit 2
 fi
+profile="Tools/AppPreviewProfiles/$locale.json"
+if [[ ! -s "$profile" ]]; then
+    print -u2 "No preview profile for $locale. Expected $profile."
+    exit 2
+fi
+profile_json=$(<"$profile")
+output="${3:-Screenshots/AppPreviews/$locale/$filename}"
 if [[ -e "$output" ]]; then
     print -u2 "Output already exists: $output"
     exit 2
@@ -63,10 +69,17 @@ xcrun simctl install "$device" "$work/build/Build/Products/Debug-iphonesimulator
 container=$(xcrun simctl get_app_container "$device" "$bundle" data)
 xcrun simctl terminate "$device" "$bundle" 2>/dev/null || true
 rm -f "$container/tmp/preview-cues.json" "$container/tmp/preview-success.wav" \
-    "$container/tmp/preview-ready" "$container/tmp/preview-start"
+    "$container/tmp/preview-ready" "$container/tmp/preview-start" "$container/tmp/preview-error"
 SIMCTL_CHILD_DINO_APP_PREVIEW="$locale" SIMCTL_CHILD_DINO_APP_PREVIEW_FORMAT="$format" \
+    SIMCTL_CHILD_DINO_APP_PREVIEW_PROFILE="$profile_json" \
     SIMCTL_CHILD_DINO_APP_PREVIEW_WAIT_FOR_RECORDING=1 xcrun simctl launch "$device" "$bundle"
 for attempt in {1..300}; do
+    if [[ -s "$container/tmp/preview-error" ]]; then
+        cat "$container/tmp/preview-error" >&2
+        print -u2 ''
+        xcrun simctl terminate "$device" "$bundle" 2>/dev/null || true
+        exit 1
+    fi
     if [[ -f "$container/tmp/preview-ready" ]]; then break; fi
     sleep 0.2
 done
